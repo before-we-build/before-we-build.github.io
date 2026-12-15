@@ -55,7 +55,7 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">source-summary</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">source-summary</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
             <h1>Machine learning uncovers the most robust self-report predictors of relationship quality across 43 longitudinal couples studies</h1>
           </header>
 
@@ -63,46 +63,49 @@
             <div class="article-body">
               <p><strong>Authors:</strong> Samantha Joel, Paul W. Eastwick, Colleen J. Allison, ... Eli J. Finkel <strong>Venue:</strong> <em>Proceedings of the National Academy of Sciences (PNAS)</em>, 2020, 117 (32), pp. 19061–19071 <strong>URL:</strong> <a href="https://doi.org/10.1073/pnas.1917036117">https://doi.org/10.1073/pnas.1917036117</a> <strong>Language:</strong> English</p>
 <h2 id="key-point-for-before-we-build">Key Point for Before We Build <a class="anchor-link" href="#key-point-for-before-we-build" aria-hidden="true">#</a></h2>
-<p>In a dataset of 11,196 couples, machine learning models demonstrated that individual trait profiles and trait-matching combinations explain virtually zero incremental variance in dyadic relationship satisfaction. Relationship-specific dynamic variables (perceived commitment, responsiveness, conflict handling) account for up to 45% of variance. This provides landmark empirical validation for BWB&#x27;s total rejection of static compatibility scores and dating-matchmaker algorithms based on individual typological profiles.</p>
+<p>In data from 11,196 couples, a person&#x27;s own reports about the relationship explained 45% of the variance in how satisfied they were at the start of the study. Predicting how their satisfaction would change proved much harder.</p>
+<p>BWB chooses to forgo fixed compatibility scores and automated matching by typological profile. The earlier project summary overstated the evidence when it described this study as validating that decision.</p>
 <h2 id="main-content-of-the-article">Main Content of the Article <a class="anchor-link" href="#main-content-of-the-article" aria-hidden="true">#</a></h2>
 <h3 id="1-relationship-variables-versus-individual-traits">1. Relationship Variables Versus Individual Traits <a class="anchor-link" href="#1-relationship-variables-versus-individual-traits" aria-hidden="true">#</a></h3>
-<p>The study applied Random Forest models to 43 longitudinal datasets with 2,278 self-report predictors. Relationship-specific variables—specifically perceived partner commitment, appreciation, sexual satisfaction, perceived partner responsiveness, and conflict frequency—predicted up to ~45% of baseline relationship satisfaction. Individual differences (Big Five traits, self-esteem, attachment styles) explained ~21% of an individual&#x27;s own satisfaction and had near-zero predictive power for their partner&#x27;s satisfaction.</p>
-<h3 id="2-failure-of-trait-combination-algorithms">2. Failure of Trait Combination Algorithms <a class="anchor-link" href="#2-failure-of-trait-combination-algorithms" aria-hidden="true">#</a></h3>
-<p>A central question was whether specific combinations of partners&#x27; traits predict relationship quality (the core assumption of algorithmic matchmaking). The models revealed that partner interaction terms and dyadic trait matching contributed negligible additional predictive value. Static personality compatibility formulas failed to predict who is happy with whom.</p>
+<p>The researchers applied Random Forest models to 43 longitudinal datasets. The studies collected 2,413 measures at baseline, mostly through self-reports.</p>
+<p>The models predicted the same person&#x27;s baseline satisfaction using different sets of information. Individual differences such as personality traits, self-esteem, and attachment accounted for 19% of the variance using the person&#x27;s own responses, 5% using their partner&#x27;s, and 21% using both.</p>
+<p>Reports about the relationship itself accounted for 45% using the person&#x27;s responses and 15% using the partner&#x27;s. These are separate estimates (Fig. 2). The relationship variables included perceived partner commitment, appreciation, sexual satisfaction, perceived partner satisfaction, and conflict.</p>
+<h3 id="2-what-do-individual-traits-add">2. What do individual traits add? <a class="anchor-link" href="#2-what-do-individual-traits-add" aria-hidden="true">#</a></h3>
+<p>Did combining both partners&#x27; reports improve prediction? The authors found no reliable gain from adding the other variables once the model included the person&#x27;s own assessment of the relationship. The earlier summary confused this small additional contribution with the predictive value of partner reports used on their own. The study examined existing couples. It cannot tell us whom to match.</p>
 <h3 id="3-unpredictability-of-longitudinal-change">3. Unpredictability of Longitudinal Change <a class="anchor-link" href="#3-unpredictability-of-longitudinal-change" aria-hidden="true">#</a></h3>
-<p>While current relationship satisfaction is substantially predictable from existing relationship dynamics, changes in relationship quality over time were largely unpredictable from baseline self-reports alone. Relational trajectories depend on emergent interactions, external stressors, and dynamic adaptations rather than static baseline variables.</p>
+<p>Baseline reports were much less useful for predicting change in satisfaction over time. BWB proposes examining how interactions unfold, what stresses partners face, and how they adapt together.</p>
 <h2 id="relevance-to-before-we-build">Relevance to Before We Build <a class="anchor-link" href="#relevance-to-before-we-build" aria-hidden="true">#</a></h2>
 <div class="table-container"><table>
 <thead><tr>
-<th>Article Finding</th>
-<th>BWB Architectural Stance</th>
-<th>Epistemic Status</th>
+<th>How to read the finding</th>
+<th>BWB&#x27;s decision</th>
+<th>Limits of the comparison</th>
 </tr></thead><tbody>
 <tr>
-<td>Trait-matching algorithms explain ~0% of dyadic satisfaction</td>
-<td>Complete rejection of flat compatibility scores and algorithmic matchmaking verdicts</td>
-<td>Strong empirical confirmation</td>
+<td>The earlier summary used ~0% for the extra contribution of matching traits</td>
+<td>BWB rules out fixed compatibility scores and automated verdicts</td>
+<td>This figure does not describe models based on the partner&#x27;s responses alone</td>
 </tr>
 <tr>
-<td>Relationship-specific processes explain up to 45% of variance</td>
-<td>Focus on conversation maps, mutual repair, and observed conduct</td>
-<td>Foundational empirical alignment</td>
+<td>A person&#x27;s own relationship reports explained 45% of the variance in baseline satisfaction</td>
+<td>Use conversation maps and observe conduct and mutual repair</td>
+<td>The study did not evaluate BWB&#x27;s methods</td>
 </tr>
 <tr>
-<td>Partner reports add little variance beyond actor&#x27;s own perception</td>
-<td>Foregrounding perceived responsiveness and mutual reality modeling</td>
-<td>Key methodological alignment</td>
+<td>Partner reports added little to the person&#x27;s own account of the relationship</td>
+<td>Explore perceived responsiveness and how partners understand the same events</td>
+<td>A methodological connection proposed by BWB</td>
 </tr>
 <tr>
-<td>Trajectory changes are unpredictable from initial baseline</td>
-<td>Relationships are built through ongoing coordination, not guaranteed by type</td>
-<td>Core ontological premise</td>
+<td>Baseline reports predicted change poorly</td>
+<td>Study how partners coordinate over time</td>
+<td>Type cannot guarantee an outcome</td>
 </tr>
 </tbody></table></div>
 <h3 id="research-conclusions">Research Conclusions <a class="anchor-link" href="#research-conclusions" aria-hidden="true">#</a></h3>
 <ol start="1">
-<li>Compatibility cannot be measured as a static score derived from individual personality inventories.</li>
-<li>The empirical literature decisively favors process-oriented, conversational, and relational frameworks over trait-matching algorithms.</li>
+<li>BWB does not calculate a fixed compatibility score from individual personality questionnaires.</li>
+<li>The earlier summary treated the findings as decisive evidence for conversational approaches over matching by traits. This study did not test those approaches against each other.</li>
 <li>BWB typologies (Socionics, Psychosophy, Temporistics) must remain heuristic models of latent coordination processes, never used as predictive matchmaking filters.</li>
 </ol>
 <h2 id="see-also">See Also <a class="anchor-link" href="#see-also" aria-hidden="true">#</a></h2>
@@ -118,19 +121,19 @@
 </ul>
 <h2 id="source-assessment">Source Assessment <a class="anchor-link" href="#source-assessment" aria-hidden="true">#</a></h2>
 <h3 id="what-the-source-claims">What the Source Claims <a class="anchor-link" href="#what-the-source-claims" aria-hidden="true">#</a></h3>
-<p>The authors claim that relationship quality is primarily driven by relationship-specific constructs rather than individual traits, and that machine learning algorithms cannot identify viable partner-matching trait combinations.</p>
+<p>The authors found that a person&#x27;s own reports about their relationship were the strongest predictors of its quality. Combining partners&#x27; individual traits offered little extra predictive value in these models.</p>
 <h3 id="data-or-evidence-provided">Data or Evidence Provided <a class="anchor-link" href="#data-or-evidence-provided" aria-hidden="true">#</a></h3>
-<p>Analysis of 43 longitudinal couple datasets comprising 11,196 couples across multiple countries, using cross-validated Random Forest models on 2,278 candidate predictors.</p>
+<p>The authors used cross-validated Random Forest models to analyze 43 longitudinal datasets from several countries, covering 11,196 couples.</p>
 <h3 id="limitations">Limitations <a class="anchor-link" href="#limitations" aria-hidden="true">#</a></h3>
 <p>The study relied on self-report questionnaires rather than behavioral observation or physiological tracking; the majority of samples were Western, educated, and demographically homogeneous; longitudinal waves varied in duration across datasets.</p>
 <h3 id="what-bwb-accepts">What BWB Accepts <a class="anchor-link" href="#what-bwb-accepts" aria-hidden="true">#</a></h3>
-<p>BWB accepts that individual trait inventories do not predict dyadic compatibility, and that relationship quality emerges from relational processes, communication, and mutual commitment.</p>
+<p>BWB focuses on communication, reciprocity, and commitment. It does not use individual profiles to predict compatibility.</p>
 <h3 id="what-remains-contested-or-open">What Remains Contested or Open <a class="anchor-link" href="#what-remains-contested-or-open" aria-hidden="true">#</a></h3>
 <p>Whether qualitative, multi-level conversation mapping (such as BWB) can improve real-world discernment and relationship outcomes beyond standard relationship education remains an empirical hypothesis to be tested.</p>
 <h3 id="rejected-or-historical-only">Rejected or Historical-Only <a class="anchor-link" href="#rejected-or-historical-only" aria-hidden="true">#</a></h3>
-<p>BWB rejects commercial matchmaking claims that calculate compatibility percentages from personality tests, treating such practices as empirically invalidated by this benchmark.</p>
+<p>BWB rejects commercial promises to calculate how well two people fit together as a percentage based on personality tests. The earlier summary went too far in saying this study alone disproved all such claims.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#key-point-for-before-we-build">Key Point for Before We Build</a></li><li class="toc-level-2"><a href="#main-content-of-the-article">Main Content of the Article</a></li><li class="toc-level-3"><a href="#1-relationship-variables-versus-individual-traits">1. Relationship Variables Versus Individual Traits</a></li><li class="toc-level-3"><a href="#2-failure-of-trait-combination-algorithms">2. Failure of Trait Combination Algorithms</a></li><li class="toc-level-3"><a href="#3-unpredictability-of-longitudinal-change">3. Unpredictability of Longitudinal Change</a></li><li class="toc-level-2"><a href="#relevance-to-before-we-build">Relevance to Before We Build</a></li><li class="toc-level-3"><a href="#research-conclusions">Research Conclusions</a></li><li class="toc-level-2"><a href="#see-also">See Also</a></li><li class="toc-level-2"><a href="#source-assessment">Source Assessment</a></li><li class="toc-level-3"><a href="#what-the-source-claims">What the Source Claims</a></li><li class="toc-level-3"><a href="#data-or-evidence-provided">Data or Evidence Provided</a></li><li class="toc-level-3"><a href="#limitations">Limitations</a></li><li class="toc-level-3"><a href="#what-bwb-accepts">What BWB Accepts</a></li><li class="toc-level-3"><a href="#what-remains-contested-or-open">What Remains Contested or Open</a></li><li class="toc-level-3"><a href="#rejected-or-historical-only">Rejected or Historical-Only</a></li></ul></nav></details>
+            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#key-point-for-before-we-build">Key Point for Before We Build</a></li><li class="toc-level-2"><a href="#main-content-of-the-article">Main Content of the Article</a></li><li class="toc-level-3"><a href="#1-relationship-variables-versus-individual-traits">1. Relationship Variables Versus Individual Traits</a></li><li class="toc-level-3"><a href="#2-what-do-individual-traits-add">2. What do individual traits add?</a></li><li class="toc-level-3"><a href="#3-unpredictability-of-longitudinal-change">3. Unpredictability of Longitudinal Change</a></li><li class="toc-level-2"><a href="#relevance-to-before-we-build">Relevance to Before We Build</a></li><li class="toc-level-3"><a href="#research-conclusions">Research Conclusions</a></li><li class="toc-level-2"><a href="#see-also">See Also</a></li><li class="toc-level-2"><a href="#source-assessment">Source Assessment</a></li><li class="toc-level-3"><a href="#what-the-source-claims">What the Source Claims</a></li><li class="toc-level-3"><a href="#data-or-evidence-provided">Data or Evidence Provided</a></li><li class="toc-level-3"><a href="#limitations">Limitations</a></li><li class="toc-level-3"><a href="#what-bwb-accepts">What BWB Accepts</a></li><li class="toc-level-3"><a href="#what-remains-contested-or-open">What Remains Contested or Open</a></li><li class="toc-level-3"><a href="#rejected-or-historical-only">Rejected or Historical-Only</a></li></ul></nav></details>
           </div>
         </article>
       </main>

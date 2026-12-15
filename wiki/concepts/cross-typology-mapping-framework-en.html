@@ -55,15 +55,16 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
             <h1>Cross-Typology Mapping Framework</h1>
           </header>
 
           <div class="article-layout">
             <div class="article-body">
               <h2 id="overview">Overview <a class="anchor-link" href="#overview" aria-hidden="true">#</a></h2>
-<p>Proposed pipeline for experimenting with bridges between three typological systems (Temporistics, Psychosophy, Socionics) and more mainstream trait frameworks. This page records project architecture ideas and empirical survey validation, not simulation or an established mapping standard.</p>
+<p>Can we compare Temporistics, Psychosophy, and Socionics with more widely used trait models? The project proposes a way to explore possible links and test them with survey data. The diagrams and tables describe a research plan. They do not report simulations or establish a standard for converting between systems.</p>
 <h2 id="pipeline-architecture">Pipeline Architecture <a class="anchor-link" href="#pipeline-architecture" aria-hidden="true">#</a></h2>
+<p>The original diagram gives 81 for Psychosophy without explaining the count. The <a class="wiki-link" href="../concepts/composite-intertype-combinatorics-en.html">BWB calculations</a> use 24 permutations of four aspects. These counts are not interchangeable.</p>
 <pre><code class="language-">┌─────────────────────────────────────────────────────────┐
 │  CROSS-TYPOLOGY MAPPING LAYER                           │
 │                                                         │
@@ -133,7 +134,7 @@
 </tr>
 </tbody></table></div>
 <h3 id="temporistics-mbti-hypothesized">Temporistics → MBTI (Hypothesized) <a class="anchor-link" href="#temporistics-mbti-hypothesized" aria-hidden="true">#</a></h3>
-<p>Temporal framing dimension maps to cognitive style preferences:</p>
+<p>The table proposes possible links between how people frame time and which cognitive styles they prefer.</p>
 <div class="table-container"><table>
 <thead><tr>
 <th>Temporistics Frame</th>
@@ -168,7 +169,7 @@
 <li>Aspect role → T/F and J/P</li>
 </ul>
 <h3 id="psychosophy-mbti-hypothesized">Psychosophy → MBTI (Hypothesized) <a class="anchor-link" href="#psychosophy-mbti-hypothesized" aria-hidden="true">#</a></h3>
-<p>4-aspect structure maps through function weighting:</p>
+<p>The proposed comparison gives different weights to functions in the 4-aspect structure.</p>
 <div class="table-container"><table>
 <thead><tr>
 <th>Psychosophy Pattern</th>
@@ -211,7 +212,7 @@
 <li><strong>Command:</strong> <code>pip install personanexus</code></li>
 <li><strong>Example:</strong> <code>personanexus personality jungian-to-traits --preset intj</code></li>
 </ul>
-<p><strong>Audit note:</strong> Vendor/source verification for this tooling stack is incomplete in the current repo; treat these tool references as exploratory pointers.</p>
+<p><strong>Verification is incomplete.</strong> The repository does not yet document a full check of the vendors and sources for these tools. Treat the references as starting points for investigation.</p>
 <h3 id="oasis-platform-survey-interviews">OASIS-platform (Survey Interviews) <a class="anchor-link" href="#oasis-platform-survey-interviews" aria-hidden="true">#</a></h3>
 <ul>
 <li><strong>Purpose:</strong> Qualitative research interviews and survey intake</li>

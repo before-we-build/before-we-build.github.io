@@ -63,7 +63,7 @@
             <div class="article-body">
               <p>English | <a class="wiki-link" href="../concepts/multilingual-translation-policy-ru.html">Русский</a> | <a class="wiki-link" href="../concepts/multilingual-translation-policy-uk.html">Українська</a></p>
 <h2 id="purpose">Purpose <a class="anchor-link" href="#purpose" aria-hidden="true">#</a></h2>
-<p>Every active Before We Build wiki page has equal English, Russian, and Ukrainian peers. Translation preserves meaning, evidence status, caveats, examples, and sources; it does not make a claim stronger.</p>
+<p>Every active page in the Before We Build wiki has three equally authoritative versions in English, Russian, and Ukrainian. Keep the meaning, strength of evidence, caveats, examples, and sources the same in all three. A translation must never make a claim sound more certain.</p>
 <h2 id="file-naming">File naming <a class="anchor-link" href="#file-naming" aria-hidden="true">#</a></h2>
 <p>Use symmetric paths:</p>
 <ul>
@@ -74,11 +74,11 @@
 <p>There is no unsuffixed canonical language page and no silent fallback to a different language.</p>
 <h2 id="shared-metadata">Shared metadata <a class="anchor-link" href="#shared-metadata" aria-hidden="true">#</a></h2>
 <p>The three peers share <code>translation_group</code>, <code>semantic_version</code>, <code>document_status</code>, <code>page_role</code>, claim IDs and statuses, caveat IDs, source IDs, and stable section IDs. Each file declares its own <code>lang</code>.</p>
-<p>An active page requires <code>reviewed_semantic_version</code> to equal <code>semantic_version</code> in all three files. A semantic change updates the three peers together. Until review is complete, the whole group is <code>draft</code> and is excluded from Start Here.</p>
+<p>For an active page, <code>reviewed_semantic_version</code> must match <code>semantic_version</code> in all three files. If the meaning changes, update all three versions together. Until the review is complete, keep the entire group in <code>draft</code> and out of Start Here.</p>
 <h2 id="links">Links <a class="anchor-link" href="#links" aria-hidden="true">#</a></h2>
 <p>Internal links normally stay in the reader&#x27;s language. Cross-language links are allowed only when the text explicitly compares translations. Old paths are recorded in <code>wiki/slug-migrations.json</code>; redirect stubs are not kept.</p>
 <h2 id="semantic-review">Semantic review <a class="anchor-link" href="#semantic-review" aria-hidden="true">#</a></h2>
-<p>Automation checks structure, but a reviewer must confirm that the three pages make the same claims, retain the same uncertainty, and do not introduce a language-specific conclusion. Idiomatic wording is preferred to literal translation.</p>
+<p>Automated checks cover structure. A reviewer must compare the claims and their degree of certainty across all three versions. Check that no conclusion appears in only one language. Choose wording that sounds natural in each language, even when that means departing from a literal translation.</p>
 <h2 id="caveat">Caveat <a class="anchor-link" href="#caveat" aria-hidden="true">#</a></h2>
 <p><code>translation-does-not-strengthen-claims</code>: a project hypothesis remains a hypothesis in every language, even when one language has a more confident everyday expression available.</p>
             </div>
