@@ -3503,7 +3503,7 @@
     ]
   },
   {
-    "title": "Автор",
+    "title": "Temporistics archetype 1P — Author (Автор)",
     "url": "entities/avtor-author-en.html",
     "lang": "en",
     "group": "avtor-author",
@@ -3886,7 +3886,7 @@
     ]
   },
   {
-    "title": "Гуру",
+    "title": "Temporistics archetype 1E — Guru (Гуру)",
     "url": "entities/guru-en.html",
     "lang": "en",
     "group": "guru",
@@ -4144,7 +4144,7 @@
     ]
   },
   {
-    "title": "Критик",
+    "title": "Temporistics archetype 3P — Critic (Критик)",
     "url": "entities/kritik-critic-en.html",
     "lang": "en",
     "group": "kritik-critic",

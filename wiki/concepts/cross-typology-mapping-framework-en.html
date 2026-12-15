@@ -63,6 +63,7 @@
             <div class="article-body">
               <h2 id="overview">Overview <a class="anchor-link" href="#overview" aria-hidden="true">#</a></h2>
 <p>Can we compare Temporistics, Psychosophy, and Socionics with more widely used trait models? The project proposes a way to explore possible links and test them with survey data. The diagrams and tables describe a research plan. They do not report simulations or establish a standard for converting between systems.</p>
+<p>Look at ILI in the first table. It has two possible matches in MBTI, INTP and INTJ. Which should you choose? The row alone cannot tell you. A survey could check how often each pairing occurs.</p>
 <h2 id="pipeline-architecture">Pipeline Architecture <a class="anchor-link" href="#pipeline-architecture" aria-hidden="true">#</a></h2>
 <p>The original diagram gives 81 for Psychosophy without explaining the count. The <a class="wiki-link" href="../concepts/composite-intertype-combinatorics-en.html">BWB calculations</a> use 24 permutations of four aspects. These counts are not interchangeable.</p>
 <pre><code class="language-">┌─────────────────────────────────────────────────────────┐
@@ -201,7 +202,7 @@
 <h3 id="combined-temporistics-socionics-predicts-satisfaction-better-than-either-alone">Combined Temporistics + Socionics predicts satisfaction better than either alone <a class="anchor-link" href="#combined-temporistics-socionics-predicts-satisfaction-better-than-either-alone" aria-hidden="true">#</a></h3>
 <ul>
 <li><strong>Method:</strong> OASIS-platform interviews and structured surveys with 200 real couples</li>
-<li><strong>Metric:</strong> Multi-factor regression, cross-validated</li>
+<li><strong>Metric:</strong> Multi-factor regression with cross-validation. Researchers set aside a different part of the data on each round. Each time they fit the model on the remaining data and check how accurately it predicts satisfaction for the couples they held out.</li>
 <li><strong>Expected:</strong> test whether combined features improve prediction over single-system baselines</li>
 </ul>
 <h2 id="tooling-reference">Tooling Reference <a class="anchor-link" href="#tooling-reference" aria-hidden="true">#</a></h2>

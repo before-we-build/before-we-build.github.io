@@ -222,6 +222,8 @@ h3:hover .anchor-link {
 
 .table-container {
   overflow-x: auto;
+  /* Let each column fit its longest word, even when prose wraps anywhere. */
+  overflow-wrap: normal;
   margin: 24px 0;
 }
 
@@ -232,6 +234,7 @@ table {
 }
 
 th, td {
+  vertical-align: top;
   padding: 10px 14px;
   border: 1px solid var(--line);
   text-align: left;

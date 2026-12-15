@@ -71,7 +71,7 @@
 <li><code>page-ru.md</code></li>
 <li><code>page-uk.md</code></li>
 </ul>
-<p>There is no unsuffixed canonical language page and no silent fallback to a different language.</p>
+<p>Every filename carries a language suffix. There is no master page without one. If a version is missing, never silently substitute a page in a different language.</p>
 <h2 id="shared-metadata">Shared metadata <a class="anchor-link" href="#shared-metadata" aria-hidden="true">#</a></h2>
 <p>The three peers share <code>translation_group</code>, <code>semantic_version</code>, <code>document_status</code>, <code>page_role</code>, claim IDs and statuses, caveat IDs, source IDs, and stable section IDs. Each file declares its own <code>lang</code>.</p>
 <p>For an active page, <code>reviewed_semantic_version</code> must match <code>semantic_version</code> in all three files. If the meaning changes, update all three versions together. Until the review is complete, keep the entire group in <code>draft</code> and out of Start Here.</p>
@@ -79,6 +79,7 @@
 <p>Internal links normally stay in the reader&#x27;s language. Cross-language links are allowed only when the text explicitly compares translations. Old paths are recorded in <code>wiki/slug-migrations.json</code>; redirect stubs are not kept.</p>
 <h2 id="semantic-review">Semantic review <a class="anchor-link" href="#semantic-review" aria-hidden="true">#</a></h2>
 <p>Automated checks cover structure. A reviewer must compare the claims and their degree of certainty across all three versions. Check that no conclusion appears in only one language. Choose wording that sounds natural in each language, even when that means departing from a literal translation.</p>
+<p>Suppose one version says discussing expenses may help two people reach agreement. If another says it will definitely help, the translation has turned a possibility into a promise. Even if all the sections match, that sentence needs a revision.</p>
 <h2 id="caveat">Caveat <a class="anchor-link" href="#caveat" aria-hidden="true">#</a></h2>
 <p><code>translation-does-not-strengthen-claims</code>: a project hypothesis remains a hypothesis in every language, even when one language has a more confident everyday expression available.</p>
             </div>
