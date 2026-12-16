@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">application</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Применение</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Принципы формирования семьи</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Вспомните разногласие. О чём вы спросите обоих, прежде чем делать вывод?</p><ol class="reading-steps"><li><a href="#за-90-секунд">За 90 секунд</a></li><li><a href="#вопросы-для-разговора">Вопросы для разговора</a></li><li><a href="#для-исследователя">Для исследователя</a></li></ol></div><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#определение-и-область-применения">Определение и область применения</a></li><li class="toc-level-2"><a href="#приоритеты-основания">Приоритеты основания</a></li><li class="toc-level-2"><a href="#как-используются-четыре-уровня">Как используются четыре уровня</a></li><li class="toc-level-2"><a href="#данные-прежде-профилей">Данные прежде профилей</a></li><li class="toc-level-2"><a href="#чего-нельзя-заключать">Чего нельзя заключать</a></li><li class="toc-level-2"><a href="#вопросы-для-разговора">Вопросы для разговора</a></li><li class="toc-level-2"><a href="#для-исследователя">Для исследователя</a></li><li class="toc-level-2"><a href="#следующий-материал">Следующий материал</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/family-formation-principles-en.html">English</a> · Русский · <a class="wiki-link" href="../concepts/family-formation-principles-uk.html">Українська</a></p>
@@ -98,7 +102,6 @@
 <h2 id="следующий-материал">Следующий материал <a class="anchor-link" href="#следующий-материал" aria-hidden="true">#</a></h2>
 <p>Продолжите с <a class="wiki-link" href="../concepts/christian-application-overview-ru.html">Христианское приложение Before We Build</a>, <a class="wiki-link" href="../concepts/value-moral-compatibility-ru.html">Ценностно-нравственная совместимость</a> и <a class="wiki-link" href="../concepts/typologies-as-supporting-tools-ru.html">Типологии как вспомогательные инструменты</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#определение-и-область-применения">Определение и область применения</a></li><li class="toc-level-2"><a href="#приоритеты-основания">Приоритеты основания</a></li><li class="toc-level-2"><a href="#как-используются-четыре-уровня">Как используются четыре уровня</a></li><li class="toc-level-2"><a href="#данные-прежде-профилей">Данные прежде профилей</a></li><li class="toc-level-2"><a href="#чего-нельзя-заключать">Чего нельзя заключать</a></li><li class="toc-level-2"><a href="#вопросы-для-разговора">Вопросы для разговора</a></li><li class="toc-level-2"><a href="#для-исследователя">Для исследователя</a></li><li class="toc-level-2"><a href="#следующий-материал">Следующий материал</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -109,6 +112,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

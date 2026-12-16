@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Public Language Boundaries</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Try the rule on a sentence of your own. Which qualification should stay?</p><ol class="reading-steps"><li><a href="#1-how-to-invite-the-reader-into-a-conversation">1. How to invite the reader into a conversation</a></li><li><a href="#4-phrase-level-boundaries">4. Phrase-level boundaries</a></li><li><a href="#8-reviewer-checklist">8. Reviewer checklist</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-how-to-invite-the-reader-into-a-conversation">1. How to invite the reader into a conversation</a></li><li class="toc-level-2"><a href="#2-words-that-describe-what-readers-can-expect">2. Words that describe what readers can expect</a></li><li class="toc-level-3"><a href="#ukrainian-public-wording">Ukrainian public wording</a></li><li class="toc-level-3"><a href="#russian-public-wording">Russian public wording</a></li><li class="toc-level-2"><a href="#3-terms-to-avoid-when-introducing-the-project">3. Terms to avoid when introducing the project</a></li><li class="toc-level-2"><a href="#4-phrase-level-boundaries">4. Phrase-level boundaries</a></li><li class="toc-level-3"><a href="#do-not-say">Do not say</a></li><li class="toc-level-3"><a href="#say-instead">Say instead</a></li><li class="toc-level-2"><a href="#5-button-and-navigation-wording">5. Button and navigation wording</a></li><li class="toc-level-2"><a href="#6-report-language-boundaries">6. Report language boundaries</a></li><li class="toc-level-2"><a href="#7-scripture-near-anchors">7. Scripture-near anchors</a></li><li class="toc-level-2"><a href="#8-reviewer-checklist">8. Reviewer checklist</a></li><li class="toc-level-2"><a href="#9-short-approved-public-wording">9. Short approved public wording</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Use this guide when writing in Ukrainian or Russian for readers of the Christian application of Before We Build. Start with what the reader can do to prepare for an honest conversation.</p>
@@ -516,7 +520,6 @@
 <li>any church-mediated introduction copy that describes access to single people without consent and privacy safeguards.</li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#1-how-to-invite-the-reader-into-a-conversation">1. How to invite the reader into a conversation</a></li><li class="toc-level-2"><a href="#2-words-that-describe-what-readers-can-expect">2. Words that describe what readers can expect</a></li><li class="toc-level-3"><a href="#ukrainian-public-wording">Ukrainian public wording</a></li><li class="toc-level-3"><a href="#russian-public-wording">Russian public wording</a></li><li class="toc-level-2"><a href="#3-terms-to-avoid-when-introducing-the-project">3. Terms to avoid when introducing the project</a></li><li class="toc-level-2"><a href="#4-phrase-level-boundaries">4. Phrase-level boundaries</a></li><li class="toc-level-3"><a href="#do-not-say">Do not say</a></li><li class="toc-level-3"><a href="#say-instead">Say instead</a></li><li class="toc-level-2"><a href="#5-button-and-navigation-wording">5. Button and navigation wording</a></li><li class="toc-level-2"><a href="#6-report-language-boundaries">6. Report language boundaries</a></li><li class="toc-level-2"><a href="#7-scripture-near-anchors">7. Scripture-near anchors</a></li><li class="toc-level-2"><a href="#8-reviewer-checklist">8. Reviewer checklist</a></li><li class="toc-level-2"><a href="#9-short-approved-public-wording">9. Short approved public wording</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -527,6 +530,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Пояснення</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Посібник із читання результатів тесту</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Виберіть твердження, яке можна перевірити. Який результат спонукав би вас його переглянути?</p><ol class="reading-steps"><li><a href="#розділення-рівнів">Розділення рівнів</a></li><li><a href="#позначки-ясності">Позначки ясності</a></li><li><a href="#практичне-правило">Практичне правило</a></li></ol></div><ul><li class="toc-level-2"><a href="#розділення-рівнів">Розділення рівнів</a></li><li class="toc-level-2"><a href="#як-читати-результат">Як читати результат</a></li><li class="toc-level-2"><a href="#позначки-ясності">Позначки ясності</a></li><li class="toc-level-2"><a href="#індивідуальний-результат-не-сумісність-пари">Індивідуальний результат — не сумісність пари</a></li><li class="toc-level-2"><a href="#як-читати-складений-результат">Як читати складений результат</a></li><li class="toc-level-2"><a href="#політика-мовного-fallback">Політика мовного fallback</a></li><li class="toc-level-2"><a href="#практичне-правило">Практичне правило</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Мови: <a class="wiki-link" href="../concepts/test-result-reading-guide-en.html">English</a> | <a class="wiki-link" href="../concepts/test-result-reading-guide-ru.html">Русский</a> | <strong>Українська</strong></p>
@@ -117,7 +121,6 @@
 <pre><code class="language-text">вивід тесту -&gt; попередня гіпотеза про тип -&gt; порівняння Top-3 -&gt; перевірка ясності -&gt; звірка з повторюваними даними</code></pre>
 <p>Бажана мова: <em>ймовірно</em>, <em>поточний найкращий варіант</em>, <em>робоча гіпотеза</em>, <em>потребує перевірки</em>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#розділення-рівнів">Розділення рівнів</a></li><li class="toc-level-2"><a href="#як-читати-результат">Як читати результат</a></li><li class="toc-level-2"><a href="#позначки-ясності">Позначки ясності</a></li><li class="toc-level-2"><a href="#індивідуальний-результат-не-сумісність-пари">Індивідуальний результат — не сумісність пари</a></li><li class="toc-level-2"><a href="#як-читати-складений-результат">Як читати складений результат</a></li><li class="toc-level-2"><a href="#політика-мовного-fallback">Політика мовного fallback</a></li><li class="toc-level-2"><a href="#практичне-правило">Практичне правило</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -128,6 +131,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

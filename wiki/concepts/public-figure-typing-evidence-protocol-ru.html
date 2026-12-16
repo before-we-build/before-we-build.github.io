@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Приложение к исследованию</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Протокол доказательной проверки гипотез о публичных фигурах</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Выберите одну деталь из источника. Как ещё её можно истолковать?</p><ol class="reading-steps"><li><a href="#назначение">Назначение</a></li><li><a href="#строка-доказательств">Строка доказательств</a></li><li><a href="#различающие-вопросы">Различающие вопросы</a></li></ol></div><ul><li class="toc-level-2"><a href="#назначение">Назначение</a></li><li class="toc-level-2"><a href="#для-каких-выводов-хватает-материалов">Для каких выводов хватает материалов</a></li><li class="toc-level-2"><a href="#иерархия-использования-источников">Иерархия использования источников</a></li><li class="toc-level-2"><a href="#строка-доказательств">Строка доказательств</a></li><li class="toc-level-2"><a href="#слепое-кодирование">Слепое кодирование</a></li><li class="toc-level-2"><a href="#различающие-вопросы">Различающие вопросы</a></li><li class="toc-level-2"><a href="#качественная-оценка-уверенности">Качественная оценка уверенности</a></li><li class="toc-level-2"><a href="#итоговый-отчёт">Итоговый отчёт</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="назначение">Назначение <a class="anchor-link" href="#назначение" aria-hidden="true">#</a></h2>
@@ -217,7 +221,6 @@
 <p>Отчёт содержит список источников, таблицу фрагментов, слепые наблюдения, отдельные обзоры трёх систем, результаты различающих вопросов, сильнейшие альтернативы, качественную уверенность и условие пересмотра. Моральные, духовные и поведенческие прогнозы исключаются.</p>
 <p>Для пилотирования приоритетны досье Сергея Санникова, Николая Романюка и Игоря Бандуры, потому что по ним уже намечены источники и конкурирующие гипотезы. См. <a class="wiki-link" href="../concepts/public-figure-typing-evidence-dossiers-batch-1-ru.html">Стартовые доказательные досье — Санников, Романюк, Бандура</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#назначение">Назначение</a></li><li class="toc-level-2"><a href="#для-каких-выводов-хватает-материалов">Для каких выводов хватает материалов</a></li><li class="toc-level-2"><a href="#иерархия-использования-источников">Иерархия использования источников</a></li><li class="toc-level-2"><a href="#строка-доказательств">Строка доказательств</a></li><li class="toc-level-2"><a href="#слепое-кодирование">Слепое кодирование</a></li><li class="toc-level-2"><a href="#различающие-вопросы">Различающие вопросы</a></li><li class="toc-level-2"><a href="#качественная-оценка-уверенности">Качественная оценка уверенности</a></li><li class="toc-level-2"><a href="#итоговый-отчёт">Итоговый отчёт</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -228,6 +231,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

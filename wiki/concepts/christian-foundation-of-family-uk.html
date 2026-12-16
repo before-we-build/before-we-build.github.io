@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">application</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Застосування</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Християнська основа розпізнавання щодо сім&#x27;ї</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Згадайте суперечку. Про що ви запитаєте обох, перш ніж робити висновок?</p><ol class="reading-steps"><li><a href="#християнська-основа">Християнська основа</a></li><li><a href="#безпека-прощення-й-порада">Безпека, прощення й порада</a></li><li><a href="#питання-для-розпізнавання">Питання для розпізнавання</a></li></ol></div><ul><li class="toc-level-2"><a href="#сфера-і-статус">Сфера і статус</a></li><li class="toc-level-2"><a href="#християнська-основа">Християнська основа</a></li><li class="toc-level-2"><a href="#межа-з-універсальним-ядром">Межа з універсальним ядром</a></li><li class="toc-level-2"><a href="#чому-типології-вторинні">Чому типології вторинні</a></li><li class="toc-level-2"><a href="#безпека-прощення-й-порада">Безпека, прощення й порада</a></li><li class="toc-level-2"><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li><li class="toc-level-2"><a href="#питання-для-розпізнавання">Питання для розпізнавання</a></li><li class="toc-level-2"><a href="#наступний-матеріал">Наступний матеріал</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="сфера-і-статус">Сфера і статус <a class="anchor-link" href="#сфера-і-статус" aria-hidden="true">#</a></h2>
@@ -128,7 +132,6 @@
 <h2 id="наступний-матеріал">Наступний матеріал <a class="anchor-link" href="#наступний-матеріал" aria-hidden="true">#</a></h2>
 <p>Див. <a class="wiki-link" href="../concepts/christian-application-overview-uk.html">Християнське застосування Before We Build</a>, <a class="wiki-link" href="../concepts/value-moral-compatibility-uk.html">Ціннісно-моральна сумісність</a>, <a class="wiki-link" href="../concepts/biblical-grounding-policy-uk.html">Політика біблійної опори</a> і <a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-uk.html">Епістемічний статус і межі висновку</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#сфера-і-статус">Сфера і статус</a></li><li class="toc-level-2"><a href="#християнська-основа">Християнська основа</a></li><li class="toc-level-2"><a href="#межа-з-універсальним-ядром">Межа з універсальним ядром</a></li><li class="toc-level-2"><a href="#чому-типології-вторинні">Чому типології вторинні</a></li><li class="toc-level-2"><a href="#безпека-прощення-й-порада">Безпека, прощення й порада</a></li><li class="toc-level-2"><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li><li class="toc-level-2"><a href="#питання-для-розпізнавання">Питання для розпізнавання</a></li><li class="toc-level-2"><a href="#наступний-матеріал">Наступний матеріал</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -139,6 +142,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Додаток до дослідження</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Історичний перший огляд гіпотез про чотирьох публічних осіб — 2026-06-21</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Виберіть одну деталь із джерела. Як іще її можна витлумачити?</p><ol class="reading-steps"><li><a href="#статус">Статус</a></li><li><a href="#помилки-й-альтернативи">Помилки й альтернативи</a></li><li><a href="#про-що-не-можна-судити-за-давніми-кодами">Про що не можна судити за давніми кодами</a></li></ol></div><ul><li class="toc-level-2"><a href="#статус">Статус</a></li><li class="toc-level-2"><a href="#як-змінилося-уявлення-про-аспекти">Як змінилося уявлення про аспекти</a></li><li class="toc-level-2"><a href="#які-варіанти-запропонували-під-час-першого-огляду">Які варіанти запропонували під час першого огляду</a></li><li class="toc-level-2"><a href="#що-було-безпосередньо-підтримано">Що було безпосередньо підтримано</a></li><li class="toc-level-2"><a href="#помилки-й-альтернативи">Помилки й альтернативи</a></li><li class="toc-level-2"><a href="#що-змінилося-після-запуску">Що змінилося після запуску</a></li><li class="toc-level-2"><a href="#про-що-не-можна-судити-за-давніми-кодами">Про що не можна судити за давніми кодами</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="статус">Статус <a class="anchor-link" href="#статус" aria-hidden="true">#</a></h2>
@@ -147,7 +151,6 @@
 <h2 id="про-що-не-можна-судити-за-давніми-кодами">Про що не можна судити за давніми кодами <a class="anchor-link" href="#про-що-не-можна-судити-за-давніми-кодами" aria-hidden="true">#</a></h2>
 <p>Історичні коди не можна використовувати для оцінювання віри, моральності, безпеки, пасторської придатності, авторитету, кадрового рішення або майбутнього стосунків. Див. <a class="wiki-link" href="../concepts/public-figure-typing-evidence-protocol-uk.html">Протокол доказової перевірки гіпотез про публічних осіб</a> і <a class="wiki-link" href="../concepts/public-figure-typing-evidence-dossiers-batch-1-uk.html">Початкові доказові досьє — Санніков, Романюк, Бандура</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#статус">Статус</a></li><li class="toc-level-2"><a href="#як-змінилося-уявлення-про-аспекти">Як змінилося уявлення про аспекти</a></li><li class="toc-level-2"><a href="#які-варіанти-запропонували-під-час-першого-огляду">Які варіанти запропонували під час першого огляду</a></li><li class="toc-level-2"><a href="#що-було-безпосередньо-підтримано">Що було безпосередньо підтримано</a></li><li class="toc-level-2"><a href="#помилки-й-альтернативи">Помилки й альтернативи</a></li><li class="toc-level-2"><a href="#що-змінилося-після-запуску">Що змінилося після запуску</a></li><li class="toc-level-2"><a href="#про-що-не-можна-судити-за-давніми-кодами">Про що не можна судити за давніми кодами</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -158,6 +161,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

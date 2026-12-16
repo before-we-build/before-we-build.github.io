@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="./index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="./index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v4</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Додаток до дослідження</span> <span class="badge badge-version">v4</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Розширений дослідницький глосарій</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Змініть одну деталь у прикладі. Чи підійде попереднє пояснення?</p><ol class="reading-steps"><li><a href="#приклад-усунення-двозначності">Приклад усунення двозначності</a></li><li><a href="#альтернативи-моделі-та-їх-порівняння">Альтернативи моделі та їх порівняння</a></li><li><a href="#висновок-і-невизначеність">Висновок і невизначеність</a></li></ol></div><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#модель-функція-аспект-і-позиція">Модель, функція, аспект і позиція</a></li><li class="toc-level-2"><a href="#приклад-усунення-двозначності">Приклад усунення двозначності</a></li><li class="toc-level-2"><a href="#конструкт-і-вимірювання">Конструкт і вимірювання</a></li><li class="toc-level-2"><a href="#надійність-і-валідність">Надійність і валідність</a></li><li class="toc-level-2"><a href="#альтернативи-моделі-та-їх-порівняння">Альтернативи моделі та їх порівняння</a></li><li class="toc-level-2"><a href="#висновок-і-невизначеність">Висновок і невизначеність</a></li><li class="toc-level-2"><a href="#словник-джерел-і-норм-та-практичні-питання">Словник джерел і норм та практичні питання</a></li><li class="toc-level-2"><a href="#дослідницький-маршрут-для-тверджень-про-пару">Дослідницький маршрут для тверджень про пару</a></li><li class="toc-level-2"><a href="#наступне-читання">Наступне читання</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="./glossary-extended-en.html">English</a> · <a class="wiki-link" href="./glossary-extended-ru.html">Русский</a> · Українська</p>
@@ -113,7 +117,6 @@
 <h2 id="наступне-читання">Наступне читання <a class="anchor-link" href="#наступне-читання" aria-hidden="true">#</a></h2>
 <p>Див. <a class="wiki-link" href="./concepts/compatibility-measurement-methods-uk.html">Методи вимірювання сумісності</a>, <a class="wiki-link" href="./concepts/latent-process-uk.html">Латентний процес</a> і <a class="wiki-link" href="./glossary-core-uk.html">Основний глосарій</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#модель-функція-аспект-і-позиція">Модель, функція, аспект і позиція</a></li><li class="toc-level-2"><a href="#приклад-усунення-двозначності">Приклад усунення двозначності</a></li><li class="toc-level-2"><a href="#конструкт-і-вимірювання">Конструкт і вимірювання</a></li><li class="toc-level-2"><a href="#надійність-і-валідність">Надійність і валідність</a></li><li class="toc-level-2"><a href="#альтернативи-моделі-та-їх-порівняння">Альтернативи моделі та їх порівняння</a></li><li class="toc-level-2"><a href="#висновок-і-невизначеність">Висновок і невизначеність</a></li><li class="toc-level-2"><a href="#словник-джерел-і-норм-та-практичні-питання">Словник джерел і норм та практичні питання</a></li><li class="toc-level-2"><a href="#дослідницький-маршрут-для-тверджень-про-пару">Дослідницький маршрут для тверджень про пару</a></li><li class="toc-level-2"><a href="#наступне-читання">Наступне читання</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -124,6 +127,7 @@
     </footer>
 
     <script src="./wiki-search.js"></script>
+    <script src="./wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

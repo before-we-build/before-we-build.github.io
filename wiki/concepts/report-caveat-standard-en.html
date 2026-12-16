@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Report Caveat Standard</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Try the rule on a sentence of your own. Which qualification should stay?</p><ol class="reading-steps"><li><a href="#standard-caveat-block">Standard caveat block</a></li><li><a href="#what-the-caveat-must-protect">What the caveat must protect</a></li><li><a href="#report-composer-implementation-rule">Report-composer implementation rule</a></li></ol></div><ul><li class="toc-level-2"><a href="#standard-caveat-block">Standard caveat block</a></li><li class="toc-level-2"><a href="#compact-caveat-block">Compact caveat block</a></li><li class="toc-level-2"><a href="#one-sentence-footer-reminder">One-sentence footer reminder</a></li><li class="toc-level-2"><a href="#what-the-caveat-must-protect">What the caveat must protect</a></li><li class="toc-level-2"><a href="#tone-rules">Tone rules</a></li><li class="toc-level-2"><a href="#localization-notes-for-russian-and-ukrainian">Localization notes for Russian and Ukrainian</a></li><li class="toc-level-2"><a href="#report-composer-implementation-rule">Report-composer implementation rule</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Use the caveats below in every report Before We Build generates. They apply to personal preparation maps, shared conversation maps, notes for review with a church and future formats for specific audiences.</p>
@@ -122,7 +126,6 @@ Before We Build does not decide for you. It helps you ask better questions so th
 <h2 id="report-composer-implementation-rule">Report-composer implementation rule <a class="anchor-link" href="#report-composer-implementation-rule" aria-hidden="true">#</a></h2>
 <p>Place one of these caveats before any interpretation the system generates. Check the wording around “recommended,” “risk,” “concern,” “difference,” or “next step,” wherever those phrases appear later. Does it still help the reader prepare questions for discussion? It must leave room for uncertainty and must never pass spiritual judgment or decide for the reader.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#standard-caveat-block">Standard caveat block</a></li><li class="toc-level-2"><a href="#compact-caveat-block">Compact caveat block</a></li><li class="toc-level-2"><a href="#one-sentence-footer-reminder">One-sentence footer reminder</a></li><li class="toc-level-2"><a href="#what-the-caveat-must-protect">What the caveat must protect</a></li><li class="toc-level-2"><a href="#tone-rules">Tone rules</a></li><li class="toc-level-2"><a href="#localization-notes-for-russian-and-ukrainian">Localization notes for Russian and Ukrainian</a></li><li class="toc-level-2"><a href="#report-composer-implementation-rule">Report-composer implementation rule</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -133,6 +136,7 @@ Before We Build does not decide for you. It helps you ask better questions so th
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

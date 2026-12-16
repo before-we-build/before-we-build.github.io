@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v3</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Додаток до дослідження</span> <span class="badge badge-version">v3</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Кейс цивільної карʼєри — гіпотеза SLI + ELVF + EPNF</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Виберіть одну деталь із джерела. Як іще її можна витлумачити?</p><ol class="reading-steps"><li><a href="#безпосередньо-спостережувані-дані">Безпосередньо спостережувані дані</a></li><li><a href="#альтернативні-пояснення">Альтернативні пояснення</a></li><li><a href="#що-перевіряти-в-реальній-роботі">Що перевіряти в реальній роботі</a></li></ol></div><ul><li class="toc-level-2"><a href="#статус-кейса">Статус кейса</a></li><li class="toc-level-2"><a href="#безпосередньо-спостережувані-дані">Безпосередньо спостережувані дані</a></li><li class="toc-level-2"><a href="#запитання-запропоновані-моделями">Запитання, запропоновані моделями</a></li><li class="toc-level-2"><a href="#варіанти-ролей-для-дослідження">Варіанти ролей для дослідження</a></li><li class="toc-level-2"><a href="#альтернативні-пояснення">Альтернативні пояснення</a></li><li class="toc-level-2"><a href="#що-перевіряти-в-реальній-роботі">Що перевіряти в реальній роботі</a></li><li class="toc-level-2"><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li><li class="toc-level-2"><a href="#статус-доказовості">Статус доказовості</a></li><li class="toc-level-2"><a href="#наступний-матеріал">Наступний матеріал</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/civilian-profile-sli-elvf-vpnb-en.html">English</a> · <a class="wiki-link" href="../concepts/civilian-profile-sli-elvf-vpnb-ru.html">Русский</a> · Українська</p>
@@ -96,7 +100,6 @@
 <h2 id="наступний-матеріал">Наступний матеріал <a class="anchor-link" href="#наступний-матеріал" aria-hidden="true">#</a></h2>
 <p>Див. <a class="wiki-link" href="../concepts/composite-profile-sli-elvf-vpnb-uk.html">Композитний профіль СЛІ + ЕЛВФ + Вч-Ми-Тп-Мб</a>, <a class="wiki-link" href="../concepts/esco-typology-mapping-uk.html">ESCO і типології — дослідницька межа</a> і <a class="wiki-link" href="../sources/civilian-career-role-families-uk.html">Сімейства цивільних професійних ролей</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#статус-кейса">Статус кейса</a></li><li class="toc-level-2"><a href="#безпосередньо-спостережувані-дані">Безпосередньо спостережувані дані</a></li><li class="toc-level-2"><a href="#запитання-запропоновані-моделями">Запитання, запропоновані моделями</a></li><li class="toc-level-2"><a href="#варіанти-ролей-для-дослідження">Варіанти ролей для дослідження</a></li><li class="toc-level-2"><a href="#альтернативні-пояснення">Альтернативні пояснення</a></li><li class="toc-level-2"><a href="#що-перевіряти-в-реальній-роботі">Що перевіряти в реальній роботі</a></li><li class="toc-level-2"><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li><li class="toc-level-2"><a href="#статус-доказовості">Статус доказовості</a></li><li class="toc-level-2"><a href="#наступний-матеріал">Наступний матеріал</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -107,6 +110,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

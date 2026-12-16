@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Пояснення</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Адекватний компроміс</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Згадайте суперечку. Про що ви запитаєте обох, перш ніж робити висновок?</p><ol class="reading-steps"><li><a href="#1-спочатку-межі-потім-форма">1. Спочатку межі, потім форма</a></li><li><a href="#5-ілюстративний-приклад">5. Ілюстративний приклад</a></li><li><a href="#6-запитання-для-розмови">6. Запитання для розмови</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-спочатку-межі-потім-форма">1. Спочатку межі, потім форма</a></li><li class="toc-level-2"><a href="#2-три-зони-рішення">2. Три зони рішення</a></li><li class="toc-level-2"><a href="#3-перевірка-за-чотирма-рівнями">3. Перевірка за чотирма рівнями</a></li><li class="toc-level-2"><a href="#4-спостереження-замість-типологічного-вердикту">4. Спостереження замість типологічного вердикту</a></li><li class="toc-level-2"><a href="#5-ілюстративний-приклад">5. Ілюстративний приклад</a></li><li class="toc-level-2"><a href="#6-запитання-для-розмови">6. Запитання для розмови</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>У BWB <strong>адекватним компромісом</strong> називають домовленість, на яку обоє погоджуються добровільно і яку можуть виконати. Змінюється спосіб діяти разом. Водночас зберігаються істотні обов’язки, гідність, згода й безпека. Це робоче поняття BWB. Воно не входить до канонічного словника типологій і не дає змоги обчислити сумісність.</p>
@@ -146,7 +150,6 @@
 </ul>
 <p>Див. <a class="wiki-link" href="../concepts/compatibility-level-boundaries-uk.html">Межі рівнів сумісності</a>, <a class="wiki-link" href="../concepts/evidence-workflow-and-walkthrough-uk.html">Робота зі свідченнями — приклад переїзду</a> і <a class="wiki-link" href="../concepts/adequate-intertype-formats-uk.html">Формати взаємодії для запропонованих соціонічних відносин</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#1-спочатку-межі-потім-форма">1. Спочатку межі, потім форма</a></li><li class="toc-level-2"><a href="#2-три-зони-рішення">2. Три зони рішення</a></li><li class="toc-level-2"><a href="#3-перевірка-за-чотирма-рівнями">3. Перевірка за чотирма рівнями</a></li><li class="toc-level-2"><a href="#4-спостереження-замість-типологічного-вердикту">4. Спостереження замість типологічного вердикту</a></li><li class="toc-level-2"><a href="#5-ілюстративний-приклад">5. Ілюстративний приклад</a></li><li class="toc-level-2"><a href="#6-запитання-для-розмови">6. Запитання для розмови</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -157,6 +160,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="./index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="./index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Пояснення</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Карта термінів для різних аудиторій</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Застосуйте правило до власної фрази. Яке застереження важливо зберегти?</p><ol class="reading-steps"><li><a href="#основне-правило">Основне правило</a></li><li><a href="#переклад-чотирьох-рівнів">Переклад чотирьох рівнів</a></li><li><a href="#редакційний-процес">Редакційний процес</a></li></ol></div><ul><li class="toc-level-2"><a href="#призначення">Призначення</a></li><li class="toc-level-2"><a href="#основне-правило">Основне правило</a></li><li class="toc-level-2"><a href="#мова-основи-й-рішень">Мова основи й рішень</a></li><li class="toc-level-2"><a href="#дослідницька-мова">Дослідницька мова</a></li><li class="toc-level-2"><a href="#переклад-чотирьох-рівнів">Переклад чотирьох рівнів</a></li><li class="toc-level-2"><a href="#мова-типологічних-систем">Мова типологічних систем</a></li><li class="toc-level-3"><a href="#терміни-соціоніки">Терміни соціоніки</a></li><li class="toc-level-3"><a href="#терміни-психософії">Терміни психософії</a></li><li class="toc-level-3"><a href="#терміни-темпористики">Терміни темпористики</a></li><li class="toc-level-2"><a href="#межа-ші">Межа ШІ</a></li><li class="toc-level-2"><a href="#мова-застосувань">Мова застосувань</a></li><li class="toc-level-2"><a href="#бажані-людські-питання">Бажані людські питання</a></li><li class="toc-level-2"><a href="#редакційний-процес">Редакційний процес</a></li><li class="toc-level-2"><a href="#сильні-не-твердження">Сильні не-твердження</a></li><li class="toc-level-2"><a href="#пов-язані-сторінки">Пов&#x27;язані сторінки</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="призначення">Призначення <a class="anchor-link" href="#призначення" aria-hidden="true">#</a></h2>
@@ -365,7 +369,6 @@
 <li><a class="wiki-link" href="./concepts/biblical-grounding-policy-uk.html">Політика біблійної опори</a></li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#призначення">Призначення</a></li><li class="toc-level-2"><a href="#основне-правило">Основне правило</a></li><li class="toc-level-2"><a href="#мова-основи-й-рішень">Мова основи й рішень</a></li><li class="toc-level-2"><a href="#дослідницька-мова">Дослідницька мова</a></li><li class="toc-level-2"><a href="#переклад-чотирьох-рівнів">Переклад чотирьох рівнів</a></li><li class="toc-level-2"><a href="#мова-типологічних-систем">Мова типологічних систем</a></li><li class="toc-level-3"><a href="#терміни-соціоніки">Терміни соціоніки</a></li><li class="toc-level-3"><a href="#терміни-психософії">Терміни психософії</a></li><li class="toc-level-3"><a href="#терміни-темпористики">Терміни темпористики</a></li><li class="toc-level-2"><a href="#межа-ші">Межа ШІ</a></li><li class="toc-level-2"><a href="#мова-застосувань">Мова застосувань</a></li><li class="toc-level-2"><a href="#бажані-людські-питання">Бажані людські питання</a></li><li class="toc-level-2"><a href="#редакційний-процес">Редакційний процес</a></li><li class="toc-level-2"><a href="#сильні-не-твердження">Сильні не-твердження</a></li><li class="toc-level-2"><a href="#пов-язані-сторінки">Пов&#x27;язані сторінки</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -376,6 +379,7 @@
     </footer>
 
     <script src="./wiki-search.js"></script>
+    <script src="./wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

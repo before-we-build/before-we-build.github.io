@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Research appendix</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Working Hypotheses About Public Figures Relevant to Ukraine&#x27;s Baptist Audience</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Pick a detail from a source. How else could you interpret it?</p><ol class="reading-steps"><li><a href="#status-and-ethical-boundary">Status and ethical boundary</a></li><li><a href="#what-supports-and-weakens-the-table">What supports and weakens the table</a></li><li><a href="#non-inferences">Non-inferences</a></li></ol></div><ul><li class="toc-level-2"><a href="#status-and-ethical-boundary">Status and ethical boundary</a></li><li class="toc-level-2"><a href="#source-base">Source base</a></li><li class="toc-level-2"><a href="#candidate-summary">Candidate summary</a></li><li class="toc-level-2"><a href="#what-supports-and-weakens-the-table">What supports and weakens the table</a></li><li class="toc-level-2"><a href="#what-to-collect-next">What to collect next</a></li><li class="toc-level-2"><a href="#non-inferences">Non-inferences</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="status-and-ethical-boundary">Status and ethical boundary <a class="anchor-link" href="#status-and-ethical-boundary" aria-hidden="true">#</a></h2>
@@ -185,7 +189,6 @@
 <p>The codes do not establish spirituality, character, safety, vocation, dignity, suitability for marriage, or relationship outcome. The hypotheses must not be used for church appointment, public reputational assessment, or attribution of hidden motives.</p>
 <p>See also: <a class="wiki-link" href="../concepts/public-figure-typing-evidence-protocol-en.html">Evidence Protocol for Testing Public-Figure Hypotheses</a>, <a class="wiki-link" href="../concepts/public-figure-typing-methodology-audit-en.html">Methodology Audit for Public-Figure Research</a>, <a class="wiki-link" href="../concepts/public-figure-typing-evidence-dossiers-batch-1-en.html">Initial Evidence Dossiers — Sannikov, Romaniuk, Bandura</a>.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#status-and-ethical-boundary">Status and ethical boundary</a></li><li class="toc-level-2"><a href="#source-base">Source base</a></li><li class="toc-level-2"><a href="#candidate-summary">Candidate summary</a></li><li class="toc-level-2"><a href="#what-supports-and-weakens-the-table">What supports and weakens the table</a></li><li class="toc-level-2"><a href="#what-to-collect-next">What to collect next</a></li><li class="toc-level-2"><a href="#non-inferences">Non-inferences</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -196,6 +199,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

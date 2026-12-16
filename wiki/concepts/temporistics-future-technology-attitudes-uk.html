@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Пояснення</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Ставлення до технологій та позиції Майбутнього в темпористиці</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Змініть одну деталь у прикладі. Чи підійде попереднє пояснення?</p><ol class="reading-steps"><li><a href="#наскрізний-приклад">Наскрізний приклад</a></li><li><a href="#альтернативні-пояснення">Альтернативні пояснення</a></li><li><a href="#що-не-можна-виводити">Що не можна виводити</a></li></ol></div><ul><li class="toc-level-2"><a href="#короткий-огляд-за-90-секунд">Короткий огляд за 90 секунд</a></li><li class="toc-level-2"><a href="#визначення-та-межі">Визначення та межі</a></li><li class="toc-level-2"><a href="#наскрізний-приклад">Наскрізний приклад</a></li><li class="toc-level-2"><a href="#прямі-спостереження">Прямі спостереження</a></li><li class="toc-level-2"><a href="#теоретична-модель-позицій">Теоретична модель позицій</a></li><li class="toc-level-2"><a href="#альтернативні-пояснення">Альтернативні пояснення</a></li><li class="toc-level-2"><a href="#що-не-можна-виводити">Що не можна виводити</a></li><li class="toc-level-2"><a href="#питання-для-практичної-розмови">Питання для практичної розмови</a></li><li class="toc-level-2"><a href="#дослідницький-маршрут-і-фальсифікація">Дослідницький маршрут і фальсифікація</a></li><li class="toc-level-2"><a href="#рекомендоване-читання">Рекомендоване читання</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/temporistics-future-technology-attitudes-en.html">English</a> · <a class="wiki-link" href="../concepts/temporistics-future-technology-attitudes-ru.html">Русский</a> · Українська</p>
@@ -170,7 +174,6 @@
 <li><a class="wiki-link" href="../concepts/compatibility-level-boundaries-uk.html">Межі рівнів сумісності</a></li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#короткий-огляд-за-90-секунд">Короткий огляд за 90 секунд</a></li><li class="toc-level-2"><a href="#визначення-та-межі">Визначення та межі</a></li><li class="toc-level-2"><a href="#наскрізний-приклад">Наскрізний приклад</a></li><li class="toc-level-2"><a href="#прямі-спостереження">Прямі спостереження</a></li><li class="toc-level-2"><a href="#теоретична-модель-позицій">Теоретична модель позицій</a></li><li class="toc-level-2"><a href="#альтернативні-пояснення">Альтернативні пояснення</a></li><li class="toc-level-2"><a href="#що-не-можна-виводити">Що не можна виводити</a></li><li class="toc-level-2"><a href="#питання-для-практичної-розмови">Питання для практичної розмови</a></li><li class="toc-level-2"><a href="#дослідницький-маршрут-і-фальсифікація">Дослідницький маршрут і фальсифікація</a></li><li class="toc-level-2"><a href="#рекомендоване-читання">Рекомендоване читання</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -181,6 +184,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

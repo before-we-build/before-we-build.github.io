@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Додаток до дослідження</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Специфікація тесту з темпористики</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Виберіть твердження, яке можна перевірити. Який результат спонукав би вас його переглянути?</p><ol class="reading-steps"><li><a href="#рамка-конструкту">Рамка конструкту</a></li><li><a href="#завдання-за-шкалою-лайкерта">Завдання за шкалою Лайкерта</a></li><li><a href="#застереження">Застереження</a></li></ol></div><ul><li class="toc-level-2"><a href="#статус">Статус</a></li><li class="toc-level-2"><a href="#рамка-конструкту">Рамка конструкту</a></li><li class="toc-level-2"><a href="#основні-шкали">Основні шкали</a></li><li class="toc-level-2"><a href="#рекомендована-структура-mvp">Рекомендована структура MVP</a></li><li class="toc-level-2"><a href="#початковий-банк-завдань">Початковий банк завдань</a></li><li class="toc-level-3"><a href="#завдання-за-шкалою-лайкерта">Завдання за шкалою Лайкерта</a></li><li class="toc-level-3"><a href="#завдання-з-вимушеним-вибором">Завдання з вимушеним вибором</a></li><li class="toc-level-2"><a href="#нарис-підрахунку">Нарис підрахунку</a></li><li class="toc-level-2"><a href="#застереження">Застереження</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Це перша чернетка тесту Before We Build із темпористики. Тут окремо описано структуру темпористики за джерелами й те, як її тлумачить Before We Build.</p>
@@ -188,7 +192,6 @@
 </ul>
 <p>Спільні психометричні запобіжники див. у <a class="wiki-link" href="../concepts/typology-test-design-protocol-uk.html">Протокол розроблення типологічних тестів</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#статус">Статус</a></li><li class="toc-level-2"><a href="#рамка-конструкту">Рамка конструкту</a></li><li class="toc-level-2"><a href="#основні-шкали">Основні шкали</a></li><li class="toc-level-2"><a href="#рекомендована-структура-mvp">Рекомендована структура MVP</a></li><li class="toc-level-2"><a href="#початковий-банк-завдань">Початковий банк завдань</a></li><li class="toc-level-3"><a href="#завдання-за-шкалою-лайкерта">Завдання за шкалою Лайкерта</a></li><li class="toc-level-3"><a href="#завдання-з-вимушеним-вибором">Завдання з вимушеним вибором</a></li><li class="toc-level-2"><a href="#нарис-підрахунку">Нарис підрахунку</a></li><li class="toc-level-2"><a href="#застереження">Застереження</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -199,6 +202,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

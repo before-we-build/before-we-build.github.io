@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Додаток до дослідження</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Зіставлення термінології MBTI ↔ соціоніки</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Поясніть один термін, не називаючи його. Яку відмінність важливо зберегти?</p><ol class="reading-steps"><li><a href="#основне-правило">Основне правило</a></li><li><a href="#приклад-таблиці-псевдонімів">Приклад таблиці псевдонімів</a></li><li><a href="#сильне-не-твердження">Сильне не-твердження</a></li></ol></div><ul><li class="toc-level-2"><a href="#основне-правило">Основне правило</a></li><li class="toc-level-2"><a href="#застереження-це-не-конвертер-типів">Застереження: це не конвертер типів</a></li><li class="toc-level-2"><a href="#чому-зіставлення-складне">Чому зіставлення складне</a></li><li class="toc-level-2"><a href="#j-p-і-раціональність-ірраціональність">J/P і раціональність/ірраціональність</a></li><li class="toc-level-2"><a href="#назви-функцій-схожі-але-не-тотожні">Назви функцій: схожі, але не тотожні</a></li><li class="toc-level-2"><a href="#політика-канонічних-назв-before-we-build">Політика канонічних назв Before We Build</a></li><li class="toc-level-2"><a href="#приклад-таблиці-псевдонімів">Приклад таблиці псевдонімів</a></li><li class="toc-level-2"><a href="#практичні-рекомендації-для-тестів-та-інтерфейсу">Практичні рекомендації для тестів та інтерфейсу</a></li><li class="toc-level-2"><a href="#сильне-не-твердження">Сильне не-твердження</a></li><li class="toc-level-2"><a href="#див-також">Див. також</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Спробуйте відрізнити INTj від INTJ. На вигляд різниця лише в тому, мала остання літера чи велика. Але в старому соціонічному записі вона показує, до якої групи належить провідна функція, а в MBTI — яка функція спрямована назовні. Це можуть бути різні функції.</p>
@@ -326,7 +330,6 @@ MBTI INTP означає соціонічний LII.</code></pre>
 <li><a class="wiki-link" href="../concepts/typology-code-conventions-uk.html">Правила запису типологічних кодів</a></li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#основне-правило">Основне правило</a></li><li class="toc-level-2"><a href="#застереження-це-не-конвертер-типів">Застереження: це не конвертер типів</a></li><li class="toc-level-2"><a href="#чому-зіставлення-складне">Чому зіставлення складне</a></li><li class="toc-level-2"><a href="#j-p-і-раціональність-ірраціональність">J/P і раціональність/ірраціональність</a></li><li class="toc-level-2"><a href="#назви-функцій-схожі-але-не-тотожні">Назви функцій: схожі, але не тотожні</a></li><li class="toc-level-2"><a href="#політика-канонічних-назв-before-we-build">Політика канонічних назв Before We Build</a></li><li class="toc-level-2"><a href="#приклад-таблиці-псевдонімів">Приклад таблиці псевдонімів</a></li><li class="toc-level-2"><a href="#практичні-рекомендації-для-тестів-та-інтерфейсу">Практичні рекомендації для тестів та інтерфейсу</a></li><li class="toc-level-2"><a href="#сильне-не-твердження">Сильне не-твердження</a></li><li class="toc-level-2"><a href="#див-також">Див. також</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -337,6 +340,7 @@ MBTI INTP означає соціонічний LII.</code></pre>
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

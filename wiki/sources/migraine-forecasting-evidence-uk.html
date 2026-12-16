@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">source-summary</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Огляд джерела</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Мігрень, прогнозування і перше Майбутнє — огляд свідчень</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Виберіть одне твердження. Які дані його підтверджують? Що поки невідомо?</p><ol class="reading-steps"><li><a href="#що-стверджують-автори">Що стверджують автори</a></li><li><a href="#представлені-дані">Представлені дані</a></li><li><a href="#обмеження-й-альтернативні-пояснення">Обмеження й альтернативні пояснення</a></li></ol></div><ul><li class="toc-level-2"><a href="#питання-і-межі-огляду">Питання і межі огляду</a></li><li class="toc-level-2"><a href="#що-стверджують-автори">Що стверджують автори</a></li><li class="toc-level-2"><a href="#представлені-дані">Представлені дані</a></li><li class="toc-level-2"><a href="#обмеження-й-альтернативні-пояснення">Обмеження й альтернативні пояснення</a></li><li class="toc-level-2"><a href="#що-bwb-приймає">Що BWB приймає</a></li><li class="toc-level-2"><a href="#що-залишається-неперевіреним">Що залишається неперевіреним</a></li><li class="toc-level-2"><a href="#що-bwb-відкидає">Що BWB відкидає</a></li><li class="toc-level-2"><a href="#маршрут-дослідника-й-подальше-читання">Маршрут дослідника й подальше читання</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../sources/migraine-forecasting-evidence-en.html">English</a> · <a class="wiki-link" href="../sources/migraine-forecasting-evidence-ru.html">Русский</a> · Українська</p>
@@ -136,7 +140,6 @@
 <p>Див. запропонований протокол у репозиторії: <code>research/instruments/migraine-forecasting-hypothesis-2026-10-01.md</code> (поза генерованим сайтом wiki). Клінічна неврологія має визначити встановлення статусу мігрені; дослідник Темпористики — свідчення аспекту й позиції; фахівці з психометрики та статистики — перевірити незалежне кодування, засліплення оцінювачів, завдання прогнозування, змішувальні чинники й попередню реєстрацію до набору учасників.</p>
 <p>Корисні питання: які прогнози датовані до результату? Скільки помилок і контрприкладів враховано? Чи оцінювали мігрень та 1F незалежно? Далі: <a class="wiki-link" href="../entities/captain-kapitan-uk.html">Темпористичний архетип 1F — Капітан</a> і <a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-uk.html">Епістемічний статус і межі висновку</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#питання-і-межі-огляду">Питання і межі огляду</a></li><li class="toc-level-2"><a href="#що-стверджують-автори">Що стверджують автори</a></li><li class="toc-level-2"><a href="#представлені-дані">Представлені дані</a></li><li class="toc-level-2"><a href="#обмеження-й-альтернативні-пояснення">Обмеження й альтернативні пояснення</a></li><li class="toc-level-2"><a href="#що-bwb-приймає">Що BWB приймає</a></li><li class="toc-level-2"><a href="#що-залишається-неперевіреним">Що залишається неперевіреним</a></li><li class="toc-level-2"><a href="#що-bwb-відкидає">Що BWB відкидає</a></li><li class="toc-level-2"><a href="#маршрут-дослідника-й-подальше-читання">Маршрут дослідника й подальше читання</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -147,6 +150,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

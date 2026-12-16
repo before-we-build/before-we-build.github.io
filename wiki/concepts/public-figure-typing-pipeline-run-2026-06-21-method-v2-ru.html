@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">historical</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Приложение к исследованию</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="historical">Архив</span></div>
             <h1>Исторический методологический обзор v2 публичных фигур — 2026-06-21</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><ul><li class="toc-level-2"><a href="#статус">Статус</a></li><li class="toc-level-2"><a href="#уведомление-о-смене-онтологии">Уведомление о смене онтологии</a></li><li class="toc-level-2"><a href="#методические-изменения-v2">Методические изменения v2</a></li><li class="toc-level-2"><a href="#кандидаты-зафиксированные-в-v2">Кандидаты, зафиксированные в v2</a></li><li class="toc-level-2"><a href="#что-v2-исправил">Что v2 исправил</a></li><li class="toc-level-2"><a href="#наблюдения-и-конкурирующие-объяснения">Наблюдения и конкурирующие объяснения</a></li><li class="toc-level-2"><a href="#следующие-данные">Следующие данные</a></li><li class="toc-level-2"><a href="#не-выводы">Не-выводы</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="статус">Статус <a class="anchor-link" href="#статус" aria-hidden="true">#</a></h2>
@@ -209,7 +213,6 @@
 <h2 id="не-выводы">Не-выводы <a class="anchor-link" href="#не-выводы" aria-hidden="true">#</a></h2>
 <p>Запись не оценивает веру, характер, нравственность, безопасность, пасторскую пригодность, авторитет или будущие поступки. Она не используется для кадровых, репутационных, брачных или доверительных решений. См. <a class="wiki-link" href="../concepts/public-figure-typing-evidence-protocol-ru.html">Протокол доказательной проверки гипотез о публичных фигурах</a> и <a class="wiki-link" href="../concepts/public-figure-typing-methodology-audit-ru.html">Аудит методик для исследования публичных фигур</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#статус">Статус</a></li><li class="toc-level-2"><a href="#уведомление-о-смене-онтологии">Уведомление о смене онтологии</a></li><li class="toc-level-2"><a href="#методические-изменения-v2">Методические изменения v2</a></li><li class="toc-level-2"><a href="#кандидаты-зафиксированные-в-v2">Кандидаты, зафиксированные в v2</a></li><li class="toc-level-2"><a href="#что-v2-исправил">Что v2 исправил</a></li><li class="toc-level-2"><a href="#наблюдения-и-конкурирующие-объяснения">Наблюдения и конкурирующие объяснения</a></li><li class="toc-level-2"><a href="#следующие-данные">Следующие данные</a></li><li class="toc-level-2"><a href="#не-выводы">Не-выводы</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -220,6 +223,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

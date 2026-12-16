@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Приложение к исследованию</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Сопоставление терминологии MBTI ↔ соционики</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Объясните один термин, не называя его. Какое различие важно сохранить?</p><ol class="reading-steps"><li><a href="#основное-правило">Основное правило</a></li><li><a href="#пример-таблицы-псевдонимов">Пример таблицы псевдонимов</a></li><li><a href="#сильное-не-утверждение">Сильное не-утверждение</a></li></ol></div><ul><li class="toc-level-2"><a href="#основное-правило">Основное правило</a></li><li class="toc-level-2"><a href="#оговорки-это-не-конвертер-типов">Оговорки: это не конвертер типов</a></li><li class="toc-level-2"><a href="#почему-сопоставление-трудно">Почему сопоставление трудно</a></li><li class="toc-level-2"><a href="#j-p-и-рациональность-иррациональность">J/P и рациональность/иррациональность</a></li><li class="toc-level-2"><a href="#названия-функций-похожи-но-не-тождественны">Названия функций: похожи, но не тождественны</a></li><li class="toc-level-2"><a href="#политика-канонических-названий-before-we-build">Политика канонических названий Before We Build</a></li><li class="toc-level-2"><a href="#пример-таблицы-псевдонимов">Пример таблицы псевдонимов</a></li><li class="toc-level-2"><a href="#практические-рекомендации-для-тестов-и-интерфейса">Практические рекомендации для тестов и интерфейса</a></li><li class="toc-level-2"><a href="#сильное-не-утверждение">Сильное не-утверждение</a></li><li class="toc-level-2"><a href="#см-также">См. также</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Попробуйте отличить INTj от INTJ. На вид разница только в том, строчная последняя буква или заглавная. Но в старой соционической записи она показывает, к какой группе относится ведущая функция, а в MBTI — какая функция направлена вовне. Это могут быть разные функции.</p>
@@ -326,7 +330,6 @@ MBTI INTP означает соционический LII.</code></pre>
 <li><a class="wiki-link" href="../concepts/typology-code-conventions-ru.html">Правила записи типологических кодов</a></li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#основное-правило">Основное правило</a></li><li class="toc-level-2"><a href="#оговорки-это-не-конвертер-типов">Оговорки: это не конвертер типов</a></li><li class="toc-level-2"><a href="#почему-сопоставление-трудно">Почему сопоставление трудно</a></li><li class="toc-level-2"><a href="#j-p-и-рациональность-иррациональность">J/P и рациональность/иррациональность</a></li><li class="toc-level-2"><a href="#названия-функций-похожи-но-не-тождественны">Названия функций: похожи, но не тождественны</a></li><li class="toc-level-2"><a href="#политика-канонических-названий-before-we-build">Политика канонических названий Before We Build</a></li><li class="toc-level-2"><a href="#пример-таблицы-псевдонимов">Пример таблицы псевдонимов</a></li><li class="toc-level-2"><a href="#практические-рекомендации-для-тестов-и-интерфейса">Практические рекомендации для тестов и интерфейса</a></li><li class="toc-level-2"><a href="#сильное-не-утверждение">Сильное не-утверждение</a></li><li class="toc-level-2"><a href="#см-также">См. также</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -337,6 +340,7 @@ MBTI INTP означает соционический LII.</code></pre>
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

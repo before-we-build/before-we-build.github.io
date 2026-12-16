@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">historical</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Додаток до дослідження</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="historical">Архів</span></div>
             <h1>Історичний методологічний огляд v2 публічних осіб — 2026-06-21</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><ul><li class="toc-level-2"><a href="#статус">Статус</a></li><li class="toc-level-2"><a href="#повідомлення-про-зміну-онтології">Повідомлення про зміну онтології</a></li><li class="toc-level-2"><a href="#методичні-зміни-v2">Методичні зміни v2</a></li><li class="toc-level-2"><a href="#кандидати-зафіксовані-у-v2">Кандидати, зафіксовані у v2</a></li><li class="toc-level-2"><a href="#що-v2-виправив">Що v2 виправив</a></li><li class="toc-level-2"><a href="#спостереження-й-конкурентні-пояснення">Спостереження й конкурентні пояснення</a></li><li class="toc-level-2"><a href="#наступні-дані">Наступні дані</a></li><li class="toc-level-2"><a href="#не-висновки">Не-висновки</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="статус">Статус <a class="anchor-link" href="#статус" aria-hidden="true">#</a></h2>
@@ -209,7 +213,6 @@
 <h2 id="не-висновки">Не-висновки <a class="anchor-link" href="#не-висновки" aria-hidden="true">#</a></h2>
 <p>Запис не оцінює віру, характер, моральність, безпеку, пасторську придатність, авторитет або майбутні вчинки. Його не використовують для кадрових, репутаційних, шлюбних чи довірчих рішень. Див. <a class="wiki-link" href="../concepts/public-figure-typing-evidence-protocol-uk.html">Протокол доказової перевірки гіпотез про публічних осіб</a> і <a class="wiki-link" href="../concepts/public-figure-typing-methodology-audit-uk.html">Аудит методик для дослідження публічних осіб</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#статус">Статус</a></li><li class="toc-level-2"><a href="#повідомлення-про-зміну-онтології">Повідомлення про зміну онтології</a></li><li class="toc-level-2"><a href="#методичні-зміни-v2">Методичні зміни v2</a></li><li class="toc-level-2"><a href="#кандидати-зафіксовані-у-v2">Кандидати, зафіксовані у v2</a></li><li class="toc-level-2"><a href="#що-v2-виправив">Що v2 виправив</a></li><li class="toc-level-2"><a href="#спостереження-й-конкурентні-пояснення">Спостереження й конкурентні пояснення</a></li><li class="toc-level-2"><a href="#наступні-дані">Наступні дані</a></li><li class="toc-level-2"><a href="#не-висновки">Не-висновки</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -220,6 +223,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

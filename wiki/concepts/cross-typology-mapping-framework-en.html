@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Research appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Cross-Typology Mapping Framework</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Name one claim you could test. What result would make you reconsider it?</p><ol class="reading-steps"><li><a href="#overview">Overview</a></li><li><a href="#cross-system-mapping">Cross-System Mapping</a></li><li><a href="#validation-hypothesis-example">Validation Hypothesis Example</a></li></ol></div><ul><li class="toc-level-2"><a href="#overview">Overview</a></li><li class="toc-level-2"><a href="#pipeline-architecture">Pipeline Architecture</a></li><li class="toc-level-2"><a href="#cross-system-mapping">Cross-System Mapping</a></li><li class="toc-level-3"><a href="#socionics-mbti-common-but-disputed-approximation">Socionics → MBTI (Common But Disputed Approximation)</a></li><li class="toc-level-3"><a href="#temporistics-mbti-hypothesized">Temporistics → MBTI (Hypothesized)</a></li><li class="toc-level-3"><a href="#psychosophy-mbti-hypothesized">Psychosophy → MBTI (Hypothesized)</a></li><li class="toc-level-2"><a href="#validation-hypothesis-example">Validation Hypothesis Example</a></li><li class="toc-level-3"><a href="#combined-temporistics-socionics-predicts-satisfaction-better-than-either-alone">Combined Temporistics + Socionics predicts satisfaction better than either alone</a></li><li class="toc-level-2"><a href="#tooling-reference">Tooling Reference</a></li><li class="toc-level-3"><a href="#personanexus">PersonaNexus</a></li><li class="toc-level-3"><a href="#oasis-platform-survey-interviews">OASIS-platform (Survey Interviews)</a></li><li class="toc-level-2"><a href="#next-steps">Next Steps</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="overview">Overview <a class="anchor-link" href="#overview" aria-hidden="true">#</a></h2>
@@ -228,7 +232,6 @@
 <li><strong>Empirical check:</strong> OASIS-platform interviews with real typed participants</li>
 </ol>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#overview">Overview</a></li><li class="toc-level-2"><a href="#pipeline-architecture">Pipeline Architecture</a></li><li class="toc-level-2"><a href="#cross-system-mapping">Cross-System Mapping</a></li><li class="toc-level-3"><a href="#socionics-mbti-common-but-disputed-approximation">Socionics → MBTI (Common But Disputed Approximation)</a></li><li class="toc-level-3"><a href="#temporistics-mbti-hypothesized">Temporistics → MBTI (Hypothesized)</a></li><li class="toc-level-3"><a href="#psychosophy-mbti-hypothesized">Psychosophy → MBTI (Hypothesized)</a></li><li class="toc-level-2"><a href="#validation-hypothesis-example">Validation Hypothesis Example</a></li><li class="toc-level-3"><a href="#combined-temporistics-socionics-predicts-satisfaction-better-than-either-alone">Combined Temporistics + Socionics predicts satisfaction better than either alone</a></li><li class="toc-level-2"><a href="#tooling-reference">Tooling Reference</a></li><li class="toc-level-3"><a href="#personanexus">PersonaNexus</a></li><li class="toc-level-3"><a href="#oasis-platform-survey-interviews">OASIS-platform (Survey Interviews)</a></li><li class="toc-level-2"><a href="#next-steps">Next Steps</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -239,6 +242,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

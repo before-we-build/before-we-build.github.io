@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">entity</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Довідка</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Психософський тип ЕВЛФ (EVLF)</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Згадайте один вчинок. Чи можна пояснити його роллю людини або обставинами?</p><ol class="reading-steps"><li><a href="#як-читати-позиції">Як читати позиції</a></li><li><a href="#питання-для-перевірки">Питання для перевірки</a></li><li><a href="#важливо">Важливо</a></li></ol></div><ul><li class="toc-level-2"><a href="#розбір-коду">Розбір коду</a></li><li class="toc-level-2"><a href="#як-читати-позиції">Як читати позиції</a></li><li class="toc-level-2"><a href="#важливо">Важливо</a></li><li class="toc-level-2"><a href="#питання-для-перевірки">Питання для перевірки</a></li><li class="toc-level-2"><a href="#див-також">Див. також</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../entities/psychosophy-type-evlf-en.html">English</a> · <a class="wiki-link" href="../entities/psychosophy-type-evlf-ru.html">Русский</a> · Українська</p>
@@ -96,7 +100,6 @@
 <li><a class="wiki-link" href="../concepts/test-result-reading-guide-uk.html">Посібник із читання результатів тесту</a></li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#розбір-коду">Розбір коду</a></li><li class="toc-level-2"><a href="#як-читати-позиції">Як читати позиції</a></li><li class="toc-level-2"><a href="#важливо">Важливо</a></li><li class="toc-level-2"><a href="#питання-для-перевірки">Питання для перевірки</a></li><li class="toc-level-2"><a href="#див-також">Див. також</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -107,6 +110,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

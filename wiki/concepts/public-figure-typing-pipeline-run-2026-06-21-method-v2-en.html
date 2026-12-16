@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">historical</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Research appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="historical">Archive</span></div>
             <h1>Historical Methodology-v2 Review of Public Figures — 2026-06-21</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><ul><li class="toc-level-2"><a href="#status">Status</a></li><li class="toc-level-2"><a href="#ontology-supersession-notice">Ontology supersession notice</a></li><li class="toc-level-2"><a href="#method-changes-in-v2">Method changes in v2</a></li><li class="toc-level-2"><a href="#candidates-recorded-in-v2">Candidates recorded in v2</a></li><li class="toc-level-2"><a href="#what-v2-corrected">What v2 corrected</a></li><li class="toc-level-2"><a href="#observations-and-competing-explanations">Observations and competing explanations</a></li><li class="toc-level-2"><a href="#next-evidence">Next evidence</a></li><li class="toc-level-2"><a href="#non-inferences">Non-inferences</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="status">Status <a class="anchor-link" href="#status" aria-hidden="true">#</a></h2>
@@ -209,7 +213,6 @@
 <h2 id="non-inferences">Non-inferences <a class="anchor-link" href="#non-inferences" aria-hidden="true">#</a></h2>
 <p>The record does not evaluate faith, character, morality, safety, pastoral fitness, authority, or future behaviour. It is not used for staffing, reputation, marriage, or trust decisions. See <a class="wiki-link" href="../concepts/public-figure-typing-evidence-protocol-en.html">Evidence Protocol for Testing Public-Figure Hypotheses</a> and <a class="wiki-link" href="../concepts/public-figure-typing-methodology-audit-en.html">Methodology Audit for Public-Figure Research</a>.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#status">Status</a></li><li class="toc-level-2"><a href="#ontology-supersession-notice">Ontology supersession notice</a></li><li class="toc-level-2"><a href="#method-changes-in-v2">Method changes in v2</a></li><li class="toc-level-2"><a href="#candidates-recorded-in-v2">Candidates recorded in v2</a></li><li class="toc-level-2"><a href="#what-v2-corrected">What v2 corrected</a></li><li class="toc-level-2"><a href="#observations-and-competing-explanations">Observations and competing explanations</a></li><li class="toc-level-2"><a href="#next-evidence">Next evidence</a></li><li class="toc-level-2"><a href="#non-inferences">Non-inferences</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -220,6 +223,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

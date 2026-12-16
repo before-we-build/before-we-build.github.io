@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">application</span> <span class="badge badge-version">v4</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Застосування</span> <span class="badge badge-version">v4</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Типології як допоміжні інструменти</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Згадайте суперечку. Про що ви запитаєте обох, перш ніж робити висновок?</p><ol class="reading-steps"><li><a href="#за-90-секунд">За 90 секунд</a></li><li><a href="#запитання-для-розмови">Запитання для розмови</a></li><li><a href="#для-дослідника">Для дослідника</a></li></ol></div><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#визначення-та-сфера-застосування">Визначення та сфера застосування</a></li><li class="toc-level-2"><a href="#чим-типології-можуть-допомогти">Чим типології можуть допомогти</a></li><li class="toc-level-2"><a href="#три-нееквівалентні-моделі">Три нееквівалентні моделі</a></li><li class="toc-level-2"><a href="#спостереження-і-гіпотеза">Спостереження і гіпотеза</a></li><li class="toc-level-2"><a href="#альтернативні-пояснення">Альтернативні пояснення</a></li><li class="toc-level-2"><a href="#чого-типології-не-встановлюють">Чого типології не встановлюють</a></li><li class="toc-level-2"><a href="#християнські-обмеження">Християнські обмеження</a></li><li class="toc-level-2"><a href="#запитання-для-розмови">Запитання для розмови</a></li><li class="toc-level-2"><a href="#для-дослідника">Для дослідника</a></li><li class="toc-level-2"><a href="#наступний-матеріал">Наступний матеріал</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/typologies-as-supporting-tools-en.html">English</a> · <a class="wiki-link" href="../concepts/typologies-as-supporting-tools-ru.html">Русский</a> · Українська</p>
@@ -101,7 +105,6 @@
 <h2 id="наступний-матеріал">Наступний матеріал <a class="anchor-link" href="#наступний-матеріал" aria-hidden="true">#</a></h2>
 <p>Продовжте з <a class="wiki-link" href="../concepts/typology-reconceptualization-uk.html">Переосмислення типологій</a>, <a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-uk.html">Епістемічний статус і межі висновку</a> і <a class="wiki-link" href="../concepts/family-formation-principles-uk.html">Принципи формування сімʼї</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#визначення-та-сфера-застосування">Визначення та сфера застосування</a></li><li class="toc-level-2"><a href="#чим-типології-можуть-допомогти">Чим типології можуть допомогти</a></li><li class="toc-level-2"><a href="#три-нееквівалентні-моделі">Три нееквівалентні моделі</a></li><li class="toc-level-2"><a href="#спостереження-і-гіпотеза">Спостереження і гіпотеза</a></li><li class="toc-level-2"><a href="#альтернативні-пояснення">Альтернативні пояснення</a></li><li class="toc-level-2"><a href="#чого-типології-не-встановлюють">Чого типології не встановлюють</a></li><li class="toc-level-2"><a href="#християнські-обмеження">Християнські обмеження</a></li><li class="toc-level-2"><a href="#запитання-для-розмови">Запитання для розмови</a></li><li class="toc-level-2"><a href="#для-дослідника">Для дослідника</a></li><li class="toc-level-2"><a href="#наступний-матеріал">Наступний матеріал</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -112,6 +115,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

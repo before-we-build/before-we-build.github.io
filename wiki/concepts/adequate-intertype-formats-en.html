@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Interaction Formats for Proposed Socionics Relations</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Think of a disagreement. What would you ask both people before drawing a conclusion?</p><ol class="reading-steps"><li><a href="#1-choosing-a-format">1. Choosing a format</a></li><li><a href="#3-what-to-test-in-reality">3. What to test in reality</a></li><li><a href="#5-limits-and-revision">5. Limits and revision</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-choosing-a-format">1. Choosing a format</a></li><li class="toc-level-2"><a href="#2-qualitative-relation-map">2. Qualitative relation map</a></li><li class="toc-level-2"><a href="#3-what-to-test-in-reality">3. What to test in reality</a></li><li class="toc-level-2"><a href="#4-family-and-closeness">4. Family and closeness</a></li><li class="toc-level-2"><a href="#5-limits-and-revision">5. Limits and revision</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>How might two people communicate more clearly? Traditional relation names suggest formats to try. They cannot rank pairs or tell people how close to be.</p>
@@ -202,7 +206,6 @@
 <p>If a proposed format does not improve accuracy, reciprocity, and repair, change it regardless of the typological story. If coercion, violence, exploitation, or fear of refusal is present, ordinary format experiments stop and safety takes priority.</p>
 <p>See <a class="wiki-link" href="../concepts/adequate-compromise-en.html">Adequate Compromise</a>, <a class="wiki-link" href="../concepts/adequate-compromise-relations-all-typologies-en.html">Compromise and Type Relations Across Three Typologies</a>, and <a class="wiki-link" href="../concepts/tactical-compatibility-en.html">Tactical Compatibility</a>.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#1-choosing-a-format">1. Choosing a format</a></li><li class="toc-level-2"><a href="#2-qualitative-relation-map">2. Qualitative relation map</a></li><li class="toc-level-2"><a href="#3-what-to-test-in-reality">3. What to test in reality</a></li><li class="toc-level-2"><a href="#4-family-and-closeness">4. Family and closeness</a></li><li class="toc-level-2"><a href="#5-limits-and-revision">5. Limits and revision</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -213,6 +216,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

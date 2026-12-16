@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Adequate Compromise</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Think of a disagreement. What would you ask both people before drawing a conclusion?</p><ol class="reading-steps"><li><a href="#1-boundaries-before-form">1. Boundaries before form</a></li><li><a href="#5-illustrative-example">5. Illustrative example</a></li><li><a href="#6-conversation-questions">6. Conversation questions</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-boundaries-before-form">1. Boundaries before form</a></li><li class="toc-level-2"><a href="#2-three-decision-zones">2. Three decision zones</a></li><li class="toc-level-2"><a href="#3-four-level-check">3. Four-level check</a></li><li class="toc-level-2"><a href="#4-observations-instead-of-a-typological-verdict">4. Observations instead of a typological verdict</a></li><li class="toc-level-2"><a href="#5-illustrative-example">5. Illustrative example</a></li><li class="toc-level-2"><a href="#6-conversation-questions">6. Conversation questions</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>In BWB, an <strong>adequate compromise</strong> is an agreement both people freely choose and can carry out. It changes how they work together while respecting essential duties, dignity, consent and safety. This working term falls outside standard typology terminology and offers no way to calculate compatibility.</p>
@@ -146,7 +150,6 @@
 </ul>
 <p>See <a class="wiki-link" href="../concepts/compatibility-level-boundaries-en.html">Compatibility Level Boundaries</a>, <a class="wiki-link" href="../concepts/evidence-workflow-and-walkthrough-en.html">Evidence Workflow and Relocation Walkthrough</a>, and <a class="wiki-link" href="../concepts/adequate-intertype-formats-en.html">Interaction Formats for Proposed Socionics Relations</a>.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#1-boundaries-before-form">1. Boundaries before form</a></li><li class="toc-level-2"><a href="#2-three-decision-zones">2. Three decision zones</a></li><li class="toc-level-2"><a href="#3-four-level-check">3. Four-level check</a></li><li class="toc-level-2"><a href="#4-observations-instead-of-a-typological-verdict">4. Observations instead of a typological verdict</a></li><li class="toc-level-2"><a href="#5-illustrative-example">5. Illustrative example</a></li><li class="toc-level-2"><a href="#6-conversation-questions">6. Conversation questions</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -157,6 +160,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

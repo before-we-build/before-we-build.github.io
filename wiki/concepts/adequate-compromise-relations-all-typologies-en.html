@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Compromise and Type Relations Across Three Typologies</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Think of a disagreement. What would you ask both people before drawing a conclusion?</p><ol class="reading-steps"><li><a href="#1-unit-of-analysis">1. Unit of analysis</a></li><li><a href="#4-rival-explanations">4. Rival explanations</a></li><li><a href="#5-practical-record">5. Practical record</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-unit-of-analysis">1. Unit of analysis</a></li><li class="toc-level-2"><a href="#2-socionics-relations">2. Socionics relations</a></li><li class="toc-level-2"><a href="#3-psychosophy-and-temporistics">3. Psychosophy and Temporistics</a></li><li class="toc-level-2"><a href="#4-rival-explanations">4. Rival explanations</a></li><li class="toc-level-2"><a href="#5-practical-record">5. Practical record</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Can these two people reach a compromise? Would it be safe or desirable? A proposed type relation alone cannot answer either question. Use each relation name to ask what might help, what could cause friction and what you would need to observe.</p>
@@ -216,7 +220,6 @@ Confidence: [low / limited / supported by repeated evidence]</code></pre>
 <p>Confidence describes the evidence for a specific claim, not the quality of the pair.</p>
 <p>See <a class="wiki-link" href="../concepts/adequate-intertype-formats-en.html">Interaction Formats for Proposed Socionics Relations</a>, <a class="wiki-link" href="../concepts/compatibility-level-boundaries-en.html">Compatibility Level Boundaries</a>, and the corresponding relation pages.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#1-unit-of-analysis">1. Unit of analysis</a></li><li class="toc-level-2"><a href="#2-socionics-relations">2. Socionics relations</a></li><li class="toc-level-2"><a href="#3-psychosophy-and-temporistics">3. Psychosophy and Temporistics</a></li><li class="toc-level-2"><a href="#4-rival-explanations">4. Rival explanations</a></li><li class="toc-level-2"><a href="#5-practical-record">5. Practical record</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -227,6 +230,7 @@ Confidence: [low / limited / supported by repeated evidence]</code></pre>
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

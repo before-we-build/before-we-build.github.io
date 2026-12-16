@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">hub</span> <span class="badge badge-version">v4</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Обзор</span> <span class="badge badge-version">v4</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Четырёхуровневая архитектура совместимости</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Измените одну деталь в примере. Подойдёт ли прежнее объяснение?</p><ol class="reading-steps"><li><a href="#пример-решение-о-переезде">Пример: решение о переезде</a></li><li><a href="#что-влияет-сразу-на-несколько-уровней">Что влияет сразу на несколько уровней</a></li><li><a href="#границы-этой-карты">Границы этой карты</a></li></ol></div><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#как-устроена-карта">Как устроена карта</a></li><li class="toc-level-2"><a href="#пример-решение-о-переезде">Пример: решение о переезде</a></li><li class="toc-level-2"><a href="#что-можно-наблюдать">Что можно наблюдать</a></li><li class="toc-level-2"><a href="#что-ещё-предстоит-проверить">Что ещё предстоит проверить</a></li><li class="toc-level-2"><a href="#что-влияет-сразу-на-несколько-уровней">Что влияет сразу на несколько уровней</a></li><li class="toc-level-2"><a href="#границы-этой-карты">Границы этой карты</a></li><li class="toc-level-2"><a href="#вопросы-для-разговора">Вопросы для разговора</a></li><li class="toc-level-2"><a href="#как-проверить-пользу-подхода">Как проверить пользу подхода</a></li><li class="toc-level-2"><a href="#куда-дальше">Куда дальше</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/four-level-compatibility-architecture-en.html">English</a> · Русский · <a class="wiki-link" href="../concepts/four-level-compatibility-architecture-uk.html">Українська</a></p>
@@ -124,7 +128,6 @@
 <p>Прочитайте <a class="wiki-link" href="../concepts/compatibility-level-boundaries-ru.html">как различать уровни</a>. Затем переходите к каждому из них, начиная с <a class="wiki-link" href="../concepts/value-moral-compatibility-ru.html">ценностно-нравственного основания</a>.</p>
 <p>Можно также проследить, <a class="wiki-link" href="../concepts/human-compatibility-history-ru.html">как менялись представления о совместимости</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#как-устроена-карта">Как устроена карта</a></li><li class="toc-level-2"><a href="#пример-решение-о-переезде">Пример: решение о переезде</a></li><li class="toc-level-2"><a href="#что-можно-наблюдать">Что можно наблюдать</a></li><li class="toc-level-2"><a href="#что-ещё-предстоит-проверить">Что ещё предстоит проверить</a></li><li class="toc-level-2"><a href="#что-влияет-сразу-на-несколько-уровней">Что влияет сразу на несколько уровней</a></li><li class="toc-level-2"><a href="#границы-этой-карты">Границы этой карты</a></li><li class="toc-level-2"><a href="#вопросы-для-разговора">Вопросы для разговора</a></li><li class="toc-level-2"><a href="#как-проверить-пользу-подхода">Как проверить пользу подхода</a></li><li class="toc-level-2"><a href="#куда-дальше">Куда дальше</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -135,6 +138,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

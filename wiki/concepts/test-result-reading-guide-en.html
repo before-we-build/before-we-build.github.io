@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Explanation</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Test Result Reading Guide</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Name one claim you could test. What result would make you reconsider it?</p><ol class="reading-steps"><li><a href="#level-separation">Level Separation</a></li><li><a href="#clarity-labels">Clarity Labels</a></li><li><a href="#practical-rule">Practical Rule</a></li></ol></div><ul><li class="toc-level-2"><a href="#level-separation">Level Separation</a></li><li class="toc-level-2"><a href="#how-to-read-a-result">How to Read a Result</a></li><li class="toc-level-2"><a href="#clarity-labels">Clarity Labels</a></li><li class="toc-level-2"><a href="#an-individual-result-is-not-pair-compatibility">An Individual Result Is Not Pair Compatibility</a></li><li class="toc-level-2"><a href="#reading-composite-results">Reading Composite Results</a></li><li class="toc-level-2"><a href="#language-fallback-policy">Language Fallback Policy</a></li><li class="toc-level-2"><a href="#practical-rule">Practical Rule</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Languages: <strong>English</strong> | <a class="wiki-link" href="../concepts/test-result-reading-guide-ru.html">Русский</a> | <a class="wiki-link" href="../concepts/test-result-reading-guide-uk.html">Українська</a></p>
@@ -117,7 +121,6 @@
 <pre><code class="language-text">test output -&gt; provisional type hypothesis -&gt; compare with Top-3 -&gt; check clarity -&gt; verify against repeated evidence</code></pre>
 <p>Prefer cautious wording: <em>likely</em>, <em>current best fit</em>, <em>working hypothesis</em>, <em>needs verification</em>.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#level-separation">Level Separation</a></li><li class="toc-level-2"><a href="#how-to-read-a-result">How to Read a Result</a></li><li class="toc-level-2"><a href="#clarity-labels">Clarity Labels</a></li><li class="toc-level-2"><a href="#an-individual-result-is-not-pair-compatibility">An Individual Result Is Not Pair Compatibility</a></li><li class="toc-level-2"><a href="#reading-composite-results">Reading Composite Results</a></li><li class="toc-level-2"><a href="#language-fallback-policy">Language Fallback Policy</a></li><li class="toc-level-2"><a href="#practical-rule">Practical Rule</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -128,6 +131,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

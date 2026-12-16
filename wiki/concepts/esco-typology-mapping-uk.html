@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Додаток до дослідження</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>ESCO і типології — дослідницька межа</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Виберіть твердження, яке можна перевірити. Який результат спонукав би вас його переглянути?</p><ol class="reading-steps"><li><a href="#вужче-дослідницьке-питання">Вужче дослідницьке питання</a></li><li><a href="#ілюстративний-приклад-devops">Ілюстративний приклад DevOps</a></li><li><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li></ol></div><ul><li class="toc-level-2"><a href="#коротко">Коротко</a></li><li class="toc-level-2"><a href="#правомірне-використання-таксономії-професій">Правомірне використання таксономії професій</a></li><li class="toc-level-2"><a href="#вужче-дослідницьке-питання">Вужче дослідницьке питання</a></li><li class="toc-level-2"><a href="#безпечний-порядок-дослідження">Безпечний порядок дослідження</a></li><li class="toc-level-2"><a href="#ілюстративний-приклад-devops">Ілюстративний приклад DevOps</a></li><li class="toc-level-2"><a href="#військові-та-інші-високоризикові-ролі">Військові та інші високоризикові ролі</a></li><li class="toc-level-2"><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li><li class="toc-level-2"><a href="#наступний-матеріал">Наступний матеріал</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/esco-typology-mapping-en.html">English</a> · <a class="wiki-link" href="../concepts/esco-typology-mapping-ru.html">Русский</a> · Українська</p>
@@ -89,7 +93,6 @@
 <h2 id="наступний-матеріал">Наступний матеріал <a class="anchor-link" href="#наступний-матеріал" aria-hidden="true">#</a></h2>
 <p>Див. <a class="wiki-link" href="../concepts/civilian-profile-sli-elvf-vpnb-uk.html">Кейс цивільної карʼєри — гіпотеза SLI + ELVF + EPNF</a>, <a class="wiki-link" href="../concepts/validation-program-uk.html">Програма валідації</a> і <a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-uk.html">Епістемічний статус і межі висновку</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#коротко">Коротко</a></li><li class="toc-level-2"><a href="#правомірне-використання-таксономії-професій">Правомірне використання таксономії професій</a></li><li class="toc-level-2"><a href="#вужче-дослідницьке-питання">Вужче дослідницьке питання</a></li><li class="toc-level-2"><a href="#безпечний-порядок-дослідження">Безпечний порядок дослідження</a></li><li class="toc-level-2"><a href="#ілюстративний-приклад-devops">Ілюстративний приклад DevOps</a></li><li class="toc-level-2"><a href="#військові-та-інші-високоризикові-ролі">Військові та інші високоризикові ролі</a></li><li class="toc-level-2"><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li><li class="toc-level-2"><a href="#наступний-матеріал">Наступний матеріал</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -100,6 +103,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Пояснення</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Стандарт застережень у звітах</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Застосуйте правило до власної фрази. Яке застереження важливо зберегти?</p><ol class="reading-steps"><li><a href="#стандартний-блок">Стандартний блок</a></li><li><a href="#що-має-захищати-застереження">Що має захищати застереження</a></li><li><a href="#правило-для-компонувальника-звітів">Правило для компонувальника звітів</a></li></ol></div><ul><li class="toc-level-2"><a href="#стандартний-блок">Стандартний блок</a></li><li class="toc-level-2"><a href="#стислий-блок">Стислий блок</a></li><li class="toc-level-2"><a href="#нагадування-внизу-звіту">Нагадування внизу звіту</a></li><li class="toc-level-2"><a href="#що-має-захищати-застереження">Що має захищати застереження</a></li><li class="toc-level-2"><a href="#правила-тону">Правила тону</a></li><li class="toc-level-2"><a href="#примітки-щодо-російської-й-української-локалізації">Примітки щодо російської й української локалізації</a></li><li class="toc-level-2"><a href="#правило-для-компонувальника-звітів">Правило для компонувальника звітів</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>У кожному звіті Before We Build використовуйте одне із застережень нижче. Правило поширюється на особисті карти підготовки, спільні карти розмови, нотатки для обговорення в церкві й майбутні формати для окремих аудиторій.</p>
@@ -122,7 +126,6 @@ Before We Build не ухвалює рішення за вас. Він допо�
 <h2 id="правило-для-компонувальника-звітів">Правило для компонувальника звітів <a class="anchor-link" href="#правило-для-компонувальника-звітів" aria-hidden="true">#</a></h2>
 <p>Складаючи звіт, розмістіть одне із цих застережень перед будь-яким тлумаченням, яке пропонує система. Якщо далі трапляються слова «рекомендація», «ризик», «занепокоєння», «відмінність» або «наступний крок», перечитайте весь уривок. Чи й далі він допомагає підготувати запитання для розмови? Текст має зберігати невизначеність там, де вона є. Він не може виносити духовний вирок або вирішувати за читача.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#стандартний-блок">Стандартний блок</a></li><li class="toc-level-2"><a href="#стислий-блок">Стислий блок</a></li><li class="toc-level-2"><a href="#нагадування-внизу-звіту">Нагадування внизу звіту</a></li><li class="toc-level-2"><a href="#що-має-захищати-застереження">Що має захищати застереження</a></li><li class="toc-level-2"><a href="#правила-тону">Правила тону</a></li><li class="toc-level-2"><a href="#примітки-щодо-російської-й-української-локалізації">Примітки щодо російської й української локалізації</a></li><li class="toc-level-2"><a href="#правило-для-компонувальника-звітів">Правило для компонувальника звітів</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -133,6 +136,7 @@ Before We Build не ухвалює рішення за вас. Він допо�
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

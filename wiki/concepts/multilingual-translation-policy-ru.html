@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Приложение к исследованию</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Политика многоязычных переводов</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Примените правило к своей фразе. Какую оговорку важно сохранить?</p><ol class="reading-steps"><li><a href="#назначение">Назначение</a></li><li><a href="#смысловая-проверка">Смысловая проверка</a></li><li><a href="#оговорка">Оговорка</a></li></ol></div><ul><li class="toc-level-2"><a href="#назначение">Назначение</a></li><li class="toc-level-2"><a href="#имена-файлов">Имена файлов</a></li><li class="toc-level-2"><a href="#общие-метаданные">Общие метаданные</a></li><li class="toc-level-2"><a href="#ссылки">Ссылки</a></li><li class="toc-level-2"><a href="#смысловая-проверка">Смысловая проверка</a></li><li class="toc-level-2"><a href="#оговорка">Оговорка</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/multilingual-translation-policy-en.html">English</a> | Русский | <a class="wiki-link" href="../concepts/multilingual-translation-policy-uk.html">Українська</a></p>
@@ -83,7 +87,6 @@
 <h2 id="оговорка">Оговорка <a class="anchor-link" href="#оговорка" aria-hidden="true">#</a></h2>
 <p><code>translation-does-not-strengthen-claims</code>: проектная гипотеза остаётся гипотезой во всех языках, даже если в одном языке доступна более уверенно звучащая бытовая формулировка.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#назначение">Назначение</a></li><li class="toc-level-2"><a href="#имена-файлов">Имена файлов</a></li><li class="toc-level-2"><a href="#общие-метаданные">Общие метаданные</a></li><li class="toc-level-2"><a href="#ссылки">Ссылки</a></li><li class="toc-level-2"><a href="#смысловая-проверка">Смысловая проверка</a></li><li class="toc-level-2"><a href="#оговорка">Оговорка</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -94,6 +97,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

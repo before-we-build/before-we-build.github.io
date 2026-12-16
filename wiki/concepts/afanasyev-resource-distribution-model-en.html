@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Research appendix</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>A Resource Reading of Afanasyev&#x27;s Model</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Pick one idea in the model. What could you observe directly? What would still be a guess?</p><ol class="reading-steps"><li><a href="#status-and-scope">Status and scope</a></li><li><a href="#what-can-be-observed">What can be observed</a></li><li><a href="#what-cannot-be-inferred">What cannot be inferred</a></li></ol></div><ul><li class="toc-level-2"><a href="#status-and-scope">Status and scope</a></li><li class="toc-level-2"><a href="#what-is-attributed-to-the-source">What is attributed to the source</a></li><li class="toc-level-2"><a href="#four-domains-of-action">Four domains of action</a></li><li class="toc-level-2"><a href="#what-can-be-observed">What can be observed</a></li><li class="toc-level-2"><a href="#possible-pair-mechanisms">Possible pair mechanisms</a></li><li class="toc-level-2"><a href="#what-cannot-be-inferred">What cannot be inferred</a></li><li class="toc-level-2"><a href="#practical-questions">Practical questions</a></li><li class="toc-level-2"><a href="#research-programme">Research programme</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="status-and-scope">Status and scope <a class="anchor-link" href="#status-and-scope" aria-hidden="true">#</a></h2>
@@ -182,7 +186,6 @@
 <p>Until researchers test these questions, the resource reading remains a way to frame questions.</p>
 <p>See also: <a class="wiki-link" href="../concepts/operational-compatibility-en.html">Operational Compatibility</a>, <a class="wiki-link" href="../concepts/latent-process-en.html">Latent Process</a>, <a class="wiki-link" href="../concepts/compatibility-level-boundaries-en.html">Compatibility Level Boundaries</a>.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#status-and-scope">Status and scope</a></li><li class="toc-level-2"><a href="#what-is-attributed-to-the-source">What is attributed to the source</a></li><li class="toc-level-2"><a href="#four-domains-of-action">Four domains of action</a></li><li class="toc-level-2"><a href="#what-can-be-observed">What can be observed</a></li><li class="toc-level-2"><a href="#possible-pair-mechanisms">Possible pair mechanisms</a></li><li class="toc-level-2"><a href="#what-cannot-be-inferred">What cannot be inferred</a></li><li class="toc-level-2"><a href="#practical-questions">Practical questions</a></li><li class="toc-level-2"><a href="#research-programme">Research programme</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -193,6 +196,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Объяснение</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Реестр обозначений типологий</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Объясните один термин, не называя его. Какое различие важно сохранить?</p><ol class="reading-steps"><li><a href="#1-психософия-формулы-и-псевдонимы-традиции-афанасьева">1. Психософия: формулы и псевдонимы традиции Афанасьева</a></li><li><a href="#2-темпористика-формулы-тетрады-и-псевдонимы-источника">2. Темпористика: формулы, тетрады и псевдонимы источника</a></li><li><a href="#3-соционика-коды-и-атрибутированные-псевдонимы">3. Соционика: коды и атрибутированные псевдонимы</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-психософия-формулы-и-псевдонимы-традиции-афанасьева">1. Психософия: формулы и псевдонимы традиции Афанасьева</a></li><li class="toc-level-2"><a href="#2-темпористика-формулы-тетрады-и-псевдонимы-источника">2. Темпористика: формулы, тетрады и псевдонимы источника</a></li><li class="toc-level-2"><a href="#3-соционика-коды-и-атрибутированные-псевдонимы">3. Соционика: коды и атрибутированные псевдонимы</a></li><li class="toc-level-2"><a href="#4-правило-вывода">4. Правило вывода</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Здесь можно проверить, как пишется код и из какой традиции взят его псевдоним. Псевдоним — историческое название кода. По нему нельзя судить о сходстве человека с тем, чьё имя носит код.</p>
@@ -410,7 +414,6 @@
 <li>Если после кода вы добавляете характеристику, укажите отдельные основания для неё и обозначьте её как гипотезу. Она не входит в каноническое определение типа.</li>
 </ol>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#1-психософия-формулы-и-псевдонимы-традиции-афанасьева">1. Психософия: формулы и псевдонимы традиции Афанасьева</a></li><li class="toc-level-2"><a href="#2-темпористика-формулы-тетрады-и-псевдонимы-источника">2. Темпористика: формулы, тетрады и псевдонимы источника</a></li><li class="toc-level-2"><a href="#3-соционика-коды-и-атрибутированные-псевдонимы">3. Соционика: коды и атрибутированные псевдонимы</a></li><li class="toc-level-2"><a href="#4-правило-вывода">4. Правило вывода</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -421,6 +424,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

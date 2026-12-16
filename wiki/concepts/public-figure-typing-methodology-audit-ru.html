@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Приложение к исследованию</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Аудит методик для исследования публичных фигур</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Выберите одну деталь из источника. Как ещё её можно истолковать?</p><ol class="reading-steps"><li><a href="#вывод">Вывод</a></li><li><a href="#что-показали-рассмотренные-подходы">Что показали рассмотренные подходы</a></li><li><a href="#матрица-допустимого-использования">Матрица допустимого использования</a></li></ol></div><ul><li class="toc-level-2"><a href="#вывод">Вывод</a></li><li class="toc-level-2"><a href="#что-показали-рассмотренные-подходы">Что показали рассмотренные подходы</a></li><li class="toc-level-2"><a href="#матрица-допустимого-использования">Матрица допустимого использования</a></li><li class="toc-level-2"><a href="#роль-ai">Роль AI</a></li><li class="toc-level-2"><a href="#системные-предостережения">Системные предостережения</a></li><li class="toc-level-2"><a href="#применение-к-текущему-корпусу">Применение к текущему корпусу</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="вывод">Вывод <a class="anchor-link" href="#вывод" aria-hidden="true">#</a></h2>
@@ -175,7 +179,6 @@
 <p>Для союзных руководителей должность остаётся сильным альтернативным объяснением. Для Сергея Санникова письменный корпус полезен для анализа аргументации, но не показывает живое несогласие. Для Николая Романюка нужны разные проповеднические и разговорные жанры. Для Игоря Бандуры нужны материалы вне темы духовного отцовства. Темпористические кандидаты по всем фигурам особенно предварительны из-за слабой внешней методической базы.</p>
 <p>См. <a class="wiki-link" href="../concepts/public-figure-typing-evidence-protocol-ru.html">Протокол доказательной проверки гипотез о публичных фигурах</a>, <a class="wiki-link" href="../concepts/public-figure-typing-agent-pipeline-ru.html">Человеко-ведомый доказательный процесс для гипотез о публичных фигурах</a> и <a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-ru.html">Эпистемический статус и пределы вывода</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#вывод">Вывод</a></li><li class="toc-level-2"><a href="#что-показали-рассмотренные-подходы">Что показали рассмотренные подходы</a></li><li class="toc-level-2"><a href="#матрица-допустимого-использования">Матрица допустимого использования</a></li><li class="toc-level-2"><a href="#роль-ai">Роль AI</a></li><li class="toc-level-2"><a href="#системные-предостережения">Системные предостережения</a></li><li class="toc-level-2"><a href="#применение-к-текущему-корпусу">Применение к текущему корпусу</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -186,6 +189,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

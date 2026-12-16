@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">application</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Применение</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Сравнение христианских моделей духовной зрелости</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Выберите одну идею из модели. Что вы могли бы увидеть сами, а о чём пока можно лишь догадываться?</p><ol class="reading-steps"><li><a href="#1-библейские-ориентиры">1. Библейские ориентиры</a></li><li><a href="#3-что-можно-наблюдать">3. Что можно наблюдать</a></li><li><a href="#4-альтернативные-объяснения">4. Альтернативные объяснения</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-библейские-ориентиры">1. Библейские ориентиры</a></li><li class="toc-level-2"><a href="#2-внешние-модели">2. Внешние модели</a></li><li class="toc-level-2"><a href="#3-что-можно-наблюдать">3. Что можно наблюдать</a></li><li class="toc-level-2"><a href="#4-альтернативные-объяснения">4. Альтернативные объяснения</a></li><li class="toc-level-2"><a href="#5-рекомендация-для-bwb">5. Рекомендация для BWB</a></li><li class="toc-level-2"><a href="#6-источники-для-проверки">6. Источники для проверки</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>В чём может проявляться духовный рост? Библейский образ может показать, как христианину следует жить. Психолог может исследовать, как со временем меняется понимание веры. Здесь мы сравниваем библейские образы, модели ученичества, традиции духовного формирования и психологию развития веры. Мы не сводим эти подходы к единой шкале и не используем ни одну из внешних моделей как тест готовности к браку.</p>
@@ -169,7 +173,6 @@
 <p>При использовании сверяйте первичный текст, конфессиональный контекст и точный смысл цитируемой модели.</p>
 <p>См. <a class="wiki-link" href="../concepts/spiritual-foundation-levels-ru.html">Духовное основание и направленность пары</a> и <a class="wiki-link" href="../concepts/christian-application-overview-ru.html">Христианское приложение Before We Build</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#1-библейские-ориентиры">1. Библейские ориентиры</a></li><li class="toc-level-2"><a href="#2-внешние-модели">2. Внешние модели</a></li><li class="toc-level-2"><a href="#3-что-можно-наблюдать">3. Что можно наблюдать</a></li><li class="toc-level-2"><a href="#4-альтернативные-объяснения">4. Альтернативные объяснения</a></li><li class="toc-level-2"><a href="#5-рекомендация-для-bwb">5. Рекомендация для BWB</a></li><li class="toc-level-2"><a href="#6-источники-для-проверки">6. Источники для проверки</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -180,6 +183,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

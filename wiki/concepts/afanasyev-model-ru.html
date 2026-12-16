@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v3</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Объяснение</span> <span class="badge badge-version">v3</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Модель психософии Афанасьева</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Выберите одну идею из модели. Что вы могли бы увидеть сами, а о чём пока можно лишь догадываться?</p><ol class="reading-steps"><li><a href="#определение">Определение</a></li><li><a href="#наблюдение-и-вывод">Наблюдение и вывод</a></li><li><a href="#чего-нельзя-заключать">Чего нельзя заключать</a></li></ol></div><ul><li class="toc-level-2"><a href="#определение">Определение</a></li><li class="toc-level-2"><a href="#четыре-аспекта">Четыре аспекта</a></li><li class="toc-level-2"><a href="#структура-кода">Структура кода</a></li><li class="toc-level-2"><a href="#утверждения-о-позициях">Утверждения о позициях</a></li><li class="toc-level-2"><a href="#интерпретация-before-we-build">Интерпретация Before We Build</a></li><li class="toc-level-2"><a href="#наблюдение-и-вывод">Наблюдение и вывод</a></li><li class="toc-level-2"><a href="#чего-нельзя-заключать">Чего нельзя заключать</a></li><li class="toc-level-2"><a href="#следующий-материал">Следующий материал</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/afanasyev-model-en.html">English</a> · Русский · <a class="wiki-link" href="../concepts/afanasyev-model-uk.html">Українська</a></p>
@@ -108,7 +112,6 @@
 <h2 id="следующий-материал">Следующий материал <a class="anchor-link" href="#следующий-материал" aria-hidden="true">#</a></h2>
 <p>См. <a class="wiki-link" href="../entities/psychosophy-overview-ru.html">Обзор психософии</a>, <a class="wiki-link" href="../concepts/psychosophy-functions-ru.html">Функции психософии</a>, <a class="wiki-link" href="../relations/psychosophy-intertype-relations-ru.html">Интертипные отношения в психософии</a> и <a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-ru.html">Эпистемический статус и пределы вывода</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#определение">Определение</a></li><li class="toc-level-2"><a href="#четыре-аспекта">Четыре аспекта</a></li><li class="toc-level-2"><a href="#структура-кода">Структура кода</a></li><li class="toc-level-2"><a href="#утверждения-о-позициях">Утверждения о позициях</a></li><li class="toc-level-2"><a href="#интерпретация-before-we-build">Интерпретация Before We Build</a></li><li class="toc-level-2"><a href="#наблюдение-и-вывод">Наблюдение и вывод</a></li><li class="toc-level-2"><a href="#чего-нельзя-заключать">Чего нельзя заключать</a></li><li class="toc-level-2"><a href="#следующий-материал">Следующий материал</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -119,6 +122,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

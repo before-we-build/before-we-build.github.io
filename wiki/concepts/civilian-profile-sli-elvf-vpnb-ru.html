@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v3</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Приложение к исследованию</span> <span class="badge badge-version">v3</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Кейс гражданской карьеры — гипотеза SLI + ELVF + EPNF</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Выберите одну деталь из источника. Как ещё её можно истолковать?</p><ol class="reading-steps"><li><a href="#непосредственно-наблюдаемые-данные">Непосредственно наблюдаемые данные</a></li><li><a href="#альтернативные-объяснения">Альтернативные объяснения</a></li><li><a href="#что-проверять-в-реальной-работе">Что проверять в реальной работе</a></li></ol></div><ul><li class="toc-level-2"><a href="#статус-кейса">Статус кейса</a></li><li class="toc-level-2"><a href="#непосредственно-наблюдаемые-данные">Непосредственно наблюдаемые данные</a></li><li class="toc-level-2"><a href="#вопросы-предложенные-моделями">Вопросы, предложенные моделями</a></li><li class="toc-level-2"><a href="#варианты-ролей-для-исследования">Варианты ролей для исследования</a></li><li class="toc-level-2"><a href="#альтернативные-объяснения">Альтернативные объяснения</a></li><li class="toc-level-2"><a href="#что-проверять-в-реальной-работе">Что проверять в реальной работе</a></li><li class="toc-level-2"><a href="#чего-нельзя-заключать">Чего нельзя заключать</a></li><li class="toc-level-2"><a href="#статус-доказательности">Статус доказательности</a></li><li class="toc-level-2"><a href="#следующий-материал">Следующий материал</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/civilian-profile-sli-elvf-vpnb-en.html">English</a> · Русский · <a class="wiki-link" href="../concepts/civilian-profile-sli-elvf-vpnb-uk.html">Українська</a></p>
@@ -96,7 +100,6 @@
 <h2 id="следующий-материал">Следующий материал <a class="anchor-link" href="#следующий-материал" aria-hidden="true">#</a></h2>
 <p>См. <a class="wiki-link" href="../concepts/composite-profile-sli-elvf-vpnb-ru.html">Композитный профиль СЛИ + ЭЛВФ + ВПНБ</a>, <a class="wiki-link" href="../concepts/esco-typology-mapping-ru.html">ESCO и типологии — исследовательская граница</a> и <a class="wiki-link" href="../sources/civilian-career-role-families-ru.html">Семейства гражданских профессиональных ролей</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#статус-кейса">Статус кейса</a></li><li class="toc-level-2"><a href="#непосредственно-наблюдаемые-данные">Непосредственно наблюдаемые данные</a></li><li class="toc-level-2"><a href="#вопросы-предложенные-моделями">Вопросы, предложенные моделями</a></li><li class="toc-level-2"><a href="#варианты-ролей-для-исследования">Варианты ролей для исследования</a></li><li class="toc-level-2"><a href="#альтернативные-объяснения">Альтернативные объяснения</a></li><li class="toc-level-2"><a href="#что-проверять-в-реальной-работе">Что проверять в реальной работе</a></li><li class="toc-level-2"><a href="#чего-нельзя-заключать">Чего нельзя заключать</a></li><li class="toc-level-2"><a href="#статус-доказательности">Статус доказательности</a></li><li class="toc-level-2"><a href="#следующий-материал">Следующий материал</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -107,6 +110,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

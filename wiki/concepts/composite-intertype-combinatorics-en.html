@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Research appendix</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>How Many Profile and Relation Combinations Do Three Typologies Produce?</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Pick one idea in the model. What could you observe directly? What would still be a guess?</p><ol class="reading-steps"><li><a href="#1-composite-profiles">1. Composite profiles</a></li><li><a href="#3-person-profiles-vs-relation-patterns-what-each-number-actually-counts">3. Person profiles vs. relation patterns: what each number actually counts</a></li><li><a href="#4-inference-limits">4. Inference limits</a></li></ol></div><ul><li class="toc-level-2"><a href="#status">Status</a></li><li class="toc-level-2"><a href="#1-composite-profiles">1. Composite profiles</a></li><li class="toc-level-2"><a href="#2-pairs-of-profiles">2. Pairs of profiles</a></li><li class="toc-level-2"><a href="#3-person-profiles-vs-relation-patterns-what-each-number-actually-counts">3. Person profiles vs. relation patterns: what each number actually counts</a></li><li class="toc-level-2"><a href="#4-inference-limits">4. Inference limits</a></li><li class="toc-level-2"><a href="#5-research-use">5. Research use</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>English · <a class="wiki-link" href="../concepts/composite-intertype-combinatorics-ru.html">Русский</a> · <a class="wiki-link" href="../concepts/composite-intertype-combinatorics-uk.html">Українська</a></p>
@@ -168,7 +172,6 @@
 <p>In practice, composite codes can help organize case records. Never use them to rate a pair numerically or issue a verdict about them.</p>
 <p><strong>Where to go next:</strong> read how to <a class="wiki-link" href="../concepts/adequate-compromise-relations-all-typologies-en.html">turn relation labels into real-life checks</a>, how to <a class="wiki-link" href="../concepts/compatibility-level-boundaries-en.html">keep compatibility levels distinct</a>, and the <a class="wiki-link" href="../concepts/compatibility-measurement-roadmap-en.html">compatibility measurement roadmap</a>.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#status">Status</a></li><li class="toc-level-2"><a href="#1-composite-profiles">1. Composite profiles</a></li><li class="toc-level-2"><a href="#2-pairs-of-profiles">2. Pairs of profiles</a></li><li class="toc-level-2"><a href="#3-person-profiles-vs-relation-patterns-what-each-number-actually-counts">3. Person profiles vs. relation patterns: what each number actually counts</a></li><li class="toc-level-2"><a href="#4-inference-limits">4. Inference limits</a></li><li class="toc-level-2"><a href="#5-research-use">5. Research use</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -179,6 +182,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

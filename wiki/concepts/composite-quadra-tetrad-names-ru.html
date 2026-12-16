@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Объяснение</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Номенклатура составных квадр и тетрад</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Объясните один термин, не называя его. Какое различие важно сохранить?</p><ol class="reading-steps"><li><a href="#2-статус-названий">2. Статус названий</a></li><li><a href="#4-правило-составного-имени">4. Правило составного имени</a></li><li><a href="#6-проверка-содержательного-утверждения">6. Проверка содержательного утверждения</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-комбинаторное-пространство">1. Комбинаторное пространство</a></li><li class="toc-level-2"><a href="#2-статус-названий">2. Статус названий</a></li><li class="toc-level-2"><a href="#3-базовые-коды">3. Базовые коды</a></li><li class="toc-level-3"><a href="#соционика">Соционика</a></li><li class="toc-level-3"><a href="#психософия">Психософия</a></li><li class="toc-level-3"><a href="#темпористика">Темпористика</a></li><li class="toc-level-2"><a href="#4-правило-составного-имени">4. Правило составного имени</a></li><li class="toc-level-2"><a href="#5-разрешённое-использование">5. Разрешённое использование</a></li><li class="toc-level-2"><a href="#6-проверка-содержательного-утверждения">6. Проверка содержательного утверждения</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Чтобы составить название, выберите одну соционическую квадру, одну психософскую группу и одну темпористическую тетраду. Название помогает ориентироваться в реестре. По нему нельзя психологически классифицировать людей, выделять группы совместимости или предсказывать поведение.</p>
@@ -199,7 +203,6 @@
 </ol>
 <p>См. <a class="wiki-link" href="../concepts/canonical-typology-registry-ru.html">Реестр обозначений типологий</a>, <a class="wiki-link" href="../concepts/composite-intertype-combinatorics-ru.html">Сколько комбинаций профилей и отношений дают три типологии</a> и <a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-ru.html">Эпистемический статус и пределы вывода</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#1-комбинаторное-пространство">1. Комбинаторное пространство</a></li><li class="toc-level-2"><a href="#2-статус-названий">2. Статус названий</a></li><li class="toc-level-2"><a href="#3-базовые-коды">3. Базовые коды</a></li><li class="toc-level-3"><a href="#соционика">Соционика</a></li><li class="toc-level-3"><a href="#психософия">Психософия</a></li><li class="toc-level-3"><a href="#темпористика">Темпористика</a></li><li class="toc-level-2"><a href="#4-правило-составного-имени">4. Правило составного имени</a></li><li class="toc-level-2"><a href="#5-разрешённое-использование">5. Разрешённое использование</a></li><li class="toc-level-2"><a href="#6-проверка-содержательного-утверждения">6. Проверка содержательного утверждения</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -210,6 +213,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

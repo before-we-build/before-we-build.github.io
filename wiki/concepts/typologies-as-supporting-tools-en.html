@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">application</span> <span class="badge badge-version">v4</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Application</span> <span class="badge badge-version">v4</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Typologies as Supporting Tools</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Think of a disagreement. What would you ask both people before drawing a conclusion?</p><ol class="reading-steps"><li><a href="#in-90-seconds">In 90 seconds</a></li><li><a href="#questions-for-conversation">Questions for conversation</a></li><li><a href="#for-a-researcher">For a researcher</a></li></ol></div><ul><li class="toc-level-2"><a href="#in-90-seconds">In 90 seconds</a></li><li class="toc-level-2"><a href="#definition-and-scope">Definition and scope</a></li><li class="toc-level-2"><a href="#what-typologies-may-help-with">What typologies may help with</a></li><li class="toc-level-2"><a href="#the-three-non-equivalent-models">The three non-equivalent models</a></li><li class="toc-level-2"><a href="#observation-and-hypothesis">Observation and hypothesis</a></li><li class="toc-level-2"><a href="#alternative-explanations">Alternative explanations</a></li><li class="toc-level-2"><a href="#what-typologies-cannot-establish">What typologies cannot establish</a></li><li class="toc-level-2"><a href="#christian-safeguards">Christian safeguards</a></li><li class="toc-level-2"><a href="#questions-for-conversation">Questions for conversation</a></li><li class="toc-level-2"><a href="#for-a-researcher">For a researcher</a></li><li class="toc-level-2"><a href="#next-reading">Next reading</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>English · <a class="wiki-link" href="../concepts/typologies-as-supporting-tools-ru.html">Русский</a> · <a class="wiki-link" href="../concepts/typologies-as-supporting-tools-uk.html">Українська</a></p>
@@ -101,7 +105,6 @@
 <h2 id="next-reading">Next reading <a class="anchor-link" href="#next-reading" aria-hidden="true">#</a></h2>
 <p>Continue with <a class="wiki-link" href="../concepts/typology-reconceptualization-en.html">Reconceiving Typologies</a>, <a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-en.html">Epistemic Status and Inference Limits</a>, and <a class="wiki-link" href="../concepts/family-formation-principles-en.html">Family Formation Principles</a>.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#in-90-seconds">In 90 seconds</a></li><li class="toc-level-2"><a href="#definition-and-scope">Definition and scope</a></li><li class="toc-level-2"><a href="#what-typologies-may-help-with">What typologies may help with</a></li><li class="toc-level-2"><a href="#the-three-non-equivalent-models">The three non-equivalent models</a></li><li class="toc-level-2"><a href="#observation-and-hypothesis">Observation and hypothesis</a></li><li class="toc-level-2"><a href="#alternative-explanations">Alternative explanations</a></li><li class="toc-level-2"><a href="#what-typologies-cannot-establish">What typologies cannot establish</a></li><li class="toc-level-2"><a href="#christian-safeguards">Christian safeguards</a></li><li class="toc-level-2"><a href="#questions-for-conversation">Questions for conversation</a></li><li class="toc-level-2"><a href="#for-a-researcher">For a researcher</a></li><li class="toc-level-2"><a href="#next-reading">Next reading</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -112,6 +115,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

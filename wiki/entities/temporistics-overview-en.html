@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">entity</span> <span class="badge badge-version">v3</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Reference</span> <span class="badge badge-version">v3</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Temporistics Overview</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Pick one idea in the model. What could you observe directly? What would still be a guess?</p><ol class="reading-steps"><li><a href="#overview-and-scope">Overview and Scope</a></li><li><a href="#observations-and-alternative-explanations">Observations and Alternative Explanations</a></li><li><a href="#what-must-not-be-inferred">What Must Not Be Inferred</a></li></ol></div><ul><li class="toc-level-2"><a href="#overview-and-scope">Overview and Scope</a></li><li class="toc-level-2"><a href="#core-constructs">Core Constructs</a></li><li class="toc-level-2"><a href="#position-structure">Position Structure</a></li><li class="toc-level-2"><a href="#type-reference">Type Reference</a></li><li class="toc-level-2"><a href="#observations-and-alternative-explanations">Observations and Alternative Explanations</a></li><li class="toc-level-2"><a href="#what-must-not-be-inferred">What Must Not Be Inferred</a></li><li class="toc-level-2"><a href="#use-in-before-we-build">Use in Before We Build</a></li><li class="toc-level-2"><a href="#sources-and-evidence-status">Sources and Evidence Status</a></li><li class="toc-level-2"><a href="#next-reading">Next Reading</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="overview-and-scope">Overview and Scope <a class="anchor-link" href="#overview-and-scope" aria-hidden="true">#</a></h2>
@@ -205,7 +209,6 @@
 <li><a class="wiki-link" href="../entities/socionics-overview-en.html">Socionics Overview</a></li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#overview-and-scope">Overview and Scope</a></li><li class="toc-level-2"><a href="#core-constructs">Core Constructs</a></li><li class="toc-level-2"><a href="#position-structure">Position Structure</a></li><li class="toc-level-2"><a href="#type-reference">Type Reference</a></li><li class="toc-level-2"><a href="#observations-and-alternative-explanations">Observations and Alternative Explanations</a></li><li class="toc-level-2"><a href="#what-must-not-be-inferred">What Must Not Be Inferred</a></li><li class="toc-level-2"><a href="#use-in-before-we-build">Use in Before We Build</a></li><li class="toc-level-2"><a href="#sources-and-evidence-status">Sources and Evidence Status</a></li><li class="toc-level-2"><a href="#next-reading">Next Reading</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -216,6 +219,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

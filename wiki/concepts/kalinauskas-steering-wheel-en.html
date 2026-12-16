@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Kalinauskas Steering Wheel</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Pick one idea in the model. What could you observe directly? What would still be a guess?</p><ol class="reading-steps"><li><a href="#attribution-and-source-base">Attribution and Source Base</a></li><li><a href="#core-schema">Core Schema</a></li><li><a href="#boundaries-and-non-claims">Boundaries and Non-Claims</a></li></ol></div><ul><li class="toc-level-2"><a href="#overview">Overview</a></li><li class="toc-level-2"><a href="#attribution-and-source-base">Attribution and Source Base</a></li><li class="toc-level-2"><a href="#relation-to-model-a">Relation to Model A</a></li><li class="toc-level-2"><a href="#core-schema">Core Schema</a></li><li class="toc-level-2"><a href="#practical-reading-of-the-zones">Practical Reading of the Zones</a></li><li class="toc-level-3"><a href="#i-good">I — “Good”</a></li><li class="toc-level-3"><a href="#i-bad">-I — “Bad”</a></li><li class="toc-level-3"><a href="#ii-must-need">II — “Must / Need”</a></li><li class="toc-level-3"><a href="#ii-should-not">-II — “Should Not”</a></li><li class="toc-level-3"><a href="#iii-problems">III — “Problems”</a></li><li class="toc-level-3"><a href="#iii-solutions">-III — “Solutions”</a></li><li class="toc-level-3"><a href="#iv-want">IV — “Want”</a></li><li class="toc-level-3"><a href="#iv-fear">-IV — “Fear”</a></li><li class="toc-level-2"><a href="#relation-to-intertype-relations">Relation to Intertype Relations</a></li><li class="toc-level-2"><a href="#before-we-build-interpretation">Before We Build Interpretation</a></li><li class="toc-level-2"><a href="#boundaries-and-non-claims">Boundaries and Non-Claims</a></li><li class="toc-level-2"><a href="#see-also">See Also</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="overview">Overview <a class="anchor-link" href="#overview" aria-hidden="true">#</a></h2>
@@ -193,7 +197,6 @@
 <li><a class="wiki-link" href="../sources/socionics-reinin-dichotomies-en.html">Socionics Reinin Dichotomies</a> — Reinin dichotomies and school disagreements</li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#overview">Overview</a></li><li class="toc-level-2"><a href="#attribution-and-source-base">Attribution and Source Base</a></li><li class="toc-level-2"><a href="#relation-to-model-a">Relation to Model A</a></li><li class="toc-level-2"><a href="#core-schema">Core Schema</a></li><li class="toc-level-2"><a href="#practical-reading-of-the-zones">Practical Reading of the Zones</a></li><li class="toc-level-3"><a href="#i-good">I — “Good”</a></li><li class="toc-level-3"><a href="#i-bad">-I — “Bad”</a></li><li class="toc-level-3"><a href="#ii-must-need">II — “Must / Need”</a></li><li class="toc-level-3"><a href="#ii-should-not">-II — “Should Not”</a></li><li class="toc-level-3"><a href="#iii-problems">III — “Problems”</a></li><li class="toc-level-3"><a href="#iii-solutions">-III — “Solutions”</a></li><li class="toc-level-3"><a href="#iv-want">IV — “Want”</a></li><li class="toc-level-3"><a href="#iv-fear">-IV — “Fear”</a></li><li class="toc-level-2"><a href="#relation-to-intertype-relations">Relation to Intertype Relations</a></li><li class="toc-level-2"><a href="#before-we-build-interpretation">Before We Build Interpretation</a></li><li class="toc-level-2"><a href="#boundaries-and-non-claims">Boundaries and Non-Claims</a></li><li class="toc-level-2"><a href="#see-also">See Also</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -204,6 +207,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Пояснення</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Реєстр позначень типологій</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Поясніть один термін, не називаючи його. Яку відмінність важливо зберегти?</p><ol class="reading-steps"><li><a href="#1-психософія-формули-та-псевдоніми-традиції-афанасьєва">1. Психософія: формули та псевдоніми традиції Афанасьєва</a></li><li><a href="#2-темпористика-формули-тетради-та-псевдоніми-джерела">2. Темпористика: формули, тетради та псевдоніми джерела</a></li><li><a href="#3-соціоніка-коди-й-атрибутовані-псевдоніми">3. Соціоніка: коди й атрибутовані псевдоніми</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-психософія-формули-та-псевдоніми-традиції-афанасьєва">1. Психософія: формули та псевдоніми традиції Афанасьєва</a></li><li class="toc-level-2"><a href="#2-темпористика-формули-тетради-та-псевдоніми-джерела">2. Темпористика: формули, тетради та псевдоніми джерела</a></li><li class="toc-level-2"><a href="#3-соціоніка-коди-й-атрибутовані-псевдоніми">3. Соціоніка: коди й атрибутовані псевдоніми</a></li><li class="toc-level-2"><a href="#4-правило-виведення">4. Правило виведення</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Тут можна перевірити, як пишеться код і з якої традиції походить його псевдонім. Псевдонім — історична назва коду. За ним не можна судити про подібність людини до того, чиє ім’я має код.</p>
@@ -410,7 +414,6 @@
 <li>Якщо після коду ви додаєте характеристику, наведіть окремі підстави для неї та позначте її як гіпотезу. Вона не входить до канонічного визначення типу.</li>
 </ol>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#1-психософія-формули-та-псевдоніми-традиції-афанасьєва">1. Психософія: формули та псевдоніми традиції Афанасьєва</a></li><li class="toc-level-2"><a href="#2-темпористика-формули-тетради-та-псевдоніми-джерела">2. Темпористика: формули, тетради та псевдоніми джерела</a></li><li class="toc-level-2"><a href="#3-соціоніка-коди-й-атрибутовані-псевдоніми">3. Соціоніка: коди й атрибутовані псевдоніми</a></li><li class="toc-level-2"><a href="#4-правило-виведення">4. Правило виведення</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -421,6 +424,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

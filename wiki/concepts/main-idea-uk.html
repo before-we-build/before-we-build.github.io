@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">hub</span> <span class="badge badge-version">v3</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Огляд</span> <span class="badge badge-version">v3</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Головна ідея</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Змініть одну деталь у прикладі. Чи підійде попереднє пояснення?</p><ol class="reading-steps"><li><a href="#повернімося-до-переїзду">Повернімося до переїзду</a></li><li><a href="#які-ще-пояснення-потрібно-перевірити">Які ще пояснення потрібно перевірити</a></li><li><a href="#яких-висновків-робити-не-можна">Яких висновків робити не можна</a></li></ol></div><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#чотири-запитання-про-спільну-справу">Чотири запитання про спільну справу</a></li><li class="toc-level-2"><a href="#повернімося-до-переїзду">Повернімося до переїзду</a></li><li class="toc-level-2"><a href="#що-можна-перевірити-в-житті">Що можна перевірити в житті</a></li><li class="toc-level-2"><a href="#де-починається-гіпотеза">Де починається гіпотеза</a></li><li class="toc-level-2"><a href="#які-ще-пояснення-потрібно-перевірити">Які ще пояснення потрібно перевірити</a></li><li class="toc-level-2"><a href="#яких-висновків-робити-не-можна">Яких висновків робити не можна</a></li><li class="toc-level-2"><a href="#запитання-для-розмови">Запитання для розмови</a></li><li class="toc-level-2"><a href="#як-це-досліджувати">Як це досліджувати</a></li><li class="toc-level-2"><a href="#куди-далі">Куди далі</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p><a class="wiki-link" href="../concepts/main-idea-en.html">English</a> · <a class="wiki-link" href="../concepts/main-idea-ru.html">Русский</a> · Українська</p>
@@ -126,7 +130,6 @@
 <h2 id="куди-далі">Куди далі <a class="anchor-link" href="#куди-далі" aria-hidden="true">#</a></h2>
 <p>Спочатку прочитайте огляд <a class="wiki-link" href="../concepts/four-level-compatibility-architecture-uk.html">чотирьох рівнів сумісності</a>. Потім дізнайтеся, <a class="wiki-link" href="../concepts/typology-reconceptualization-uk.html">як проєкт переосмислює типології</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#за-90-секунд">За 90 секунд</a></li><li class="toc-level-2"><a href="#чотири-запитання-про-спільну-справу">Чотири запитання про спільну справу</a></li><li class="toc-level-2"><a href="#повернімося-до-переїзду">Повернімося до переїзду</a></li><li class="toc-level-2"><a href="#що-можна-перевірити-в-житті">Що можна перевірити в житті</a></li><li class="toc-level-2"><a href="#де-починається-гіпотеза">Де починається гіпотеза</a></li><li class="toc-level-2"><a href="#які-ще-пояснення-потрібно-перевірити">Які ще пояснення потрібно перевірити</a></li><li class="toc-level-2"><a href="#яких-висновків-робити-не-можна">Яких висновків робити не можна</a></li><li class="toc-level-2"><a href="#запитання-для-розмови">Запитання для розмови</a></li><li class="toc-level-2"><a href="#як-це-досліджувати">Як це досліджувати</a></li><li class="toc-level-2"><a href="#куди-далі">Куди далі</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -137,6 +140,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

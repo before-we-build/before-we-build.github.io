@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v3</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Приложение к исследованию</span> <span class="badge badge-version">v3</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Протокол разработки типологических тестов</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Выберите утверждение, которое можно проверить. Какой результат заставил бы вас пересмотреть его?</p><ol class="reading-steps"><li><a href="#назначение">Назначение</a></li><li><a href="#рамка-валидации">Рамка валидации</a></li><li><a href="#угрозы-валидности">Угрозы валидности</a></li></ol></div><ul><li class="toc-level-2"><a href="#назначение">Назначение</a></li><li class="toc-level-2"><a href="#область-применения">Область применения</a></li><li class="toc-level-2"><a href="#рамка-конструктов-before-we-build">Рамка конструктов Before We Build</a></li><li class="toc-level-2"><a href="#рекомендуемое-распределение-экспертных-ролей">Рекомендуемое распределение экспертных ролей</a></li><li class="toc-level-2"><a href="#почему-не-нужны-отдельные-специалисты-по-тестам-каждой-типологии">Почему не нужны отдельные специалисты по тестам каждой типологии</a></li><li class="toc-level-2"><a href="#основные-принципы-разработки">Основные принципы разработки</a></li><li class="toc-level-2"><a href="#шаблон-определения-конструкта">Шаблон определения конструкта</a></li><li class="toc-level-2"><a href="#правила-написания-заданий">Правила написания заданий</a></li><li class="toc-level-2"><a href="#контрольный-список-рецензии-заданий">Контрольный список рецензии заданий</a></li><li class="toc-level-2"><a href="#рекомендуемая-смесь-заданий">Рекомендуемая смесь заданий</a></li><li class="toc-level-2"><a href="#жизненный-цикл-задания">Жизненный цикл задания</a></li><li class="toc-level-2"><a href="#рекомендуемая-архитектура-измерения">Рекомендуемая архитектура измерения</a></li><li class="toc-level-2"><a href="#рамка-валидации">Рамка валидации</a></li><li class="toc-level-3"><a href="#проверки-надёжности">Проверки надёжности</a></li><li class="toc-level-3"><a href="#проверки-валидности">Проверки валидности</a></li><li class="toc-level-3"><a href="#структурные-проверки">Структурные проверки</a></li><li class="toc-level-3"><a href="#проверки-инвариантности">Проверки инвариантности</a></li><li class="toc-level-2"><a href="#угрозы-валидности">Угрозы валидности</a></li><li class="toc-level-2"><a href="#правила-интерпретации">Правила интерпретации</a></li><li class="toc-level-2"><a href="#минимальный-порог-данных-до-публичного-использования">Минимальный порог данных до публичного использования</a></li><li class="toc-level-2"><a href="#этические-требования">Этические требования</a></li><li class="toc-level-2"><a href="#рекомендуемые-следующие-шаги">Рекомендуемые следующие шаги</a></li><li class="toc-level-2"><a href="#см-также">См. также</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="назначение">Назначение <a class="anchor-link" href="#назначение" aria-hidden="true">#</a></h2>
@@ -319,7 +323,6 @@
 <li><a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-ru.html">Эпистемический статус и пределы вывода</a> — позиционирование исследования и пределы вывода</li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#назначение">Назначение</a></li><li class="toc-level-2"><a href="#область-применения">Область применения</a></li><li class="toc-level-2"><a href="#рамка-конструктов-before-we-build">Рамка конструктов Before We Build</a></li><li class="toc-level-2"><a href="#рекомендуемое-распределение-экспертных-ролей">Рекомендуемое распределение экспертных ролей</a></li><li class="toc-level-2"><a href="#почему-не-нужны-отдельные-специалисты-по-тестам-каждой-типологии">Почему не нужны отдельные специалисты по тестам каждой типологии</a></li><li class="toc-level-2"><a href="#основные-принципы-разработки">Основные принципы разработки</a></li><li class="toc-level-2"><a href="#шаблон-определения-конструкта">Шаблон определения конструкта</a></li><li class="toc-level-2"><a href="#правила-написания-заданий">Правила написания заданий</a></li><li class="toc-level-2"><a href="#контрольный-список-рецензии-заданий">Контрольный список рецензии заданий</a></li><li class="toc-level-2"><a href="#рекомендуемая-смесь-заданий">Рекомендуемая смесь заданий</a></li><li class="toc-level-2"><a href="#жизненный-цикл-задания">Жизненный цикл задания</a></li><li class="toc-level-2"><a href="#рекомендуемая-архитектура-измерения">Рекомендуемая архитектура измерения</a></li><li class="toc-level-2"><a href="#рамка-валидации">Рамка валидации</a></li><li class="toc-level-3"><a href="#проверки-надёжности">Проверки надёжности</a></li><li class="toc-level-3"><a href="#проверки-валидности">Проверки валидности</a></li><li class="toc-level-3"><a href="#структурные-проверки">Структурные проверки</a></li><li class="toc-level-3"><a href="#проверки-инвариантности">Проверки инвариантности</a></li><li class="toc-level-2"><a href="#угрозы-валидности">Угрозы валидности</a></li><li class="toc-level-2"><a href="#правила-интерпретации">Правила интерпретации</a></li><li class="toc-level-2"><a href="#минимальный-порог-данных-до-публичного-использования">Минимальный порог данных до публичного использования</a></li><li class="toc-level-2"><a href="#этические-требования">Этические требования</a></li><li class="toc-level-2"><a href="#рекомендуемые-следующие-шаги">Рекомендуемые следующие шаги</a></li><li class="toc-level-2"><a href="#см-также">См. также</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -330,6 +333,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

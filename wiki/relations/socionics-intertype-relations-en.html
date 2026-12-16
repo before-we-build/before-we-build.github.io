@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">relation</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Relations</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Socionics Intertype Relations</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Explain one term without using its name. Which distinction must you keep?</p><ol class="reading-steps"><li><a href="#overview">Overview</a></li><li><a href="#relation-types">Relation Types</a></li><li><a href="#canonical-label-policy">Canonical Label Policy</a></li></ol></div><ul><li class="toc-level-2"><a href="#overview">Overview</a></li><li class="toc-level-2"><a href="#relation-types">Relation Types</a></li><li class="toc-level-3"><a href="#identity">Identity</a></li><li class="toc-level-3"><a href="#duality">Duality</a></li><li class="toc-level-3"><a href="#activation">Activation</a></li><li class="toc-level-3"><a href="#mirror">Mirror</a></li><li class="toc-level-3"><a href="#benefit-request-social-order">Benefit / Request / Social Order</a></li><li class="toc-level-3"><a href="#supervision-revision-audit">Supervision / Revision / Audit</a></li><li class="toc-level-3"><a href="#business-cooperation">Business / Cooperation</a></li><li class="toc-level-3"><a href="#mirage-illusionary">Mirage / Illusionary</a></li><li class="toc-level-3"><a href="#quasi-identity">Quasi-identity</a></li><li class="toc-level-3"><a href="#extinguishment-contrary">Extinguishment / Contrary</a></li><li class="toc-level-3"><a href="#conflict">Conflict</a></li><li class="toc-level-3"><a href="#super-ego">Super-Ego</a></li><li class="toc-level-3"><a href="#kindred-comparative">Kindred / Comparative</a></li><li class="toc-level-3"><a href="#semi-duality">Semi-duality</a></li><li class="toc-level-2"><a href="#trilingual-canonical-names">Trilingual Canonical Names</a></li><li class="toc-level-2"><a href="#canonical-label-policy">Canonical Label Policy</a></li><li class="toc-level-2"><a href="#see-also">See Also</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Two people describe the same situation differently. What did each notice or miss, and how did they explain it to the other person? This glossary explores possible patterns of exchange in the terms of Model A.</p>
@@ -279,7 +283,6 @@
 <li><a class="wiki-link" href="../concepts/socionics-reality-modeling-en.html">Socionics as a Hypothesis of Latent Reality Modeling</a></li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#overview">Overview</a></li><li class="toc-level-2"><a href="#relation-types">Relation Types</a></li><li class="toc-level-3"><a href="#identity">Identity</a></li><li class="toc-level-3"><a href="#duality">Duality</a></li><li class="toc-level-3"><a href="#activation">Activation</a></li><li class="toc-level-3"><a href="#mirror">Mirror</a></li><li class="toc-level-3"><a href="#benefit-request-social-order">Benefit / Request / Social Order</a></li><li class="toc-level-3"><a href="#supervision-revision-audit">Supervision / Revision / Audit</a></li><li class="toc-level-3"><a href="#business-cooperation">Business / Cooperation</a></li><li class="toc-level-3"><a href="#mirage-illusionary">Mirage / Illusionary</a></li><li class="toc-level-3"><a href="#quasi-identity">Quasi-identity</a></li><li class="toc-level-3"><a href="#extinguishment-contrary">Extinguishment / Contrary</a></li><li class="toc-level-3"><a href="#conflict">Conflict</a></li><li class="toc-level-3"><a href="#super-ego">Super-Ego</a></li><li class="toc-level-3"><a href="#kindred-comparative">Kindred / Comparative</a></li><li class="toc-level-3"><a href="#semi-duality">Semi-duality</a></li><li class="toc-level-2"><a href="#trilingual-canonical-names">Trilingual Canonical Names</a></li><li class="toc-level-2"><a href="#canonical-label-policy">Canonical Label Policy</a></li><li class="toc-level-2"><a href="#see-also">See Also</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -290,6 +293,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

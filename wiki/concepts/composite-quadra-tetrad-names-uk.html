@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Пояснення</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Номенклатура складених квадр і тетрад</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Поясніть один термін, не називаючи його. Яку відмінність важливо зберегти?</p><ol class="reading-steps"><li><a href="#2-статус-назв">2. Статус назв</a></li><li><a href="#4-правило-складеної-назви">4. Правило складеної назви</a></li><li><a href="#6-перевірка-змістового-твердження">6. Перевірка змістового твердження</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-комбінаторний-простір">1. Комбінаторний простір</a></li><li class="toc-level-2"><a href="#2-статус-назв">2. Статус назв</a></li><li class="toc-level-2"><a href="#3-базові-коди">3. Базові коди</a></li><li class="toc-level-3"><a href="#соціоніка">Соціоніка</a></li><li class="toc-level-3"><a href="#психософія">Психософія</a></li><li class="toc-level-3"><a href="#темпористика">Темпористика</a></li><li class="toc-level-2"><a href="#4-правило-складеної-назви">4. Правило складеної назви</a></li><li class="toc-level-2"><a href="#5-дозволене-використання">5. Дозволене використання</a></li><li class="toc-level-2"><a href="#6-перевірка-змістового-твердження">6. Перевірка змістового твердження</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Щоб утворити назву, оберіть одну соціонічну квадру, одну психософську групу й одну темпористичну тетраду. Назва допомагає орієнтуватися в реєстрі. За нею не можна психологічно класифікувати людей, визначати групи сумісності чи передбачати поведінку.</p>
@@ -199,7 +203,6 @@
 </ol>
 <p>Див. <a class="wiki-link" href="../concepts/canonical-typology-registry-uk.html">Реєстр позначень типологій</a>, <a class="wiki-link" href="../concepts/composite-intertype-combinatorics-uk.html">Скільки комбінацій профілів і відносин дають три типології</a> і <a class="wiki-link" href="../concepts/epistemic-status-and-inference-limits-uk.html">Епістемічний статус і межі висновку</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#1-комбінаторний-простір">1. Комбінаторний простір</a></li><li class="toc-level-2"><a href="#2-статус-назв">2. Статус назв</a></li><li class="toc-level-2"><a href="#3-базові-коди">3. Базові коди</a></li><li class="toc-level-3"><a href="#соціоніка">Соціоніка</a></li><li class="toc-level-3"><a href="#психософія">Психософія</a></li><li class="toc-level-3"><a href="#темпористика">Темпористика</a></li><li class="toc-level-2"><a href="#4-правило-складеної-назви">4. Правило складеної назви</a></li><li class="toc-level-2"><a href="#5-дозволене-використання">5. Дозволене використання</a></li><li class="toc-level-2"><a href="#6-перевірка-змістового-твердження">6. Перевірка змістового твердження</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -210,6 +213,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

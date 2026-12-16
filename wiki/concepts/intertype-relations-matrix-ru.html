@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Объяснение</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Матрица межтипных отношений</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Вспомните разногласие. О чём вы спросите обоих, прежде чем делать вывод?</p><ol class="reading-steps"><li><a href="#обзор">Обзор</a></li><li><a href="#краткий-справочник-классы-отношений-а-не-баллы">Краткий справочник: классы отношений, а не баллы</a></li><li><a href="#статус-количественной-оценки">Статус количественной оценки</a></li></ol></div><ul><li class="toc-level-2"><a href="#обзор">Обзор</a></li><li class="toc-level-2"><a href="#краткий-справочник-классы-отношений-а-не-баллы">Краткий справочник: классы отношений, а не баллы</a></li><li class="toc-level-2"><a href="#статус-количественной-оценки">Статус количественной оценки</a></li><li class="toc-level-2"><a href="#см-также">См. также</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="обзор">Обзор <a class="anchor-link" href="#обзор" aria-hidden="true">#</a></h2>
@@ -157,7 +161,6 @@
 <li><a class="wiki-link" href="../concepts/socionics-model-a-ru.html">Соционическая Модель A</a> — структура функций</li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#обзор">Обзор</a></li><li class="toc-level-2"><a href="#краткий-справочник-классы-отношений-а-не-баллы">Краткий справочник: классы отношений, а не баллы</a></li><li class="toc-level-2"><a href="#статус-количественной-оценки">Статус количественной оценки</a></li><li class="toc-level-2"><a href="#см-также">См. также</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -168,6 +171,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

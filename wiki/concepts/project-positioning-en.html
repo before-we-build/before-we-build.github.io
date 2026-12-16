@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,15 +55,19 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Explanation</span> <span class="badge badge-version">v3</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Project Positioning</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Change one detail in the example. Would your explanation still fit?</p><ol class="reading-steps"><li><a href="#shared-example">Shared example</a></li><li><a href="#alternative-explanations">Alternative explanations</a></li><li><a href="#what-must-not-be-inferred">What must not be inferred</a></li></ol></div><ul><li class="toc-level-2"><a href="#in-90-seconds">In 90 seconds</a></li><li class="toc-level-2"><a href="#definition-and-scope">Definition and scope</a></li><li class="toc-level-2"><a href="#shared-example">Shared example</a></li><li class="toc-level-2"><a href="#what-can-be-observed">What can be observed</a></li><li class="toc-level-2"><a href="#what-remains-a-hypothesis">What remains a hypothesis</a></li><li class="toc-level-2"><a href="#alternative-explanations">Alternative explanations</a></li><li class="toc-level-2"><a href="#what-must-not-be-inferred">What must not be inferred</a></li><li class="toc-level-2"><a href="#questions-for-conversation">Questions for conversation</a></li><li class="toc-level-2"><a href="#for-a-researcher">For a researcher</a></li><li class="toc-level-2"><a href="#next-reading">Next reading</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>English · <a class="wiki-link" href="../concepts/project-positioning-ru.html">Русский</a> · <a class="wiki-link" href="../concepts/project-positioning-uk.html">Українська</a></p>
 <h2 id="in-90-seconds">In 90 seconds <a class="anchor-link" href="#in-90-seconds" aria-hidden="true">#</a></h2>
-<p>Before We Build provides the universal research framework. Its first developed application, Christian Before We Build, explores relationships from a Christian perspective. A later project, Cognitive Matchmaker, may apply the framework to dating.</p>
+<p>Before We Build provides the universal research framework. Its first developed application, Christian Before We Build, explores relationships from a Christian perspective. The idea for a dating application, Cognitive Matchmaker, came earlier. The project may revisit it in the future.</p>
 <p>Each application may specify its own commitments and vocabulary. It must make clear where these go beyond the shared framework.</p>
 <h2 id="definition-and-scope">Definition and scope <a class="anchor-link" href="#definition-and-scope" aria-hidden="true">#</a></h2>
 <p>The core defines the concepts and how they relate to one another (the ontology). It maps four levels, sets rules for assessing evidence, explains how context and safety limit what we can do, and lays out how to test the proposals.</p>
@@ -91,7 +95,6 @@
 <h2 id="next-reading">Next reading <a class="anchor-link" href="#next-reading" aria-hidden="true">#</a></h2>
 <p>Read <a class="wiki-link" href="../concepts/christian-application-overview-en.html">Christian Before We Build Application</a> for the first application and <a class="wiki-link" href="../concepts/four-level-compatibility-architecture-en.html">Four-Level Compatibility Architecture</a> for the core.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#in-90-seconds">In 90 seconds</a></li><li class="toc-level-2"><a href="#definition-and-scope">Definition and scope</a></li><li class="toc-level-2"><a href="#shared-example">Shared example</a></li><li class="toc-level-2"><a href="#what-can-be-observed">What can be observed</a></li><li class="toc-level-2"><a href="#what-remains-a-hypothesis">What remains a hypothesis</a></li><li class="toc-level-2"><a href="#alternative-explanations">Alternative explanations</a></li><li class="toc-level-2"><a href="#what-must-not-be-inferred">What must not be inferred</a></li><li class="toc-level-2"><a href="#questions-for-conversation">Questions for conversation</a></li><li class="toc-level-2"><a href="#for-a-researcher">For a researcher</a></li><li class="toc-level-2"><a href="#next-reading">Next reading</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -102,6 +105,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

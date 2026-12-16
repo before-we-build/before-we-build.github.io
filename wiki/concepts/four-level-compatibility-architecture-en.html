@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Tests</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Search knowledge base..." aria-label="Search knowledge base..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Home Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 Knowledge Base</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Theoretical Concepts</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">hub</span> <span class="badge badge-version">v4</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Overview</span> <span class="badge badge-version">v4</span> <span class="badge badge-status" data-status="active">Current article</span></div>
             <h1>Four-Level Compatibility Architecture</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Contents</summary><nav><div class="reading-route"><p>Change one detail in the example. Would your explanation still fit?</p><ol class="reading-steps"><li><a href="#example-deciding-to-move">Example: deciding to move</a></li><li><a href="#what-affects-several-levels-at-once">What affects several levels at once</a></li><li><a href="#limits-of-the-map">Limits of the map</a></li></ol></div><ul><li class="toc-level-2"><a href="#in-90-seconds">In 90 seconds</a></li><li class="toc-level-2"><a href="#how-the-map-works">How the map works</a></li><li class="toc-level-2"><a href="#example-deciding-to-move">Example: deciding to move</a></li><li class="toc-level-2"><a href="#what-can-be-observed">What can be observed</a></li><li class="toc-level-2"><a href="#what-still-needs-testing">What still needs testing</a></li><li class="toc-level-2"><a href="#what-affects-several-levels-at-once">What affects several levels at once</a></li><li class="toc-level-2"><a href="#limits-of-the-map">Limits of the map</a></li><li class="toc-level-2"><a href="#questions-for-conversation">Questions for conversation</a></li><li class="toc-level-2"><a href="#how-to-test-whether-it-helps">How to test whether it helps</a></li><li class="toc-level-2"><a href="#where-to-go-next">Where to go next</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Listen</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>English · <a class="wiki-link" href="../concepts/four-level-compatibility-architecture-ru.html">Русский</a> · <a class="wiki-link" href="../concepts/four-level-compatibility-architecture-uk.html">Українська</a></p>
@@ -124,7 +128,6 @@
 <p>Read <a class="wiki-link" href="../concepts/compatibility-level-boundaries-en.html">how to distinguish the levels</a>. Then explore each one, starting with the <a class="wiki-link" href="../concepts/value-moral-compatibility-en.html">value-moral foundation</a>.</p>
 <p>For a historical perspective, read <a class="wiki-link" href="../concepts/human-compatibility-history-en.html">the history of compatibility ideas</a>.</p>
             </div>
-            <details class="page-toc"><summary>Table of contents</summary><nav><ul><li class="toc-level-2"><a href="#in-90-seconds">In 90 seconds</a></li><li class="toc-level-2"><a href="#how-the-map-works">How the map works</a></li><li class="toc-level-2"><a href="#example-deciding-to-move">Example: deciding to move</a></li><li class="toc-level-2"><a href="#what-can-be-observed">What can be observed</a></li><li class="toc-level-2"><a href="#what-still-needs-testing">What still needs testing</a></li><li class="toc-level-2"><a href="#what-affects-several-levels-at-once">What affects several levels at once</a></li><li class="toc-level-2"><a href="#limits-of-the-map">Limits of the map</a></li><li class="toc-level-2"><a href="#questions-for-conversation">Questions for conversation</a></li><li class="toc-level-2"><a href="#how-to-test-whether-it-helps">How to test whether it helps</a></li><li class="toc-level-2"><a href="#where-to-go-next">Where to go next</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -135,6 +138,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

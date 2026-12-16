@@ -13,7 +13,7 @@
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="Основная навигация">
         <a class="brand" href="../../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="../../index.html">Тесты</a>
@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Поиск по базе знаний..." aria-label="Поиск по базе знаний..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Главная Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знаний</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретические концепты</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">application</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Применение</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальная статья</span></div>
             <h1>Духовное основание и направленность пары</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Содержание</summary><nav><div class="reading-route"><p>Вспомните разногласие. О чём вы спросите обоих, прежде чем делать вывод?</p><ol class="reading-steps"><li><a href="#1-библейская-рамка">1. Библейская рамка</a></li><li><a href="#5-альтернативные-объяснения-и-риски">5. Альтернативные объяснения и риски</a></li><li><a href="#6-вопросы-перед-серьёзным-решением">6. Вопросы перед серьёзным решением</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-библейская-рамка">1. Библейская рамка</a></li><li class="toc-level-2"><a href="#2-что-различать">2. Что различать</a></li><li class="toc-level-2"><a href="#3-четыре-области-исследования">3. Четыре области исследования</a></li><li class="toc-level-2"><a href="#4-возможные-динамики-пары">4. Возможные динамики пары</a></li><li class="toc-level-2"><a href="#5-альтернативные-объяснения-и-риски">5. Альтернативные объяснения и риски</a></li><li class="toc-level-2"><a href="#6-вопросы-перед-серьёзным-решением">6. Вопросы перед серьёзным решением</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послушать</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Перед Кем и ради чего мы строим общую жизнь? С этого вопроса начинается разговор о ценностно-нравственном основании в христианском приложении Before We Build.</p>
@@ -149,7 +153,6 @@
 </ol>
 <p>См. <a class="wiki-link" href="../concepts/christian-application-overview-ru.html">Христианское приложение Before We Build</a>, <a class="wiki-link" href="../concepts/value-moral-compatibility-ru.html">Ценностно-нравственная совместимость</a> и <a class="wiki-link" href="../concepts/spiritual-maturity-models-comparison-ru.html">Сравнение христианских моделей духовной зрелости</a>.</p>
             </div>
-            <details class="page-toc"><summary>Содержание статьи</summary><nav><ul><li class="toc-level-2"><a href="#1-библейская-рамка">1. Библейская рамка</a></li><li class="toc-level-2"><a href="#2-что-различать">2. Что различать</a></li><li class="toc-level-2"><a href="#3-четыре-области-исследования">3. Четыре области исследования</a></li><li class="toc-level-2"><a href="#4-возможные-динамики-пары">4. Возможные динамики пары</a></li><li class="toc-level-2"><a href="#5-альтернативные-объяснения-и-риски">5. Альтернативные объяснения и риски</a></li><li class="toc-level-2"><a href="#6-вопросы-перед-серьёзным-решением">6. Вопросы перед серьёзным решением</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -160,6 +163,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

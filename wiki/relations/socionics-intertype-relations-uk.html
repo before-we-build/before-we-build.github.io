@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">relation</span> <span class="badge badge-version">v2</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Відносини</span> <span class="badge badge-version">v2</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Соціонічні інтертипні відносини</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Поясніть один термін, не називаючи його. Яку відмінність важливо зберегти?</p><ol class="reading-steps"><li><a href="#огляд">Огляд</a></li><li><a href="#типи-відносин">Типи відносин</a></li><li><a href="#політика-назв">Політика назв</a></li></ol></div><ul><li class="toc-level-2"><a href="#огляд">Огляд</a></li><li class="toc-level-2"><a href="#типи-відносин">Типи відносин</a></li><li class="toc-level-3"><a href="#тотожність">Тотожність</a></li><li class="toc-level-3"><a href="#дуальність">Дуальність</a></li><li class="toc-level-3"><a href="#активація">Активація</a></li><li class="toc-level-3"><a href="#дзеркальні">Дзеркальні</a></li><li class="toc-level-3"><a href="#замовлення">Замовлення</a></li><li class="toc-level-3"><a href="#ревізія">Ревізія</a></li><li class="toc-level-3"><a href="#ділові">Ділові</a></li><li class="toc-level-3"><a href="#міражні">Міражні</a></li><li class="toc-level-3"><a href="#квазітотожність">Квазітотожність</a></li><li class="toc-level-3"><a href="#погашення">Погашення</a></li><li class="toc-level-3"><a href="#конфлікт">Конфлікт</a></li><li class="toc-level-3"><a href="#суперего">Суперего</a></li><li class="toc-level-3"><a href="#родинні">Родинні</a></li><li class="toc-level-3"><a href="#напівдуальність">Напівдуальність</a></li><li class="toc-level-2"><a href="#канонічні-назви-трьома-мовами">Канонічні назви трьома мовами</a></li><li class="toc-level-2"><a href="#політика-назв">Політика назв</a></li><li class="toc-level-2"><a href="#див-також">Див. також</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Двоє описують одну ситуацію по-різному. Що кожен помітив, що пропустив і як пояснив це іншому? Соціоніка пропонує кілька варіантів такого обміну. Нижче розглянемо їх мовою Моделі A.</p>
@@ -273,7 +277,6 @@
 <li><a class="wiki-link" href="../concepts/socionics-reality-modeling-uk.html">Соціоніка як гіпотеза про латентне моделювання реальності</a></li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#огляд">Огляд</a></li><li class="toc-level-2"><a href="#типи-відносин">Типи відносин</a></li><li class="toc-level-3"><a href="#тотожність">Тотожність</a></li><li class="toc-level-3"><a href="#дуальність">Дуальність</a></li><li class="toc-level-3"><a href="#активація">Активація</a></li><li class="toc-level-3"><a href="#дзеркальні">Дзеркальні</a></li><li class="toc-level-3"><a href="#замовлення">Замовлення</a></li><li class="toc-level-3"><a href="#ревізія">Ревізія</a></li><li class="toc-level-3"><a href="#ділові">Ділові</a></li><li class="toc-level-3"><a href="#міражні">Міражні</a></li><li class="toc-level-3"><a href="#квазітотожність">Квазітотожність</a></li><li class="toc-level-3"><a href="#погашення">Погашення</a></li><li class="toc-level-3"><a href="#конфлікт">Конфлікт</a></li><li class="toc-level-3"><a href="#суперего">Суперего</a></li><li class="toc-level-3"><a href="#родинні">Родинні</a></li><li class="toc-level-3"><a href="#напівдуальність">Напівдуальність</a></li><li class="toc-level-2"><a href="#канонічні-назви-трьома-мовами">Канонічні назви трьома мовами</a></li><li class="toc-level-2"><a href="#політика-назв">Політика назв</a></li><li class="toc-level-2"><a href="#див-також">Див. також</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -284,6 +287,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

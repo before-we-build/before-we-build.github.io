@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Пояснення</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Латентний процес третього Теперішнього / Вигнанця</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Виберіть одну ідею з моделі. Що ви могли б побачити самі, а про що поки можна лише здогадуватися?</p><ol class="reading-steps"><li><a href="#основне-питання">Основне питання</a></li><li><a href="#визначення-джерела">Визначення джерела</a></li><li><a href="#як-виглядає-спотворення">Як виглядає спотворення</a></li></ol></div><ul><li class="toc-level-2"><a href="#основне-питання">Основне питання</a></li><li class="toc-level-2"><a href="#визначення-джерела">Визначення джерела</a></li><li class="toc-level-2"><a href="#теперішнє-як-контакт">Теперішнє як контакт</a></li><li class="toc-level-2"><a href="#плід-теперішнього-упевненість">Плід Теперішнього: упевненість</a></li><li class="toc-level-2"><a href="#брехня-змія">Брехня змія</a></li><li class="toc-level-2"><a href="#як-виглядає-спотворення">Як виглядає спотворення</a></li><li class="toc-level-2"><a href="#здоровий-розвиток">Здоровий розвиток</a></li><li class="toc-level-2"><a href="#питання-про-ясність-ролі-та-контекст">Питання про ясність ролі та контекст</a></li><li class="toc-level-2"><a href="#приклад-контекст-реагування-на-інциденти">Приклад: контекст реагування на інциденти</a></li><li class="toc-level-2"><a href="#межа-безпеки-та-сфери-застосування">Межа безпеки та сфери застосування</a></li><li class="toc-level-2"><a href="#робоче-формулювання">Робоче формулювання</a></li><li class="toc-level-2"><a href="#див-також">Див. також</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>У темпористиці в центрі опису <strong>3-го Теперішнього / Вигнанця / Exile</strong> стоїть болісне запитання про те, чи на своєму місці людина зараз. Цього переживання не пояснити самою лише неприязню до хаосу чи до потреби реагувати негайно.</p>
@@ -175,7 +179,6 @@
 <li><a class="wiki-link" href="../concepts/typology-code-conventions-uk.html">Правила запису типологічних кодів</a></li>
 </ul>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#основне-питання">Основне питання</a></li><li class="toc-level-2"><a href="#визначення-джерела">Визначення джерела</a></li><li class="toc-level-2"><a href="#теперішнє-як-контакт">Теперішнє як контакт</a></li><li class="toc-level-2"><a href="#плід-теперішнього-упевненість">Плід Теперішнього: упевненість</a></li><li class="toc-level-2"><a href="#брехня-змія">Брехня змія</a></li><li class="toc-level-2"><a href="#як-виглядає-спотворення">Як виглядає спотворення</a></li><li class="toc-level-2"><a href="#здоровий-розвиток">Здоровий розвиток</a></li><li class="toc-level-2"><a href="#питання-про-ясність-ролі-та-контекст">Питання про ясність ролі та контекст</a></li><li class="toc-level-2"><a href="#приклад-контекст-реагування-на-інциденти">Приклад: контекст реагування на інциденти</a></li><li class="toc-level-2"><a href="#межа-безпеки-та-сфери-застосування">Межа безпеки та сфери застосування</a></li><li class="toc-level-2"><a href="#робоче-формулювання">Робоче формулювання</a></li><li class="toc-level-2"><a href="#див-також">Див. також</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -186,6 +189,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

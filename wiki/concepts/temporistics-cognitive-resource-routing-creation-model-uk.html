@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">research-appendix</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Додаток до дослідження</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Темпористика як гіпотеза маршрутизації когнітивного ресурсу</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Виберіть твердження, яке можна перевірити. Який результат спонукав би вас його переглянути?</p><ol class="reading-steps"><li><a href="#статус-і-межі">Статус і межі</a></li><li><a href="#як-перевіряти">Як перевіряти</a></li><li><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li></ol></div><ul><li class="toc-level-2"><a href="#статус-і-межі">Статус і межі</a></li><li class="toc-level-2"><a href="#чотири-часові-координати">Чотири часові координати</a></li><li class="toc-level-2"><a href="#гіпотеза-про-позиційні-режими">Гіпотеза про позиційні режими</a></li><li class="toc-level-3"><a href="#психобіологічні-мотиваційні-паралелі-клонінгер-грей">Психобіологічні мотиваційні паралелі (Клонінгер, Грей)</a></li><li class="toc-level-2"><a href="#спільнота-як-контекст-розподілу-уваги">Спільнота як контекст розподілу уваги</a></li><li class="toc-level-2"><a href="#християнське-прикладне-прочитання">Християнське прикладне прочитання</a></li><li class="toc-level-2"><a href="#як-перевіряти">Як перевіряти</a></li><li class="toc-level-2"><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <h2 id="статус-і-межі">Статус і межі <a class="anchor-link" href="#статус-і-межі" aria-hidden="true">#</a></h2>
@@ -181,7 +185,6 @@
 <p>З профілю не випливають цінність людини, мозковий тип, моральність, безпека, доля, покликання, придатність до шлюбу чи результат стосунків. Сторінка не пропонує числового бюджету, коефіцієнтів або вердикту для пари.</p>
 <p>Див. також: <a class="wiki-link" href="../concepts/strategic-compatibility-uk.html">Стратегічна сумісність</a>, <a class="wiki-link" href="../concepts/latent-process-uk.html">Латентний процес</a>, <a class="wiki-link" href="../concepts/compatibility-level-boundaries-uk.html">Межі рівнів сумісності</a>, <a class="wiki-link" href="../concepts/neuroscience-compatibility-bridges-uk.html">Нейронаукові мости до сумісності</a>, <a class="wiki-link" href="../concepts/temporistics-future-technology-attitudes-uk.html">Ставлення до технологій та позиції Майбутнього в темпористиці</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#статус-і-межі">Статус і межі</a></li><li class="toc-level-2"><a href="#чотири-часові-координати">Чотири часові координати</a></li><li class="toc-level-2"><a href="#гіпотеза-про-позиційні-режими">Гіпотеза про позиційні режими</a></li><li class="toc-level-3"><a href="#психобіологічні-мотиваційні-паралелі-клонінгер-грей">Психобіологічні мотиваційні паралелі (Клонінгер, Грей)</a></li><li class="toc-level-2"><a href="#спільнота-як-контекст-розподілу-уваги">Спільнота як контекст розподілу уваги</a></li><li class="toc-level-2"><a href="#християнське-прикладне-прочитання">Християнське прикладне прочитання</a></li><li class="toc-level-2"><a href="#як-перевіряти">Як перевіряти</a></li><li class="toc-level-2"><a href="#чого-не-можна-висновувати">Чого не можна висновувати</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -192,6 +195,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

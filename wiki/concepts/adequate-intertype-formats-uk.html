@@ -27,11 +27,11 @@
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="Пошук по базі знань..." aria-label="Пошук по базі знань..." />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="../index.html" class="sidebar-hub-link">📚 Головна Wiki</a>
+          <a href="../index.html" class="sidebar-hub-link">📚 База знань</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">Теоретичні концепти</div>
             <ul>
@@ -55,10 +55,14 @@
       <main class="wiki-content">
         <article class="wiki-article">
           <header class="article-header">
-            <div class="article-meta-top"><span class="badge badge-role">explanation</span> <span class="badge badge-version">v1</span> <span class="badge badge-status">active</span></div>
+            <div class="article-meta-top"><span class="badge badge-role">Пояснення</span> <span class="badge badge-version">v1</span> <span class="badge badge-status" data-status="active">Актуальна стаття</span></div>
             <h1>Формати взаємодії для запропонованих соціонічних відносин</h1>
           </header>
 
+          <div class="reading-tools">
+            <details class="page-toc"><summary>Зміст</summary><nav><div class="reading-route"><p>Згадайте суперечку. Про що ви запитаєте обох, перш ніж робити висновок?</p><ol class="reading-steps"><li><a href="#1-як-обирати-формат">1. Як обирати формат</a></li><li><a href="#3-що-перевіряти-в-реальності">3. Що перевіряти в реальності</a></li><li><a href="#5-межі-й-перегляд">5. Межі й перегляд</a></li></ol></div><ul><li class="toc-level-2"><a href="#1-як-обирати-формат">1. Як обирати формат</a></li><li class="toc-level-2"><a href="#2-якісна-карта-відносин">2. Якісна карта відносин</a></li><li class="toc-level-2"><a href="#3-що-перевіряти-в-реальності">3. Що перевіряти в реальності</a></li><li class="toc-level-2"><a href="#4-сім-я-та-близькість">4. Сім&#x27;я та близькість</a></li><li class="toc-level-2"><a href="#5-межі-й-перегляд">5. Межі й перегляд</a></li></ul></nav></details>
+            <details class="wiki-audio" hidden><summary>Послухати</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               <p>Як двом людям краще зрозуміти одне одного? Традиційні назви відносин підказують, які способи спілкування можна спробувати. За ними не можна ранжувати пари чи вирішувати за людей, наскільки близько їм спілкуватися.</p>
@@ -202,7 +206,6 @@
 <p>Якщо запропонований формат не покращує точність, взаємність і відновлення, його треба змінити незалежно від типологічної розповіді. Якщо є примус, насильство, експлуатація чи страх відмови, звичайний експеримент із форматом припиняється, а безпека має пріоритет.</p>
 <p>Див. <a class="wiki-link" href="../concepts/adequate-compromise-uk.html">Адекватний компроміс</a>, <a class="wiki-link" href="../concepts/adequate-compromise-relations-all-typologies-uk.html">Компроміс і відносини типів у трьох типологіях</a> і <a class="wiki-link" href="../concepts/tactical-compatibility-uk.html">Тактична сумісність</a>.</p>
             </div>
-            <details class="page-toc"><summary>Зміст статті</summary><nav><ul><li class="toc-level-2"><a href="#1-як-обирати-формат">1. Як обирати формат</a></li><li class="toc-level-2"><a href="#2-якісна-карта-відносин">2. Якісна карта відносин</a></li><li class="toc-level-2"><a href="#3-що-перевіряти-в-реальності">3. Що перевіряти в реальності</a></li><li class="toc-level-2"><a href="#4-сім-я-та-близькість">4. Сім&#x27;я та близькість</a></li><li class="toc-level-2"><a href="#5-межі-й-перегляд">5. Межі й перегляд</a></li></ul></nav></details>
           </div>
         </article>
       </main>
@@ -213,6 +216,7 @@
     </footer>
 
     <script src="../wiki-search.js"></script>
+    <script src="../wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
