@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <title>operational compatibility</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffdb9a"/><stop offset="1" stop-color="#f39b61"/>
+    </linearGradient>
+    <pattern id="windows" width="24" height="26" patternUnits="userSpaceOnUse">
+      <path fill="#fff3ce" d="M4 4h9v12H4z"/>
+    </pattern>
+    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r=".85" fill="#163d3b" opacity=".36"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="280" fill="url(#sky)"/>
+  <circle cx="364" cy="98" r="66" fill="#fff3ce"/>
+  <path transform="translate(23 63) scale(0.77)" d="M0 0q9-12 23-10C29-39 65-39 74-13Q90-14 102 0Z" fill="#fff3ce"/><path transform="translate(366 80) scale(0.92)" d="M0 0q9-12 23-10C29-39 65-39 74-13Q90-14 102 0Z" fill="#fff3ce"/>
+  <path fill="none" stroke="#163d3b" stroke-linecap="round" stroke-width="2.5" d="M118 39q8-1 13 7 4-10 13-11m4 21q5-1 9 4 3-6 9-7"/>
+  <path fill="#f39b61" d="M0 114q57-32 139 14T315 130T480 98v182H0Z"/>
+  <path fill="#c16246" d="M0 158q113-66 230 5T480 124v156H0Z"/>
+  <path fill="url(#dots)" d="M0 158q113-66 230 5T480 124v156H0Z"/>
+  <g fill="#275951">
+    <path d="M0 132h23v-29h41v58h15v-19h42v34h24v51H0zm480-33h-40v56h-11v-30h-39v49h-34v48h124z"/>
+    <path fill="url(#windows)" opacity=".6" d="M0 136h25v-28h34v60h24v-22h33v78H0zm475-33h-30v57h-20v-31h-31v50h-32v40h113z"/>
+  </g>
+  <path fill="#275951" d="M0 203c130-57 249 39 480-25v102H0Z"/>
+  <path fill="#163d3b" d="M0 226c139-38 331 29 480-23v77H0Z"/>
+
+  <g stroke="#173c3b" stroke-linejoin="round" stroke-width="4">
+    <path d="M93 101l108-55 119 40-109 58Z" fill="#ffdc96"/>
+    <path d="M93 101l118 43v106L93 206Z" fill="#df8d48"/>
+    <path d="M211 144l109-58v109l-109 55Z" fill="#f2b960"/>
+    <path d="M140 77l119 42v47l13-12 10 1v-48L162 65Z" fill="#fff2cd"/>
+    <path d="M116 136l68 24v52l-68-25z" fill="#fff2cd"/>
+    <path d="M129 154l40 14m-40 0 21 7"/>
+    <path d="M361 49v173" stroke-width="9"/>
+    <g transform="translate(292 96) rotate(10)">
+      <rect width="119" height="149" rx="12" fill="#21796d"/>
+      <rect x="11" y="14" width="97" height="122" rx="4" fill="#fff5d9"/>
+      <rect x="36" y="-5" width="47" height="26" rx="6" fill="#ff945a"/>
+      <path d="M52 50h40M52 76h40M52 103h40"/>
+      <path d="M21 45l8 8 13-19m-21 39 8 8 13-19" fill="none" stroke="#116454"/>
+      <circle fill="#ffd369" cx="31" cy="104" r="9"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <title>tactical compatibility</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffdb9a"/><stop offset="1" stop-color="#85b7a5"/>
+    </linearGradient>
+    <pattern id="windows" width="24" height="26" patternUnits="userSpaceOnUse">
+      <path fill="#fff3cc" d="M4 4h9v12H4z"/>
+    </pattern>
+    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r=".85" fill="#163f3f" opacity=".36"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="280" fill="url(#sky)"/>
+  <circle cx="110" cy="98" r="66" fill="#fff3cc"/>
+  <path transform="translate(23 63) scale(0.77)" d="M0 0q9-12 23-10C29-39 65-39 74-13Q90-14 102 0Z" fill="#fff3cc"/><path transform="translate(366 80) scale(0.92)" d="M0 0q9-12 23-10C29-39 65-39 74-13Q90-14 102 0Z" fill="#fff3cc"/>
+  <path fill="none" stroke="#163f3f" stroke-linecap="round" stroke-width="2.5" d="M118 39q8-1 13 7 4-10 13-11m4 21q5-1 9 4 3-6 9-7"/>
+  <path fill="#85b7a5" d="M0 114q57-32 139 14T315 130T480 98v182H0Z"/>
+  <path fill="#519485" d="M0 158q113-66 230 5T480 124v156H0Z"/>
+  <path fill="url(#dots)" d="M0 158q113-66 230 5T480 124v156H0Z"/>
+  <g fill="#2c6259">
+    <path d="M0 132h23v-29h41v58h15v-19h42v34h24v51H0zm480-33h-40v56h-11v-30h-39v49h-34v48h124z"/>
+    <path fill="url(#windows)" opacity=".6" d="M0 136h25v-28h34v60h24v-22h33v78H0zm475-33h-30v57h-20v-31h-31v50h-32v40h113z"/>
+  </g>
+  <path fill="#2c6259" d="M0 203c130-57 249 39 480-25v102H0Z"/>
+  <path fill="#163f3f" d="M0 226c139-38 331 29 480-23v77H0Z"/>
+
+  <path d="M0 255h480" stroke="#f8c861" stroke-dasharray="62 41" stroke-width="5"/>
+  <g stroke="#133b3c" stroke-width="5" stroke-linejoin="round">
+    <path d="M61 210V107q0-29 29-29h217q26 0 34 38l15 59v42H61z" fill="#f9d177"/>
+    <path d="M60 164h293v34H60Z" fill="#e86b43"/>
+    <path d="M80 100h49v46H80zm64 0h46v46h-46zm60 0h45v46h-45zm90 0h33l18 53h-51zM261 99h24v115h-24z" fill="#316760"/>
+    <path d="M88 124l14-16m49 29 22-27m37 23 20-26m70 28 15-24" stroke="#8cc7ab" stroke-linecap="round"/>
+    <circle id="wheel" cx="116" cy="215" r="24" fill="#133b3c"/><use href="#wheel" x="182"/>
+    <circle cx="116" cy="215" r="11" fill="#ffdf9e"/><circle cx="298" cy="215" r="11" fill="#ffdf9e"/>
+    <path d="M406 104v126m-17-1h34" stroke-width="9"/>
+    <circle fill="#fff3ce" cx="406" cy="81" r="38"/>
+    <path d="M406 55v26l-17 12" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

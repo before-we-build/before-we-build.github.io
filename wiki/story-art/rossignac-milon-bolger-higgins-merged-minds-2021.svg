@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <title>rossignac milon bolger higgins merged minds 2021</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#d6def8"/><stop offset="1" stop-color="#b5b2e6"/>
+    </linearGradient>
+    <pattern id="windows" width="24" height="26" patternUnits="userSpaceOnUse">
+      <path fill="#fff3da" d="M4 4h9v12H4z"/>
+    </pattern>
+    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r=".85" fill="#292b54" opacity=".36"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="280" fill="url(#sky)"/>
+  <circle cx="364" cy="98" r="66" fill="#fff3da"/>
+  <path transform="translate(23 63) scale(0.77)" d="M0 0q9-12 23-10C29-39 65-39 74-13Q90-14 102 0Z" fill="#fff3da"/><path transform="translate(366 80) scale(0.92)" d="M0 0q9-12 23-10C29-39 65-39 74-13Q90-14 102 0Z" fill="#fff3da"/>
+  <path fill="none" stroke="#292b54" stroke-linecap="round" stroke-width="2.5" d="M118 39q8-1 13 7 4-10 13-11m4 21q5-1 9 4 3-6 9-7"/>
+  <path fill="#b5b2e6" d="M0 114q57-32 139 14T315 130T480 98v182H0Z"/>
+  <path fill="#8473b7" d="M0 158q113-66 230 5T480 124v156H0Z"/>
+  <path fill="url(#dots)" d="M0 158q113-66 230 5T480 124v156H0Z"/>
+
+  <path fill="#554985" d="M0 203c130-57 249 39 480-25v102H0Z"/>
+  <path fill="#292b54" d="M0 226c139-38 331 29 480-23v77H0Z"/>
+
+  <g stroke="#292b54" stroke-width="5" stroke-linejoin="round" transform="rotate(-9 213 123)">
+    <path d="M75 33h217v148H182l-52 38 5-38H75Z" fill="#fff3da"/>
+    <path fill="#8bcab9" d="M91 49h185v115H91Z"/>
+    <circle cx="139" cy="84" r="19" fill="#ffdb71"/>
+    <path d="M92 154l68-45 31 19 46-43 39 49v30H92Z" fill="#60558c"/>
+  </g>
+  <g stroke="#292b54" stroke-width="5" stroke-linejoin="round" transform="rotate(7 311 170)">
+    <path d="M206 92h200v130h-49l12 35-60-35H206Z" fill="#fff2d3"/>
+    <path fill="#ffab82" d="M220 108h171v99H220Z"/>
+    <circle cx="264" cy="138" r="17" fill="#ffe899"/>
+    <path d="M220 192l67-34 23 13 43-31 38 42v25H220Z" fill="#544c86"/>
+  </g>
+</svg>

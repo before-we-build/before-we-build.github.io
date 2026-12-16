@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <title>latent process</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffdb9a"/><stop offset="1" stop-color="#f39b61"/>
+    </linearGradient>
+    <pattern id="windows" width="24" height="26" patternUnits="userSpaceOnUse">
+      <path fill="#fff3ce" d="M4 4h9v12H4z"/>
+    </pattern>
+    <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r=".85" fill="#163d3b" opacity=".36"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="280" fill="url(#sky)"/>
+  <circle cx="364" cy="98" r="66" fill="#fff3ce"/>
+  <path transform="translate(23 63) scale(0.77)" d="M0 0q9-12 23-10C29-39 65-39 74-13Q90-14 102 0Z" fill="#fff3ce"/><path transform="translate(366 80) scale(0.92)" d="M0 0q9-12 23-10C29-39 65-39 74-13Q90-14 102 0Z" fill="#fff3ce"/>
+  <path fill="none" stroke="#163d3b" stroke-linecap="round" stroke-width="2.5" d="M118 39q8-1 13 7 4-10 13-11m4 21q5-1 9 4 3-6 9-7"/>
+  <path fill="#f39b61" d="M0 114q57-32 139 14T315 130T480 98v182H0Z"/>
+  <path fill="#c16246" d="M0 158q113-66 230 5T480 124v156H0Z"/>
+  <path fill="url(#dots)" d="M0 158q113-66 230 5T480 124v156H0Z"/>
+  <g fill="#275951">
+    <path d="M0 132h23v-29h41v58h15v-19h42v34h24v51H0zm480-33h-40v56h-11v-30h-39v49h-34v48h124z"/>
+    <path fill="url(#windows)" opacity=".6" d="M0 136h25v-28h34v60h24v-22h33v78H0zm475-33h-30v57h-20v-31h-31v50h-32v40h113z"/>
+  </g>
+  <path fill="#275951" d="M0 203c130-57 249 39 480-25v102H0Z"/>
+  <path fill="#163d3b" d="M0 226c139-38 331 29 480-23v77H0Z"/>
+
+  <path d="M35 280Q208 216 245 161q17 45 197 119" fill="#efbd63"/>
+  <path d="M240 276v-65" stroke="#fff0bd" stroke-dasharray="27 12" stroke-width="6"/>
+  <g stroke="#153e3c" stroke-width="5" stroke-linejoin="round">
+    <rect x="220" y="29" width="23" height="202" rx="6" fill="#c87c45"/>
+    <path d="M149 50h179l40 31-40 31H149Z" fill="#fff0ca"/>
+    <path d="M303 124H126l-42 32 42 31h177Z" fill="#ed794b"/>
+    <path d="M277 82h50m-16-16 16 16-16 16M178 155h-50m16-16-16 16 16 16" fill="none"/>
+    <circle cx="233" cy="79" r="5" fill="#133c38"/><circle cx="233" cy="157" r="5" fill="#133c38"/>
+  </g>
+</svg>

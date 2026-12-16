@@ -54,7 +54,10 @@
     if (node.nodeType !== 1 || node.matches(
       'nav, script, style, pre, button, [hidden], [aria-hidden="true"], .anchor-link, .callout-title'
     )) return "";
-    if (node.tagName === "DETAILS" && !node.open) return "";
+    if (node.tagName === "DETAILS" && !node.open) {
+      // Closed choices still have visible labels. Never narrate hidden feedback.
+      return node.matches(".choice") ? prose(node.firstElementChild) : "";
+    }
     if (node.tagName === "BR") return "\n";
     if (node.tagName === "TABLE") {
       const [header, ...rows] = node.rows;
@@ -66,7 +69,8 @@
     }
     const text = Array.from(node.childNodes, prose).join("");
     if (node.tagName === "P" && /^(English|Русский|Українська)(\s*·\s*(English|Русский|Українська)){2}$/iu.test(text.trim())) return "";
-    return node.matches("p, li, summary, h2, h3, h4, h5, h6") ? text + "\n" : text;
+    return node.matches("p, li, summary, h2, h3, h4, h5, h6, .turn-label, .lab label, .lab output span")
+      ? text + "\n" : text;
   }
 
   function chunks(nodes) {
@@ -97,7 +101,7 @@
   const select = element("select");
   const blocks = Array.from(article.children);
   const title = document.querySelector(".article-header h1");
-  const choices = [{label: ui.all, nodes: title ? [title, ...blocks] : blocks}];
+  const choices = [{label: panel.dataset?.turn || ui.all, nodes: title ? [title, ...blocks] : blocks}];
   const scene = article.querySelector(".reading-scene");
   if (scene) choices.push({label: ui.scene, nodes: [scene], scene});
   let section;
@@ -111,6 +115,7 @@
   for (const choice of choices) select.append(element("option", choice.label));
   const label = element("label", ui.label);
   label.append(select);
+  if (panel.dataset?.turn) label.hidden = true;
   const play = element("button", ui.play, "audio-play");
   const stop = element("button", ui.stop, "audio-stop");
   play.type = stop.type = "button";
@@ -218,6 +223,7 @@
     if (!event.target.open) stopIfActive();
   }, true);
   window.addEventListener("pagehide", stopIfActive);
+  if (panel.dataset?.turn) window.addEventListener("hashchange", stopIfActive);
   speech.addEventListener("voiceschanged", refreshVoice);
   refreshVoice();
 })();

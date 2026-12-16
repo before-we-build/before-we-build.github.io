@@ -563,3 +563,34 @@ th {
   .reading-scene > summary { margin: 0 -12px; padding: 12px; }
   .article-body .reading-line { max-width: 96%; padding: 10px; }
 }
+
+.reading-tools .story-entry, .story-invite a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 12px;
+  padding: 8px 16px;
+  border-radius: 14px;
+  background: #164840;
+  color: white;
+  font-weight: 650;
+  text-decoration: none;
+}
+.reading-tools .story-entry:hover, .story-invite a:hover { background: #10332e; }
+.sidebar-nav .story-library { color: #164840; font-weight: 700; }
+.story-invite {
+  margin: 22px auto;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  max-width: 760px;
+  background: #fff4dd;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+.story-invite img { border-radius: 12px; height: auto; }
+.story-invite p { font-size: 1rem; margin: 0 0 8px; }
+.story-invite a { margin: 3px 1px; font-size: .94rem; }
