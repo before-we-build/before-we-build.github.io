@@ -2957,8 +2957,7 @@
       "technology",
       "techno-enthusiasm",
       "techno-skepticism",
-      "research-hypothesis",
-      "en"
+      "research-hypothesis"
     ]
   },
   {
@@ -2973,8 +2972,7 @@
       "technology",
       "techno-enthusiasm",
       "techno-skepticism",
-      "research-hypothesis",
-      "ru"
+      "research-hypothesis"
     ]
   },
   {
@@ -2989,8 +2987,7 @@
       "technology",
       "techno-enthusiasm",
       "techno-skepticism",
-      "research-hypothesis",
-      "uk"
+      "research-hypothesis"
     ]
   },
   {
@@ -5866,7 +5863,7 @@
     ]
   },
   {
-    "title": "Темпористический архетип 3F — Безбилетник",
+    "title": "Темпористический архетип 3Б — Безбилетник",
     "url": "entities/stowaway-bezbiletnik-ru.html",
     "lang": "ru",
     "group": "stowaway-bezbiletnik",
@@ -5880,7 +5877,7 @@
     ]
   },
   {
-    "title": "Темпористичний архетип 3F — Безквитник",
+    "title": "Темпористичний архетип 3Мб — Безквитник",
     "url": "entities/stowaway-bezbiletnik-uk.html",
     "lang": "uk",
     "group": "stowaway-bezbiletnik",
@@ -8994,6 +8991,51 @@
       "future",
       "church-ministry",
       "intergenerational",
+      "research-hypothesis"
+    ]
+  },
+  {
+    "title": "Luddism, neo-Luddism, and third Future in Temporistics",
+    "url": "sources/temporistics-third-future-luddism-hypothesis-en.html",
+    "lang": "en",
+    "group": "temporistics-third-future-luddism-hypothesis",
+    "role": "source-summary",
+    "tags": [
+      "temporistics",
+      "future",
+      "third-future",
+      "luddism",
+      "technology",
+      "research-hypothesis"
+    ]
+  },
+  {
+    "title": "Луддизм, неолуддизм и третье Будущее в темпористике",
+    "url": "sources/temporistics-third-future-luddism-hypothesis-ru.html",
+    "lang": "ru",
+    "group": "temporistics-third-future-luddism-hypothesis",
+    "role": "source-summary",
+    "tags": [
+      "temporistics",
+      "future",
+      "third-future",
+      "luddism",
+      "technology",
+      "research-hypothesis"
+    ]
+  },
+  {
+    "title": "Луддизм, неолуддизм і третє Майбутнє в темпористиці",
+    "url": "sources/temporistics-third-future-luddism-hypothesis-uk.html",
+    "lang": "uk",
+    "group": "temporistics-third-future-luddism-hypothesis",
+    "role": "source-summary",
+    "tags": [
+      "temporistics",
+      "future",
+      "third-future",
+      "luddism",
+      "technology",
       "research-hypothesis"
     ]
   },
