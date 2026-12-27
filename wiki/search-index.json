@@ -3036,6 +3036,48 @@
     ]
   },
   {
+    "title": "Eternity in the first two positions and the search for a unifying principle",
+    "url": "concepts/temporistics-high-eternity-unifying-principle-en.html",
+    "lang": "en",
+    "group": "temporistics-high-eternity-unifying-principle",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "eternity",
+      "meaning",
+      "analogy",
+      "research-hypothesis"
+    ]
+  },
+  {
+    "title": "Высокие Вечности и поиск общего принципа",
+    "url": "concepts/temporistics-high-eternity-unifying-principle-ru.html",
+    "lang": "ru",
+    "group": "temporistics-high-eternity-unifying-principle",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "eternity",
+      "meaning",
+      "analogy",
+      "research-hypothesis"
+    ]
+  },
+  {
+    "title": "Високі Вічності й пошук спільного принципу",
+    "url": "concepts/temporistics-high-eternity-unifying-principle-uk.html",
+    "lang": "uk",
+    "group": "temporistics-high-eternity-unifying-principle",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "eternity",
+      "meaning",
+      "analogy",
+      "research-hypothesis"
+    ]
+  },
+  {
     "title": "Temporistics Model",
     "url": "concepts/temporistics-model-en.html",
     "lang": "en",
@@ -3941,7 +3983,7 @@
     ]
   },
   {
-    "title": "Темпористический архетип 1E — Гуру",
+    "title": "Темпористический архетип 1В — Гуру",
     "url": "entities/guru-ru.html",
     "lang": "ru",
     "group": "guru",
@@ -3955,7 +3997,7 @@
     ]
   },
   {
-    "title": "Темпористичний архетип 1E — Гуру",
+    "title": "Темпористичний архетип 1Вч — Гуру",
     "url": "entities/guru-uk.html",
     "lang": "uk",
     "group": "guru",
@@ -4528,7 +4570,7 @@
     ]
   },
   {
-    "title": "Philosopher (Filosof)",
+    "title": "Temporistics archetype 2E — Philosopher (Философ)",
     "url": "entities/philosopher-filosof-en.html",
     "lang": "en",
     "group": "philosopher-filosof",
@@ -4541,7 +4583,7 @@
     ]
   },
   {
-    "title": "Темпористический архетип 2E — Философ",
+    "title": "Темпористический архетип 2В — Философ",
     "url": "entities/philosopher-filosof-ru.html",
     "lang": "ru",
     "group": "philosopher-filosof",
@@ -4555,7 +4597,7 @@
     ]
   },
   {
-    "title": "Темпористичний архетип 2E — Філософ",
+    "title": "Темпористичний архетип 2Вч — Філософ",
     "url": "entities/philosopher-filosof-uk.html",
     "lang": "uk",
     "group": "philosopher-filosof",
