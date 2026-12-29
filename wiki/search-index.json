@@ -3194,6 +3194,48 @@
     ]
   },
   {
+    "title": "Which motif becomes more common first, Past in science or Future in religion? 1526–2025",
+    "url": "concepts/temporistics-science-religion-en.html",
+    "lang": "en",
+    "group": "temporistics-science-religion",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "history",
+      "science",
+      "religion",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Что растёт раньше — доля Прошлого в науке или доля Будущего в религии? 1526–2025 годы",
+    "url": "concepts/temporistics-science-religion-ru.html",
+    "lang": "ru",
+    "group": "temporistics-science-religion",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "history",
+      "science",
+      "religion",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Що зростає раніше — частка Минулого в науці чи частка Майбутнього в релігії? 1526–2025 роки",
+    "url": "concepts/temporistics-science-religion-uk.html",
+    "lang": "uk",
+    "group": "temporistics-science-religion",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "history",
+      "science",
+      "religion",
+      "document-analysis"
+    ]
+  },
+  {
     "title": "Temporistics Test Specification",
     "url": "concepts/temporistics-test-specification-en.html",
     "lang": "en",
