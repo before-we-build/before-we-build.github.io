@@ -3156,6 +3156,48 @@
     ]
   },
   {
+    "title": "Historical reconstruction in science and Future in religion, 1526–2025",
+    "url": "concepts/temporistics-historical-past-en.html",
+    "lang": "en",
+    "group": "temporistics-historical-past",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "history",
+      "science",
+      "religion",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Историческая реконструкция в науке и Будущее в религии, 1526–2025 годы",
+    "url": "concepts/temporistics-historical-past-ru.html",
+    "lang": "ru",
+    "group": "temporistics-historical-past",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "history",
+      "science",
+      "religion",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Історична реконструкція в науці й Майбутнє в релігії, 1526–2025 роки",
+    "url": "concepts/temporistics-historical-past-uk.html",
+    "lang": "uk",
+    "group": "temporistics-historical-past",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "history",
+      "science",
+      "religion",
+      "document-analysis"
+    ]
+  },
+  {
     "title": "Temporistics Model",
     "url": "concepts/temporistics-model-en.html",
     "lang": "en",
