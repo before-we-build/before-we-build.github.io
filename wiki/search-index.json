@@ -2946,6 +2946,45 @@
     ]
   },
   {
+    "title": "Do the four temporal motifs recur at regular intervals? 1526–2025",
+    "url": "concepts/temporistics-aspect-periods-en.html",
+    "lang": "en",
+    "group": "temporistics-aspect-periods",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Повторяются ли четыре мотива темпористики через равные промежутки времени? 1526–2025 годы",
+    "url": "concepts/temporistics-aspect-periods-ru.html",
+    "lang": "ru",
+    "group": "temporistics-aspect-periods",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Чи повторюються чотири мотиви темпористики через рівні проміжки часу? 1526–2025 роки",
+    "url": "concepts/temporistics-aspect-periods-uk.html",
+    "lang": "uk",
+    "group": "temporistics-aspect-periods",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
     "title": "Temporistics as a Cognitive-Resource Routing Hypothesis",
     "url": "concepts/temporistics-cognitive-resource-routing-creation-model-en.html",
     "lang": "en",
