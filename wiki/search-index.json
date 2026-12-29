@@ -2946,6 +2946,45 @@
     ]
   },
   {
+    "title": "Do changes in temporal motifs appear earlier in one field than another? 1526–2025",
+    "url": "concepts/temporistics-aspect-lags-en.html",
+    "lang": "en",
+    "group": "temporistics-aspect-lags",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Меняется ли частота мотивов в одной области раньше, чем в другой? 1526–2025 годы",
+    "url": "concepts/temporistics-aspect-lags-ru.html",
+    "lang": "ru",
+    "group": "temporistics-aspect-lags",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Чи змінюється частота мотивів в одній галузі раніше, ніж в іншій? 1526–2025 роки",
+    "url": "concepts/temporistics-aspect-lags-uk.html",
+    "lang": "uk",
+    "group": "temporistics-aspect-lags",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
     "title": "Do the four temporal motifs recur at regular intervals? 1526–2025",
     "url": "concepts/temporistics-aspect-periods-en.html",
     "lang": "en",
