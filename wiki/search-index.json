@@ -3157,6 +3157,45 @@
     ]
   },
   {
+    "title": "Tetrad cycles and time lags across five fields by decade, 1526–2025",
+    "url": "concepts/temporistics-tetrad-decades-en.html",
+    "lang": "en",
+    "group": "temporistics-tetrad-decades",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Циклы тетрад и сдвиги между пятью областями по десятилетиям, 1526–2025 годы",
+    "url": "concepts/temporistics-tetrad-decades-ru.html",
+    "lang": "ru",
+    "group": "temporistics-tetrad-decades",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Цикли тетрад і зсуви між п’ятьма галузями за десятиліттями, 1526–2025 роки",
+    "url": "concepts/temporistics-tetrad-decades-uk.html",
+    "lang": "uk",
+    "group": "temporistics-tetrad-decades",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
     "title": "Testing the order of tetrads across five fields, 1526–2025",
     "url": "concepts/temporistics-tetrad-domains-en.html",
     "lang": "en",
