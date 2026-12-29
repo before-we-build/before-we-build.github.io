@@ -3157,6 +3157,45 @@
     ]
   },
   {
+    "title": "Testing the order of tetrads across five fields, 1526–2025",
+    "url": "concepts/temporistics-tetrad-domains-en.html",
+    "lang": "en",
+    "group": "temporistics-tetrad-domains",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Проверка порядка тетрад в пяти областях за 1526–2025 годы",
+    "url": "concepts/temporistics-tetrad-domains-ru.html",
+    "lang": "ru",
+    "group": "temporistics-tetrad-domains",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Перевірка порядку тетрад у п’яти галузях за 1526–2025 роки",
+    "url": "concepts/temporistics-tetrad-domains-uk.html",
+    "lang": "uk",
+    "group": "temporistics-tetrad-domains",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
     "title": "Testing the order of tetrads in political documents, 1526–2025",
     "url": "concepts/temporistics-tetrad-history-en.html",
     "lang": "en",
