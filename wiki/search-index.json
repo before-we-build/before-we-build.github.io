@@ -3313,6 +3313,45 @@
     ]
   },
   {
+    "title": "Does each field have its own tetrad cycle? 1526–2025",
+    "url": "concepts/temporistics-tetrad-periods-en.html",
+    "lang": "en",
+    "group": "temporistics-tetrad-periods",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Есть ли у каждой области свой цикл смены тетрад? 1526–2025 годы",
+    "url": "concepts/temporistics-tetrad-periods-ru.html",
+    "lang": "ru",
+    "group": "temporistics-tetrad-periods",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Чи має кожна галузь свій цикл зміни тетрад? 1526–2025 роки",
+    "url": "concepts/temporistics-tetrad-periods-uk.html",
+    "lang": "uk",
+    "group": "temporistics-tetrad-periods",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
     "title": "The Third Temporal Aspect: Source Motifs and Christian Discernment",
     "url": "concepts/temporistics-third-aspect-sin-patterns-en.html",
     "lang": "en",
