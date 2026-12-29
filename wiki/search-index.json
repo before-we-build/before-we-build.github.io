@@ -3157,6 +3157,45 @@
     ]
   },
   {
+    "title": "Testing the order of tetrads in political documents, 1526–2025",
+    "url": "concepts/temporistics-tetrad-history-en.html",
+    "lang": "en",
+    "group": "temporistics-tetrad-history",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Проверка порядка тетрад в политических документах 1526–2025 годов",
+    "url": "concepts/temporistics-tetrad-history-ru.html",
+    "lang": "ru",
+    "group": "temporistics-tetrad-history",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Перевірка порядку тетрад у політичних документах 1526–2025 років",
+    "url": "concepts/temporistics-tetrad-history-uk.html",
+    "lang": "uk",
+    "group": "temporistics-tetrad-history",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
     "title": "The Third Temporal Aspect: Source Motifs and Christian Discernment",
     "url": "concepts/temporistics-third-aspect-sin-patterns-en.html",
     "lang": "en",
