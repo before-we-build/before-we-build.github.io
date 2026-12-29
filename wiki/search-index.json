@@ -3235,6 +3235,45 @@
     ]
   },
   {
+    "title": "Do tetrads change at different times in five fields? 1526–2025",
+    "url": "concepts/temporistics-tetrad-lags-en.html",
+    "lang": "en",
+    "group": "temporistics-tetrad-lags",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Меняются ли тетрады в пяти областях в разное время? 1526–2025 годы",
+    "url": "concepts/temporistics-tetrad-lags-ru.html",
+    "lang": "ru",
+    "group": "temporistics-tetrad-lags",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
+    "title": "Чи змінюються тетради в п’яти галузях у різний час? 1526–2025 роки",
+    "url": "concepts/temporistics-tetrad-lags-uk.html",
+    "lang": "uk",
+    "group": "temporistics-tetrad-lags",
+    "role": "research-appendix",
+    "tags": [
+      "temporistics",
+      "tetrads",
+      "history",
+      "document-analysis"
+    ]
+  },
+  {
     "title": "The Third Temporal Aspect: Source Motifs and Christian Discernment",
     "url": "concepts/temporistics-third-aspect-sin-patterns-en.html",
     "lang": "en",
